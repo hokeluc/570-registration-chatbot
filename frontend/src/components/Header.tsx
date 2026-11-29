@@ -13,7 +13,7 @@ export default function Header({ profile, onEdit, onReset }: Props) {
       <div className="brand">
         <span className="brand-title">Mines Registration Helper</span>
         <span className="badge">Unofficial</span>
-        {USE_MOCK && <span className="badge mock" title="Responses are fake until the Flask backend is connected">Demo data</span>}
+        {USE_MOCK && <span className="badge mock" title="Demo mode: answers are fake (VITE_USE_MOCK=true)">Demo data</span>}
       </div>
       {profile && (
         <div className="profile-chip">

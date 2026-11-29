@@ -12,22 +12,21 @@ npm install        # first time only, or after package.json changes
 npm run dev        # prints a link such as http://localhost:5173
 ```
 Open the link it prints. If port 5173 is busy, Vite picks the next free port (5174, ...). Press Ctrl+C to stop.
-By default the app uses a **mock backend** (`src/api/mock.ts`), and a "Demo data" badge appears in the header. Words that trigger the different mock responses: `prereq`, `email`, `offered`, `CASA`, `I've taken MATH111`, and `simulate error` (shows the error state).
 
-## Connect to Flask
-1. Start the backend on port 5000 with `POST /api/chat` (and `GET /api/options`), following [`../docs/api-contract.md`](../docs/api-contract.md).
-2. Create `frontend/.env.local` containing:
-   ```
-   VITE_USE_MOCK=false
-   ```
-3. Restart `npm run dev`. Vite proxies `/api` to `localhost:5000`.
+## Real backend (default)
+`npm run dev` also starts the Flask backend (`backend/app.py`) on port 5001 and forwards `/api/*` to it, so the chat answers from the vector store and Minesflow data. Before the first run, do the one-time backend setup in the [main README](../README.md#quick-start): create `venv/`, install `requirements.txt`, and put the OpenAI key in `backend/.env`.
+
+Vite runs Flask with `venv/` at the repo root if it exists, otherwise `python3`. To use a different Python, run `FLASK_PYTHON=/path/to/python npm run dev`.
+
+## Demo mode (no backend)
+To try the UI without Flask or an API key, create `frontend/.env.local` containing `VITE_USE_MOCK=true` and restart `npm run dev`. A "Demo data" badge appears, and `src/api/mock.ts` gives fake answers. Words that trigger the different mock responses: `prereq`, `email`, `offered`, `CASA`, `I've taken MATH111`, and `simulate error` (shows the error state).
 
 ## Layout
 | Path | What it does |
 |---|---|
 | `src/api/types.ts` | Request/response types (mirror of the API contract) |
-| `src/api/client.ts` | `sendChat`, `fetchOptions`, plus the mock toggle |
-| `src/api/mock.ts` | Fake responses for development |
+| `src/api/client.ts` | `sendChat`, `fetchOptions`, plus the demo-mode toggle |
+| `src/api/mock.ts` | Fake responses for demo mode |
 | `src/api/fallbackOptions.ts` | Placeholder majors/minors list used until `/api/options` exists |
 | `src/context/ProfileContext.tsx` | Student profile, kept in `sessionStorage` (cleared when the tab closes) |
 | `src/components/Onboarding.tsx` | 4-step intake: entry term, grad year, major/track, minors, catalog year, completed courses |
