@@ -2,8 +2,9 @@ import { FALLBACK_OPTIONS } from './fallbackOptions'
 import { mockChat } from './mock'
 import type { ChatRequest, ChatResponse, OptionsResponse } from './types'
 
-// Mock is ON unless VITE_USE_MOCK=false (set it in frontend/.env.local once Flask is up).
-export const USE_MOCK = import.meta.env.VITE_USE_MOCK !== 'false'
+// The real Flask backend is used by default. Set VITE_USE_MOCK=true in frontend/.env.local
+// to use the fake answers in mock.ts instead (no Flask or API key needed).
+export const USE_MOCK = import.meta.env.VITE_USE_MOCK === 'true'
 const API_BASE = import.meta.env.VITE_API_BASE ?? '/api'
 
 export async function sendChat(req: ChatRequest): Promise<ChatResponse> {

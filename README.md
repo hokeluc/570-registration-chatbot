@@ -12,13 +12,30 @@ React frontend  ──POST /api/chat──▶  Flask backend (agent loop)
 ```
 See [docs/api-contract.md](docs/api-contract.md) for the request and response format.
 
+## Quick start
+Runs the whole app (frontend + Flask backend) with one command. **Requires:** Node.js 18+ and Python 3.11+.
+
+```bash
+# one-time setup, from the repo root
+python3 -m venv venv
+venv/bin/pip install -r requirements.txt        # Windows: venv\Scripts\pip install -r requirements.txt
+cp backend/.env.example backend/.env           # then paste the team's OpenAI key into backend/.env
+cd frontend && npm install
+
+# every time, from frontend/
+npm run dev                                    # open http://localhost:5173
+```
+`npm run dev` starts Flask on port 5001 automatically (using `venv/`) and stops it when you press Ctrl+C. Never commit `backend/.env`; it's git-ignored.
+
+No key yet? Put `VITE_USE_MOCK=true` in `frontend/.env.local` to run the UI with fake demo answers.
+
 ## Repo layout
 | Folder | Owner | Status |
 |---|---|---|
-| `frontend/` | Person 4: React UI and UX | Done against the mock backend |
+| `frontend/` | Person 4: React UI and UX | Done, connected to the backend |
 | `backend/` | Person 1: Flask agent loop | Working: live-tested with the frontend, tests and eval included |
-| `vector_store/` | Person 2: scraping, embeddings, document search | Vector store built |
-| _(TBD)_ | Person 3: Minesflow data and structured tools | _Not started_ |
+| `backend/vector_store/` | Person 2: scraping, embeddings, document search | Vector store built |
+| `backend/minesflow/`, `backend/options.py` | Person 3: Minesflow data and structured tools | Export and `/api/options` done |
 | `docs/` | Shared: API contract, plans | |
 
 ---
@@ -28,14 +45,9 @@ React + TypeScript + Vite, using Mines brand colors and the Open Sans font. Full
 
 **Requires:** Node.js 18 or newer (`node -v`).
 
-```bash
-cd frontend
-npm install        # first time only
-npm run dev        # open the link it prints, e.g. http://localhost:5173
-```
+Run it with the [Quick start](#quick-start) above.
 
-- By default the frontend uses a **mock backend** and shows a "Demo data" badge, so you can run it without Flask.
-- To use the real backend, start Flask on port 5000 and create `frontend/.env.local` containing `VITE_USE_MOCK=false`. Then restart `npm run dev`.
+- It uses the real backend by default. `VITE_USE_MOCK=true` in `frontend/.env.local` switches to fake demo answers and shows a "Demo data" badge.
 - Flow: a 4-step onboarding (entry term, grad year, major/track, minors, catalog year, completed courses) leads into the chat. Chat replies show sources with dates, warnings, Accept/Reject cards for profile updates, and email drafts with a Copy button.
 
 ## Backend
@@ -48,7 +60,7 @@ cp backend/.env.example backend/.env                 # then add the team key to 
 cd backend
 PORT=5001 python app.py                              # serves /api/chat and /api/options
 ```
-Then put `VITE_USE_MOCK=false` in `frontend/.env.local` and run the frontend (it proxies `/api` to port 5001).
+You only need this to run Flask on its own. Normally `npm run dev` in `frontend/` starts it for you (see [Quick start](#quick-start)).
 
 | File | What it does |
 |---|---|
