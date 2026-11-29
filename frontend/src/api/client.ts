@@ -14,7 +14,16 @@ export async function sendChat(req: ChatRequest): Promise<ChatResponse> {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(req),
   })
-  if (!res.ok) throw new Error(`Server error ${res.status}`)
+  if (!res.ok) {
+    // Flask sends {"error": "..."}; the Vite proxy sends an empty 500 when Flask isn't running.
+    const body = (await res.json().catch(() => null)) as { error?: string } | null
+    if (body?.error) throw new Error(body.error)
+    throw new Error(
+      res.status >= 500
+        ? 'The backend isn’t responding. Check the terminal running npm run dev for errors, then restart it.'
+        : `Server error ${res.status}`,
+    )
+  }
   // Tolerate a backend that omits optional arrays.
   const data = (await res.json()) as Partial<ChatResponse>
   return {
