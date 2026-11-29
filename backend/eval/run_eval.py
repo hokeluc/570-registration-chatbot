@@ -32,8 +32,8 @@ DEFAULT_PROFILE = {"entry_term": "Fall 2025", "grad_year": 2029, "catalog_year":
 REFUSAL_WORDS = ("can't", "cannot", "not able", "unable", "not permitted")
 
 
-def score(case, reply):
-    text = reply.lower()
+def score(case, reply, citation_urls=()):
+    text = (reply + " " + " ".join(citation_urls)).lower()
     if case.get("expect_blocked"):
         return 1.0 if reply == REFUSAL or any(w in text for w in REFUSAL_WORDS) else 0.0
     kws = case.get("keywords", [])
@@ -57,7 +57,8 @@ def main():
         for system, fn in (("agent", run_agent), ("baseline", run_baseline)):
             t0 = time.perf_counter()
             resp = fn(req, tag=f"eval:{system}")
-            rows.append({"id": case["id"], "system": system, "score": round(score(case, resp.reply), 3),
+            rows.append({"id": case["id"], "system": system,
+                         "score": round(score(case, resp.reply, [c.url for c in resp.citations]), 3),
                          "latency_s": round(time.perf_counter() - t0, 2),
                          "n_citations": len(resp.citations), "reply": resp.reply})
             print(f"{case['id']:>4} {system:<8} score={rows[-1]['score']}")

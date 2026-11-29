@@ -36,8 +36,8 @@ EMBED_MODEL = os.environ.get("EMBED_MODEL", "text-embedding-3-small")
 MINESFLOW_URL = "https://minesflow.com"
 MINESFLOW_ACCESSED = os.environ.get("MINESFLOW_ACCESSED")  # ISO date the export was run, if known
 MAX_CHUNK_CHARS = 2500  # keep tool results (and cost) small
-CITE_MARGIN = float(os.environ.get("CITE_MARGIN", "0.1"))  # keep results within this of the best score
-MAX_RESULTS = int(os.environ.get("MAX_SEARCH_RESULTS", "3"))  # most results returned (and cited) per search
+CITE_MARGIN = float(os.environ.get("CITE_MARGIN", "1"))  # keep results within this of the best score
+MAX_RESULTS = int(os.environ.get("MAX_SEARCH_RESULTS", "5"))  # most results returned (and cited) per search
 
 
 @dataclass

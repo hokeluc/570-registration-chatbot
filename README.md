@@ -63,9 +63,9 @@ Then put `VITE_USE_MOCK=false` in `frontend/.env.local` and run the frontend (it
 
 **Evaluation:** `python eval/run_eval.py` runs `eval/cases.jsonl` against the agent and the baseline and writes `eval/results.csv` (git-ignored). The metric is keyword recall, with spaces ignored. Try `--limit 3` first. To add a test case, add one line to `cases.jsonl`.
 
-| Run (Nov 28, 9 cases) | Mean keyword recall |
+| Run (Nov 29, 9 cases, average of 2 runs) | Mean keyword recall |
 |---|---|
-| Agent (tools + retrieval + guardrails) | 0.94 |
+| Agent (tools + retrieval + guardrails) | 0.92 |
 | Baseline (same model, no tools) | 0.19 |
 
 Measured cost: about $0.0003 per question (gpt-6-luna at $0.10 / $0.50 per 1M input/output tokens).

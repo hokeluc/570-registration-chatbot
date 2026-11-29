@@ -216,6 +216,8 @@ def test_search_keeps_only_strong_matches_sorted(fake, monkeypatch):
                      mk(0.64, "https://d.mines.edu")]]
     fake([])
     monkeypatch.setattr(tools, "milvus_client", lambda: Unsorted())
+    monkeypatch.setattr(tools, "CITE_MARGIN", 0.1)   # trimming is optional; test it when turned on
+    monkeypatch.setattr(tools, "MAX_RESULTS", 3)
     ctx = tools.ToolContext(profile=schemas.StudentProfile(), request_id="t")
     results = tools.search_documents(ctx, "q")["results"]
     assert [r["score"] for r in results] == [0.70, 0.66, 0.64]
