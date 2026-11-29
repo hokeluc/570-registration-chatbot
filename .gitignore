@@ -8,3 +8,6 @@ backend/vector_store/scrape_run.log
 .env
 venv/
 .DS_Store
+__pycache__/
+backend/logs/
+backend/eval/results.csv
