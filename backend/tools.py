@@ -36,6 +36,8 @@ EMBED_MODEL = os.environ.get("EMBED_MODEL", "text-embedding-3-small")
 MINESFLOW_URL = "https://minesflow.com"
 MINESFLOW_ACCESSED = os.environ.get("MINESFLOW_ACCESSED")  # ISO date the export was run, if known
 MAX_CHUNK_CHARS = 2500  # keep tool results (and cost) small
+CITE_MARGIN = float(os.environ.get("CITE_MARGIN", "0.1"))  # keep results within this of the best score
+MAX_RESULTS = int(os.environ.get("MAX_SEARCH_RESULTS", "3"))  # most results returned (and cited) per search
 
 
 @dataclass
@@ -43,11 +45,22 @@ class ToolContext:
     profile: StudentProfile
     request_id: str
     citations: dict[str, Citation] = field(default_factory=dict)  # keyed by URL (dedupe)
+    # Search results the model may cite, by source id ("S1", "S2", ...). Only the ids the
+    # model lists in its SOURCES_USED line become citations (see agent.py).
+    candidates: dict[str, Citation] = field(default_factory=dict)
     profile_updates: list[ProfileUpdate] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
 
     def cite(self, c: Citation):
         self.citations.setdefault(c.url, c)
+
+    def add_candidate(self, c: Citation) -> str:
+        for sid, existing in self.candidates.items():
+            if existing.url == c.url:
+                return sid
+        sid = f"S{len(self.candidates) + 1}"
+        self.candidates[sid] = c
+        return sid
 
 
 # ---------------- clients (lazy so tests and /api/options work without them) ----------------
@@ -120,16 +133,22 @@ def search_documents(ctx: ToolContext, query: str, doc_type: str | None = None, 
         e = h.get("entity", h)
         url = e.get("url", "")
         info = scrape.get(url, {})
-        last_updated = e.get("modified") if info.get("modified_is_real", True) else None
-        ctx.cite(Citation(title=e.get("title") or url, url=url,
-                          last_updated=last_updated, accessed=info.get("accessed")))
         results.append({
-            "title": e.get("title"), "url": url, "section": e.get("heading_path"),
-            "last_updated": last_updated, "accessed": info.get("accessed"),
+            "title": e.get("title") or url, "url": url, "section": e.get("heading_path"),
+            "last_updated": e.get("modified") if info.get("modified_is_real", True) else None,
+            "accessed": info.get("accessed"),
             "score": round(float(h.get("distance", 0)), 3),
             "text": (e.get("chunk") or "")[:MAX_CHUNK_CHARS],
         })
     results.sort(key=lambda r: r["score"], reverse=True)  # COSINE metric: higher = more similar
+    # Keep only strong matches: within CITE_MARGIN of the best score, at most MAX_RESULTS.
+    # Weak matches are dropped before the model sees them, so they can't become citations.
+    if results:
+        best = results[0]["score"]
+        results = [r for r in results if r["score"] >= best - CITE_MARGIN][:MAX_RESULTS]
+    for r in results:
+        r["source_id"] = ctx.add_candidate(Citation(title=r["title"], url=r["url"],
+                                                    last_updated=r["last_updated"], accessed=r["accessed"]))
     return {"results": results}
 
 
@@ -140,7 +159,7 @@ def get_course(ctx: ToolContext, code: str) -> dict:
         return {"found": False, "code": code,
                 "note": "Not in Minesflow data. Try search_documents with doc_type='course'."}
     prefix = re.match(r"[A-Z]+", code).group(0).lower()
-    ctx.cite(Citation(title=f"{code} – Minesflow course data", url=MINESFLOW_URL,
+    ctx.cite(Citation(title=f"{code} – Minesflow course data", url=f"{MINESFLOW_URL}/#{code}",
                       accessed=MINESFLOW_ACCESSED))
     ctx.cite(Citation(title=f"{prefix.upper()} courses – Mines catalog",
                       url=f"https://catalog.mines.edu/coursesaz/{prefix}/"))
@@ -158,7 +177,8 @@ def get_flowchart(ctx: ToolContext, major: str | None = None, track: str | None 
         return {"found": False, "major": major, "track": track,
                 "note": "No Minesflow flowchart for this major/track. Use search_documents instead."}
     plan = json.loads((EXPORT_DIR / fname).read_text())
-    ctx.cite(Citation(title=f"{plan['name']} – Minesflow flowchart", url=MINESFLOW_URL,
+    ctx.cite(Citation(title=f"{plan['name']} – Minesflow flowchart",
+                      url=f"{MINESFLOW_URL}/#{fname.removesuffix('.json')}",
                       accessed=MINESFLOW_ACCESSED))
     done = {_norm_code(c) for c in ctx.profile.completed_courses}
     semesters = [{

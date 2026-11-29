@@ -204,15 +204,63 @@ def test_grade_rules_leave_normal_questions_alone(text):
     out = guardrails.check_input(text)
     assert out.text == text and out.redactions == []
 
-
-def test_search_results_sorted_by_score(fake, monkeypatch):
+def test_search_keeps_only_strong_matches_sorted(fake, monkeypatch):
+    """Unsorted hits come back sorted, weak matches are dropped (not cited, not shown to
+    the model), and at most MAX_RESULTS are kept."""
     class Unsorted:
         def search(self, **kw):
             mk = lambda d, u: {"distance": d, "entity": {"chunk": "x", "url": u, "title": u,
                                                          "modified": "2026-01-01", "doc_type": "policy"}}
-            return [[mk(0.2, "https://a.mines.edu"), mk(0.9, "https://b.mines.edu"), mk(0.5, "https://c.mines.edu")]]
+            return [[mk(0.62, "https://a.mines.edu"), mk(0.70, "https://b.mines.edu"),
+                     mk(0.35, "https://quantum.mines.edu"), mk(0.66, "https://c.mines.edu"),
+                     mk(0.64, "https://d.mines.edu")]]
     fake([])
     monkeypatch.setattr(tools, "milvus_client", lambda: Unsorted())
     ctx = tools.ToolContext(profile=schemas.StudentProfile(), request_id="t")
-    scores = [r["score"] for r in tools.search_documents(ctx, "q")["results"]]
-    assert scores == sorted(scores, reverse=True)
+    results = tools.search_documents(ctx, "q")["results"]
+    assert [r["score"] for r in results] == [0.70, 0.66, 0.64]
+    assert [c.url for c in ctx.candidates.values()] == ["https://b.mines.edu", "https://c.mines.edu", "https://d.mines.edu"]
+    assert [r["source_id"] for r in results] == ["S1", "S2", "S3"]
+
+
+def test_each_minesflow_course_gets_its_own_card(fake, http):
+    fake([model_reply(calls=[tool_call("get_course", {"code": "CSCI210"}, "a"),
+                             tool_call("get_course", {"code": "CSCI200"}, "b")]),
+          model_reply("CSCI210 requires CSCI200.")])
+    body = post(http, "What do I need before CSCI210?").get_json()
+    titles = [c["title"] for c in body["citations"]]
+    assert "CSCI210 – Minesflow course data" in titles and "CSCI200 – Minesflow course data" in titles
+
+
+
+class TwoPageMilvus:
+    def search(self, **kw):
+        mk = lambda d, u, t: {"distance": d, "entity": {"chunk": t, "url": u, "title": t,
+                                                        "modified": "2026-01-01", "doc_type": "policy"}}
+        return [[mk(0.70, "https://catalog.mines.edu/cs/", "CS degree"),
+                 mk(0.68, "https://catalog.mines.edu/graduate/ds/", "Graduate Data Science")]]
+
+
+def test_only_used_sources_are_cited(fake, http, monkeypatch):
+    monkeypatch.setattr(tools, "milvus_client", lambda: TwoPageMilvus())
+    fake([model_reply(calls=[tool_call("search_documents", {"query": "CS credits"})]),
+          model_reply("The CS degree needs 128 credits.\n\nSOURCES_USED: S1")])
+    body = post(http, "How many credits for CS?").get_json()
+    assert [c["url"] for c in body["citations"]] == ["https://catalog.mines.edu/cs/"]
+    assert "SOURCES_USED" not in body["reply"] and body["reply"].endswith("128 credits.")
+
+
+def test_sources_used_none_and_inline_ids_removed(fake, http, monkeypatch):
+    monkeypatch.setattr(tools, "milvus_client", lambda: TwoPageMilvus())
+    fake([model_reply(calls=[tool_call("search_documents", {"query": "x"})]),
+          model_reply("It needs 128 credits [S1].\n**SOURCES_USED: none**")])
+    body = post(http, "q").get_json()
+    assert body["citations"] == [] and body["reply"] == "It needs 128 credits."
+
+
+def test_missing_sources_line_falls_back_to_all(fake, http, monkeypatch):
+    monkeypatch.setattr(tools, "milvus_client", lambda: TwoPageMilvus())
+    fake([model_reply(calls=[tool_call("search_documents", {"query": "x"})]),
+          model_reply("It needs 128 credits.")])
+    body = post(http, "q").get_json()
+    assert len(body["citations"]) == 2

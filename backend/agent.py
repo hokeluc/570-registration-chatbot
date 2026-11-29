@@ -5,6 +5,7 @@ that may request tools, then one forced final answer.
 """
 import json
 import os
+import re
 import time
 from datetime import date
 
@@ -38,6 +39,9 @@ current snapshot, so say so if the student's catalog year is older.
 sources: the app already shows citations with their dates under your answer. Mention a date in \
 the text only when it matters (for example, a page may be out of date), and only dates a tool \
 returned. Never make up a date.
+- search_documents results have a source_id (S1, S2, ...). End every reply with one final line \
+"SOURCES_USED: S1, S3" listing only the results your answer actually relies on, or \
+"SOURCES_USED: none". The app removes this line. Never mention source ids anywhere else.
 - If you could not find something, say you don't know and suggest the student ask their CASA advisor.
 - If sources disagree, call add_warning, show both versions and say where to confirm.
 - Never predict whether a course will be offered in a future term. You may describe history \
@@ -112,6 +116,24 @@ def _run_tool(ctx: ToolContext, call: ToolCallInfo) -> dict:
     except Exception as e:  # a failing tool should not crash the request
         return {"error": f"{call.name} failed: {type(e).__name__}"}
 
+USED_RE = re.compile(r"^[ \t*_]*SOURCES[_ ]USED\s*:\s*(.*)$", re.I | re.M)
+INLINE_ID_RE = re.compile(r"\s*[\[(](?:S\d+(?:,\s*)?)+[\])]")
+
+
+def _apply_used_sources(ctx: ToolContext, reply: str) -> str:
+    """Cite only the search results the model listed in its SOURCES_USED line, then remove
+    the line. If the line is missing, fall back to citing every search result."""
+    matches = list(USED_RE.finditer(reply))
+    if matches:
+        used = re.findall(r"S\d+", matches[-1].group(1), re.I)
+        for sid in used:
+            if sid.upper() in ctx.candidates:
+                ctx.cite(ctx.candidates[sid.upper()])
+        reply = USED_RE.sub("", reply)
+    else:
+        for c in ctx.candidates.values():
+            ctx.cite(c)
+    return INLINE_ID_RE.sub("", reply).rstrip()
 
 def _history(req: ChatRequest, last_user_text: str) -> list[dict]:
     turns = req.messages[-HISTORY_TURNS:]
@@ -152,7 +174,7 @@ def run_agent(req: ChatRequest, tag: str = "app") -> ChatResponse:
     if final is None:  # step limit hit: force an answer from what we have
         final = _to_step(_call_model(messages, request_id, tag, tools=TOOL_SCHEMAS, tool_choice="none"))
 
-    reply, out_warnings = guardrails.check_output(final.content or "")
+    reply, out_warnings = guardrails.check_output(_apply_used_sources(ctx, final.content or ""))
     warnings = ctx.warnings + out_warnings
     if check.redactions:
         warnings.append("Personal info (" + ", ".join(check.redactions) + ") was removed from your "
