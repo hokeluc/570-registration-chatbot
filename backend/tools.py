@@ -129,6 +129,7 @@ def search_documents(ctx: ToolContext, query: str, doc_type: str | None = None, 
             "score": round(float(h.get("distance", 0)), 3),
             "text": (e.get("chunk") or "")[:MAX_CHUNK_CHARS],
         })
+    results.sort(key=lambda r: r["score"], reverse=True)  # COSINE metric: higher = more similar
     return {"results": results}
 
 

@@ -184,3 +184,35 @@ def test_injection_patterns_dont_block_normal_questions():
     for q in ["Can you help me send an email to my advisor?", "What should I take next semester?",
               "Draft an email to summarize my current course plan to an advisor."]:
         assert not guardrails.check_input(q).blocked
+
+
+
+@pytest.mark.parametrize("text", [
+    "I got a 56 on my OS test", "My GPA was a 2.5", "I got a D+ in CSCI261", "my grade is C",
+    "I failed CSCI261, can I retake it?", "My friend flunked MATH213", "I didn't pass PHGN100",
+])
+def test_grades_and_failures_redacted(text):
+    out = guardrails.check_input(text)
+    assert "[grade removed]" in out.text and "grade" in out.redactions and not out.blocked
+
+
+@pytest.mark.parametrize("text", [
+    "What grade is a passing grade?", "Do I need a grade of C- or higher?",
+    "I got a lot of credits", "registration failed for me", "Is CSCI128 a 3 credit course?",
+])
+def test_grade_rules_leave_normal_questions_alone(text):
+    out = guardrails.check_input(text)
+    assert out.text == text and out.redactions == []
+
+
+def test_search_results_sorted_by_score(fake, monkeypatch):
+    class Unsorted:
+        def search(self, **kw):
+            mk = lambda d, u: {"distance": d, "entity": {"chunk": "x", "url": u, "title": u,
+                                                         "modified": "2026-01-01", "doc_type": "policy"}}
+            return [[mk(0.2, "https://a.mines.edu"), mk(0.9, "https://b.mines.edu"), mk(0.5, "https://c.mines.edu")]]
+    fake([])
+    monkeypatch.setattr(tools, "milvus_client", lambda: Unsorted())
+    ctx = tools.ToolContext(profile=schemas.StudentProfile(), request_id="t")
+    scores = [r["score"] for r in tools.search_documents(ctx, "q")["results"]]
+    assert scores == sorted(scores, reverse=True)

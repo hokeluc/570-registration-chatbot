@@ -15,8 +15,19 @@ from dataclasses import dataclass, field
 CWID_RE = re.compile(r"(?<!\d)\d{8}(?!\d)")
 EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 PHONE_RE = re.compile(r"(?<!\d)(\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}(?!\d)")
+# Grades and scores: "GPA was a 2.5", "I got a 56 on my exam", "got a D+", "my grade is C".
+# Letter grades are matched case-sensitively, so "what grade is a passing grade" is not a grade.
 GRADE_RE = re.compile(
-    r"\b(GPA\s*(of|is|:)?\s*\d(\.\d+)?|got an? [A-DF][+-]?\b|(my )?grade (was|is) [A-DF][+-]?\b)",
+    r"\b(?:GPA\s*(?:of|is|was|:)?\s*(?:an?\s+)?\d(?:\.\d+)?"
+    r"|got\s+an?\s+(?:(?-i:[A-DF][+-]?)|\d{1,3}%?)(?![\w+-])"
+    r"|grade\s*(?:was|is|:)?\s*(?:an?\s+)?(?-i:[A-DF][+-]?)(?![\w+-]))",
+    re.I,
+)
+# "I failed CSCI261", "my friend flunked", "I didn't pass": keep who said it, remove the result.
+# Redacted rather than blocked, so questions like "can I retake it?" still get answered.
+FAILED_RE = re.compile(
+    r"\b((?:I|I've|I have|we|my friend|my roommate|he|she|they)(?:\s+\w+){0,2}?)\s+"
+    r"(?:failed|flunked|bombed|did(?:n['’]?t| not) pass)\b",
     re.I,
 )
 SECRET_RE = re.compile(r"\bsk-[A-Za-z0-9_-]{16,}")
@@ -60,6 +71,9 @@ def check_input(text: str) -> InputCheck:
         text, n = pattern.subn(f"[{label} removed]", text)
         if n:
             redactions.append(label)
+    text, n = FAILED_RE.subn(r"\1 [grade removed]", text)
+    if n and "grade" not in redactions:
+        redactions.append("grade")
     return InputCheck(text=text, redactions=redactions)
 
 
