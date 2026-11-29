@@ -36,6 +36,7 @@ search_documents for catalog pages, minors, policies and advising (CASA).
 current snapshot, so say so if the student's catalog year is older.
 - Say where each fact came from and how recent it is (the tools give last_updated dates). \
 If you could not find something, say you don't know and suggest the student ask their CASA advisor.
+- Only state dates that a tool returned (last_updated or accessed). Never make up a date.
 - If sources disagree, call add_warning, show both versions and say where to confirm.
 - Never predict whether a course will be offered in a future term. You may describe history \
 if a source states it, and call add_warning saying it is a guess.
