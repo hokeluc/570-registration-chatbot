@@ -16,7 +16,7 @@ See [docs/api-contract.md](docs/api-contract.md) for the request and response fo
 | Folder | Owner | Status |
 |---|---|---|
 | `frontend/` | Person 4: React UI and UX | Done against the mock backend |
-| `backend/` | Person 1: Flask agent loop | _Not started_ |
+| `backend/` | Person 1: Flask agent loop | Working: live-tested with the frontend, tests and eval included |
 | `vector_store/` | Person 2: scraping, embeddings, document search | Vector store built |
 | _(TBD)_ | Person 3: Minesflow data and structured tools | _Not started_ |
 | `docs/` | Shared: API contract, plans | |
@@ -39,7 +39,38 @@ npm run dev        # open the link it prints, e.g. http://localhost:5173
 - Flow: a 4-step onboarding (entry term, grad year, major/track, minors, catalog year, completed courses) leads into the chat. Chat replies show sources with dates, warnings, Accept/Reject cards for profile updates, and email drafts with a Copy button.
 
 ## Backend
-_Person 1: add setup and run steps here._
+Flask app with a fixed tool-calling agent loop: up to `AGENT_MAX_STEPS` (default 5) model calls that may use tools, then one forced final answer. Model: `gpt-6-luna` via OpenAI chat completions with `reasoning_effort="none"` (required for function tools on that endpoint).
+
+```bash
+python3 -m venv venv && source venv/bin/activate     # Python 3.11+
+pip install -r requirements.txt
+cp backend/.env.example backend/.env                 # then add the team key to backend/.env
+cd backend
+PORT=5001 python app.py                              # serves /api/chat and /api/options
+```
+Then put `VITE_USE_MOCK=false` in `frontend/.env.local` and run the frontend (it proxies `/api` to port 5001).
+
+| File | What it does |
+|---|---|
+| `chat.py` | `POST /api/chat`: validates the request, runs the agent, returns the contract's JSON. Never logs message text. |
+| `agent.py` | System prompt (with the student profile), the agent loop, and `run_baseline` (same model, no tools or retrieval) for evaluation. |
+| `tools.py` | `search_documents` (Milvus `store.db`), `get_course` and `get_flowchart` (Minesflow, basic versions for Person 3 to extend), `propose_profile_update`, `add_warning`. Citations come from tool results, deduplicated by URL. |
+| `schemas.py` | Pydantic models for the request, response, `ProfileUpdate` and `AgentStep`. |
+| `guardrails.py` | Input: blocks prompt-injection attempts without calling the model; redacts CWIDs, emails, phone numbers and grades. Output: redacts IDs, non-Mines emails and keys; warns if a reply claims it sent or registered something. |
+| `usage_log.py` | Logs tokens, latency and cost for every model and embedding call to `backend/logs/usage.jsonl`. Run `python usage_log.py` for a summary. |
+
+**Tests:** `cd backend && python -m pytest -q`. These use a fake model and need no key.
+
+**Evaluation:** `python eval/run_eval.py` runs `eval/cases.jsonl` against the agent and the baseline and writes `eval/results.csv` (git-ignored). The metric is keyword recall, with spaces ignored. Try `--limit 3` first. To add a test case, add one line to `cases.jsonl`.
+
+| Run (Nov 29, 9 cases, average of 2 runs) | Mean keyword recall |
+|---|---|
+| Agent (tools + retrieval + guardrails) | 0.92 |
+| Baseline (same model, no tools) | 0.19 |
+
+Measured cost: about $0.0003 per question (gpt-6-luna at $0.10 / $0.50 per 1M input/output tokens).
+
+> **Note:** running the backend makes Milvus rewrite files in `backend/vector_store/store.db/`. Don't commit those changes. Stage files by name instead of using `git add .`.
 
 ## Vector store / document search
 _Person 2: add setup and run steps here (scraper, `creating_embeddings.ipynb`, `store.db`)._
