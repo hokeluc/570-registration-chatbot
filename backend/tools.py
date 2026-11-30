@@ -2,12 +2,14 @@
 
 - search_documents        Milvus-lite vector store (Person 2's store.db)
 - get_course              Minesflow combined_courses.json (prereqs, coreqs, credits)
-- get_flowchart           Minesflow semester plan for a major/track
+- get_flowchart           semester plan for a major/track (official CS chart or Minesflow)
+- get_remaining_courses   degree progress: credits and requirements still open
+- check_prerequisites     compare a course's prerequisites with completed courses
 - propose_profile_update  queue a change the student must Accept in the UI
 - add_warning             show a red callout above the reply
 
-The Minesflow tools here are a simple first version so the backend works end to end.
-Person 3 can extend or replace them; keep the same names/return shape if possible.
+Track selection and prerequisite checks live in minesflow/planner.py; flowchart plans and
+degree progress live in minesflow/progress.py.
 
 Every tool returns a JSON-able dict. Tools record citations / updates / warnings on the
 ToolContext, so the agent builds the response from what tools actually returned, not
@@ -23,7 +25,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from options import resolve_track_file
+from minesflow import planner, progress
 from schemas import Citation, ProfileUpdate, StudentProfile
 from usage_log import log_call
 
@@ -34,7 +36,8 @@ SCRAPE_REPORT = HERE / "vector_store" / "scrape_report.json"
 COLLECTION = "chatbot"
 EMBED_MODEL = os.environ.get("EMBED_MODEL", "text-embedding-3-small")
 MINESFLOW_URL = "https://minesflow.com"
-MINESFLOW_ACCESSED = os.environ.get("MINESFLOW_ACCESSED")  # ISO date the export was run, if known
+# ISO date of the Minesflow export, shown in citations
+MINESFLOW_ACCESSED = os.environ.get("MINESFLOW_ACCESSED") or planner.DATA_ACCESSED
 MAX_CHUNK_CHARS = 2500  # keep tool results (and cost) small
 CITE_MARGIN = float(os.environ.get("CITE_MARGIN", "1"))  # keep results within this of the best score
 MAX_RESULTS = int(os.environ.get("MAX_SEARCH_RESULTS", "5"))  # most results returned (and cited) per search
@@ -113,8 +116,26 @@ def _courses() -> dict:
     return json.loads((EXPORT_DIR / "combined_courses.json").read_text())
 
 
-def _norm_code(code: str) -> str:
-    return re.sub(r"[\s\-_]", "", code).upper()
+_norm_code = planner.norm_code
+
+
+def _resolve_code(code: str) -> str:
+    return planner.resolve_code(code, _courses())
+
+
+def _cite_course(ctx: ToolContext, code: str):
+    ctx.cite(Citation(title=f"{code} – Minesflow course data", url=f"{MINESFLOW_URL}/#{code}",
+                      accessed=MINESFLOW_ACCESSED))
+    _cite_catalog(ctx, code)
+
+
+def _cite_catalog(ctx: ToolContext, code: str):
+    """Cite the department's catalog course page (its address isn't just the course prefix)."""
+    prefix = re.match(r"[A-Z]+", code).group(0)
+    data = planner.catalog()
+    if prefix in data["sources"]:
+        ctx.cite(Citation(title=f"{prefix} courses – Mines catalog", url=data["sources"][prefix],
+                          accessed=data["accessed"]))
 
 
 # ---------------- tools ----------------
@@ -153,42 +174,72 @@ def search_documents(ctx: ToolContext, query: str, doc_type: str | None = None, 
 
 
 def get_course(ctx: ToolContext, code: str) -> dict:
-    code = _norm_code(code)
+    typed, code = _norm_code(code), _resolve_code(code)
     course = _courses().get(code)
     if not course:
         return {"found": False, "code": code,
-                "note": "Not in Minesflow data. Try search_documents with doc_type='course'."}
-    prefix = re.match(r"[A-Z]+", code).group(0).lower()
-    ctx.cite(Citation(title=f"{code} – Minesflow course data", url=f"{MINESFLOW_URL}/#{code}",
-                      accessed=MINESFLOW_ACCESSED))
-    ctx.cite(Citation(title=f"{prefix.upper()} courses – Mines catalog",
-                      url=f"https://catalog.mines.edu/coursesaz/{prefix}/"))
-    return {"found": True, "code": code, **{k: course.get(k) for k in
-            ("title", "credits", "prereqs", "coreqs", "postreqs", "desc")}}
+                "note": "Not in Minesflow data. Try search_documents with doc_type='course'.",
+                **({"approval_note": planner.LEVEL_500_NOTE} if planner.is_500_level(code) else {})}
+    _cite_course(ctx, code)
+    out = {"found": True, "code": code, **{k: course.get(k) for k in
+           ("title", "credits", "prereqs", "coreqs", "postreqs", "desc")}}
+    for k in ("prereqs", "coreqs"):
+        out[k] = planner.group_alternatives(
+            [planner.correct_codes(r, _courses()) for r in out[k] or []])
+    out["equivalent_courses"] = planner.equivalents(code)
+    if typed != code:
+        out["interpreted_from"] = typed
+    if planner.is_500_level(code):
+        out["approval_note"] = planner.LEVEL_500_NOTE
+    return out
+
+
+def check_prerequisites(ctx: ToolContext, code: str) -> dict:
+    result = planner.check_prerequisites(code, ctx.profile.completed_courses, _courses())
+    if result["found"]:
+        _cite_course(ctx, result["code"])
+        for swap in result["substitutions"]:
+            _cite_catalog(ctx, swap["required"])
+    return result
+
+
+def _load_plan(ctx: ToolContext, major: str | None, track: str | None):
+    """(plan, None) with its citation recorded, or (None, error result)."""
+    choice = planner.select_flowchart(ctx.profile.majors, ctx.profile.track, major, track)
+    if not choice["found"]:
+        return None, choice
+    plan = progress.build_plan(choice, ctx.profile.catalog_year)
+    if plan["source"] == "official":
+        ctx.cite(Citation(title=f"CS {plan['catalog_year']} Curriculum Flowchart", url=plan["url"],
+                          catalog_year=plan["catalog_year"],
+                          accessed=progress.official_data()["accessed"]))
+    else:
+        ctx.cite(Citation(title=f"{plan['name']} – Minesflow flowchart",
+                          url=f"{MINESFLOW_URL}/#{choice['file'].removesuffix('.json')}",
+                          accessed=MINESFLOW_ACCESSED))
+    return plan, None
 
 
 def get_flowchart(ctx: ToolContext, major: str | None = None, track: str | None = None) -> dict:
-    major = major or (ctx.profile.majors[0] if ctx.profile.majors else None)
-    track = track or ctx.profile.track or "General"
-    if not major:
-        return {"found": False, "note": "No major given and none in the profile."}
-    fname = resolve_track_file(major, track)
-    if not fname:
-        return {"found": False, "major": major, "track": track,
-                "note": "No Minesflow flowchart for this major/track. Use search_documents instead."}
-    plan = json.loads((EXPORT_DIR / fname).read_text())
-    ctx.cite(Citation(title=f"{plan['name']} – Minesflow flowchart",
-                      url=f"{MINESFLOW_URL}/#{fname.removesuffix('.json')}",
-                      accessed=MINESFLOW_ACCESSED))
-    done = {_norm_code(c) for c in ctx.profile.completed_courses}
-    semesters = [{
-        "semester": f"{s['year']} {s['term']}",
-        "courses": [{"code": c["code"], "title": c.get("title"), "credits": c.get("credits"),
-                     "completed": _norm_code(c["code"]) in done} for c in s["courses"]],
-    } for s in plan["semesters"]]
-    return {"found": True, "name": plan["name"], "semesters": semesters,
-            "track_requirements": plan.get("track_requirements"),
-            "note": "Minesflow holds one current snapshot; it is not specific to a catalog year."}
+    plan, error = _load_plan(ctx, major, track)
+    if error:
+        return error
+    return progress.flowchart_view(plan, ctx.profile.completed_courses, _courses())
+
+
+def get_remaining_courses(ctx: ToolContext, major: str | None = None, track: str | None = None,
+                          placements: list[dict] | None = None) -> dict:
+    plan, error = _load_plan(ctx, major, track)
+    if error:
+        return error
+    result = progress.progress_report(plan, ctx.profile.completed_courses, _courses(),
+                                      placements or [])
+    for swap in result["substitutions"]:
+        _cite_catalog(ctx, swap["counts_as"])
+    for p in result["placements_applied"]:
+        add_warning(ctx, f"{p['course']} was counted toward {p['slot']} because you asked. It "
+                         "might not apply to your degree; confirm with your CASA advisor.")
+    return result
 
 
 def propose_profile_update(ctx: ToolContext, field: str, op: str, value, reason: str) -> dict:
@@ -198,10 +249,15 @@ def propose_profile_update(ctx: ToolContext, field: str, op: str, value, reason:
         upd = ProfileUpdate(field=field, op=op, value=value, reason=reason)
     except ValidationError as e:
         return {"ok": False, "error": e.errors()[0]["msg"]}
+    note = "The student will be asked to accept or reject this change."
     if upd.field == "completed_courses":
-        upd.value = _norm_code(str(upd.value))
+        typed = _norm_code(str(upd.value))
+        # Only additions are corrected: a removal has to match what the profile holds.
+        upd.value = _resolve_code(typed) if upd.op == "add" else typed
+        if upd.value != typed:
+            note += f" '{typed}' was read as '{upd.value}'; tell the student."
     ctx.profile_updates.append(upd)
-    return {"ok": True, "note": "The student will be asked to accept or reject this change."}
+    return {"ok": True, "note": note}
 
 
 def add_warning(ctx: ToolContext, message: str) -> dict:
@@ -213,6 +269,8 @@ TOOLS = {
     "search_documents": search_documents,
     "get_course": get_course,
     "get_flowchart": get_flowchart,
+    "get_remaining_courses": get_remaining_courses,
+    "check_prerequisites": check_prerequisites,
     "propose_profile_update": propose_profile_update,
     "add_warning": add_warning,
 }
@@ -240,9 +298,27 @@ TOOL_SCHEMAS = [
         "and courses it unlocks.",
         {"code": {"type": "string", "description": "Course code, e.g. CSCI306"}}, ["code"]),
     _fn("get_flowchart",
-        "Get the semester-by-semester flowchart for a major and track from Minesflow. "
-        "Defaults to the student's profile. Marks courses the student has completed.",
+        "Get the semester-by-semester flowchart for a major and track (official flowchart for "
+        "Computer Science, otherwise Minesflow). "
+        "Defaults to the student's first major and track. Marks courses the student has "
+        "completed. If found is false, it may list available_tracks to choose from.",
         {"major": {"type": "string"}, "track": {"type": "string"}}, []),
+    _fn("get_remaining_courses",
+        "Degree progress for the student: credits completed and remaining, requirements still "
+        "open by semester, and completed courses that don't fit. Use for 'what do I have left', "
+        "'how many credits' or 'where am I on my flowchart'. Only pass placements when the "
+        "student has said where a course should count.",
+        {"major": {"type": "string"}, "track": {"type": "string"},
+         "placements": {"type": "array", "items": {
+             "type": "object", "additionalProperties": False, "required": ["course", "slot_id"],
+             "properties": {"course": {"type": "string"},
+                            "slot_id": {"type": "string", "description": "e.g. R12"}}}}},
+        []),
+    _fn("check_prerequisites",
+        "Check whether the student can take a course: compares its prerequisites and "
+        "corequisites with the completed courses in their profile. Use for 'can I take X' or "
+        "'what am I missing for X'. Report 'verify' items as unconfirmed.",
+        {"code": {"type": "string", "description": "Course code, e.g. CSCI306"}}, ["code"]),
     _fn("propose_profile_update",
         "Propose a change to the student's profile (e.g. they said they took a course). "
         "The student must accept it; never assume it was applied. List fields (completed_courses, "
