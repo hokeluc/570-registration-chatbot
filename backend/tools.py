@@ -4,6 +4,7 @@
 - get_course              Minesflow combined_courses.json (prereqs, coreqs, credits)
 - get_flowchart           semester plan for a major/track (official CS chart or Minesflow)
 - get_remaining_courses   degree progress: credits and requirements still open
+- plan_semesters          table of suggested courses for one or more future semesters
 - check_prerequisites     compare a course's prerequisites with completed courses
 - propose_profile_update  queue a change the student must Accept in the UI
 - add_warning             show a red callout above the reply
@@ -25,7 +26,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from minesflow import planner, progress
+from minesflow import planner, progress, semesters as semester_planner
 from schemas import Citation, ProfileUpdate, StudentProfile
 from usage_log import log_call
 
@@ -194,8 +195,11 @@ def get_course(ctx: ToolContext, code: str) -> dict:
     return out
 
 
-def check_prerequisites(ctx: ToolContext, code: str) -> dict:
-    result = planner.check_prerequisites(code, ctx.profile.completed_courses, _courses())
+def check_prerequisites(ctx: ToolContext, code: str, planned: list[str] | None = None) -> dict:
+    result = planner.check_prerequisites(
+        code, [*ctx.profile.completed_courses, *(planned or [])], _courses())
+    if planned:
+        result["assumed_passed"] = planned
     if result["found"]:
         _cite_course(ctx, result["code"])
         for swap in result["substitutions"]:
@@ -203,12 +207,13 @@ def check_prerequisites(ctx: ToolContext, code: str) -> dict:
     return result
 
 
-def _load_plan(ctx: ToolContext, major: str | None, track: str | None):
+def _load_plan(ctx: ToolContext, major: str | None, track: str | None,
+               catalog_year: str | None = None):
     """(plan, None) with its citation recorded, or (None, error result)."""
     choice = planner.select_flowchart(ctx.profile.majors, ctx.profile.track, major, track)
     if not choice["found"]:
         return None, choice
-    plan = progress.build_plan(choice, ctx.profile.catalog_year)
+    plan = progress.build_plan(choice, catalog_year or ctx.profile.catalog_year)
     if plan["source"] == "official":
         ctx.cite(Citation(title=f"CS {plan['catalog_year']} Curriculum Flowchart", url=plan["url"],
                           catalog_year=plan["catalog_year"],
@@ -220,8 +225,9 @@ def _load_plan(ctx: ToolContext, major: str | None, track: str | None):
     return plan, None
 
 
-def get_flowchart(ctx: ToolContext, major: str | None = None, track: str | None = None) -> dict:
-    plan, error = _load_plan(ctx, major, track)
+def get_flowchart(ctx: ToolContext, major: str | None = None, track: str | None = None,
+                  catalog_year: str | None = None) -> dict:
+    plan, error = _load_plan(ctx, major, track, catalog_year)
     if error:
         return error
     return progress.flowchart_view(plan, ctx.profile.completed_courses, _courses())
@@ -240,6 +246,18 @@ def get_remaining_courses(ctx: ToolContext, major: str | None = None, track: str
         add_warning(ctx, f"{p['course']} was counted toward {p['slot']} because you asked. It "
                          "might not apply to your degree; confirm with your CASA advisor.")
     return result
+
+
+def plan_semesters(ctx: ToolContext, major: str | None = None, track: str | None = None,
+                   semesters: int = 1, target_credits: int | None = None,
+                   planned: list[str] | None = None,
+                   placements: list[dict] | None = None) -> dict:
+    plan, error = _load_plan(ctx, major, track)
+    if error:
+        return error
+    return semester_planner.plan_semesters(
+        plan, ctx.profile.completed_courses, _courses(), planned or [], semesters,
+        target_credits, placements or [])
 
 
 def propose_profile_update(ctx: ToolContext, field: str, op: str, value, reason: str) -> dict:
@@ -270,6 +288,7 @@ TOOLS = {
     "get_course": get_course,
     "get_flowchart": get_flowchart,
     "get_remaining_courses": get_remaining_courses,
+    "plan_semesters": plan_semesters,
     "check_prerequisites": check_prerequisites,
     "propose_profile_update": propose_profile_update,
     "add_warning": add_warning,
@@ -301,8 +320,11 @@ TOOL_SCHEMAS = [
         "Get the semester-by-semester flowchart for a major and track (official flowchart for "
         "Computer Science, otherwise Minesflow). "
         "Defaults to the student's first major and track. Marks courses the student has "
-        "completed. If found is false, it may list available_tracks to choose from.",
-        {"major": {"type": "string"}, "track": {"type": "string"}}, []),
+        "completed. If found is false, it may list available_tracks to choose from. To compare "
+        "catalog years, call it once for each year.",
+        {"major": {"type": "string"}, "track": {"type": "string"},
+         "catalog_year": {"type": "string",
+                          "description": "e.g. 2024-2025; defaults to the student's"}}, []),
     _fn("get_remaining_courses",
         "Degree progress for the student: credits completed and remaining, requirements still "
         "open by semester, and completed courses that don't fit. Use for 'what do I have left', "
@@ -314,11 +336,33 @@ TOOL_SCHEMAS = [
              "properties": {"course": {"type": "string"},
                             "slot_id": {"type": "string", "description": "e.g. R12"}}}}},
         []),
+    _fn("plan_semesters",
+        "Plan future semesters: returns a ready-made table with courses, semesters and credit "
+        "totals. Use for 'what should I take next', 'the semester after', a particular "
+        "upcoming term, or 'plan the rest of my degree'.",
+        {"major": {"type": "string"}, "track": {"type": "string"},
+         "semesters": {"type": "integer",
+                       "description": "How many to plan (default 1); 0 for the rest of the degree"},
+         "target_credits": {"type": "integer", "description": "Only if the student asks"},
+         "planned": {"type": "array", "items": {"type": "string"},
+                     "description": "Everything already planned earlier in this chat, counted "
+                                    "as passed: course codes, and for elective rows the name "
+                                    "shown in the table (e.g. 'Free Elective', once per row)"},
+         "placements": {"type": "array", "items": {
+             "type": "object", "additionalProperties": False, "required": ["course", "slot_id"],
+             "properties": {"course": {"type": "string"},
+                            "slot_id": {"type": "string"}}}}},
+        []),
     _fn("check_prerequisites",
         "Check whether the student can take a course: compares its prerequisites and "
         "corequisites with the completed courses in their profile. Use for 'can I take X' or "
-        "'what am I missing for X'. Report 'verify' items as unconfirmed.",
-        {"code": {"type": "string", "description": "Course code, e.g. CSCI306"}}, ["code"]),
+        "'what am I missing for X'. Report 'verify' items as unconfirmed. Not for checking a "
+        "plan_semesters table, which is already checked.",
+        {"code": {"type": "string", "description": "Course code, e.g. CSCI306"},
+         "planned": {"type": "array", "items": {"type": "string"},
+                     "description": "Courses planned before this one in the chat, to count as "
+                                    "passed"}},
+        ["code"]),
     _fn("propose_profile_update",
         "Propose a change to the student's profile (e.g. they said they took a course). "
         "The student must accept it; never assume it was applied. List fields (completed_courses, "

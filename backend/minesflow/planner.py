@@ -262,16 +262,22 @@ def evaluate_requirement(text: str, completed: set[str]):
 def _implied_courses(completed: set[str], courses: dict) -> dict[str, str]:
     """code -> a completed course whose prerequisite chain mentions that code."""
     implied = {}
+    satisfied = completed | {e for c in completed for e in equivalents(c)}
     for done in sorted(completed):
         stack, seen = [done], set()
         while stack:
             for req in courses.get(stack.pop(), {}).get("prereqs", []):
-                for code in COURSE_CODE_RE.findall(correct_codes(req, courses)):
+                req = correct_codes(req, courses)
+                codes = COURSE_CODE_RE.findall(req)
+                if evaluate_requirement(req, satisfied) is True:
+                    # Met by listed courses, so the other alternatives aren't implied.
+                    codes = [c for c in codes if c in satisfied]
+                for code in codes:
                     if code in seen:
                         continue
                     seen.add(code)
                     stack.append(code)
-                    if code not in completed:
+                    if code not in satisfied:
                         implied.setdefault(code, done)
     return implied
 

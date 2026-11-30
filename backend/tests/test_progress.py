@@ -261,3 +261,18 @@ def test_system_prompt_names_every_minesflow_tool():
     for name in ("get_course", "check_prerequisites", "get_flowchart", "get_remaining_courses"):
         assert name in agent.SYSTEM_PROMPT
     agent.SYSTEM_PROMPT.format(today="2026-11-29", profile="x")  # no stray braces
+
+
+def test_flowchart_for_another_catalog_year():
+    ctx = context(year="2025-2026")
+    older = tools.get_flowchart(ctx, catalog_year="2024-2025")
+    own = tools.get_flowchart(ctx)
+    assert "HASS200" in json.dumps(older) and "HASS215" in json.dumps(own)
+    assert older["catalog_year"] == "2024-2025" and own["catalog_year"] == "2025-2026"
+    assert [c.catalog_year for c in ctx.citations.values()] == ["2024-2025", "2025-2026"]
+    assert ctx.profile.catalog_year == "2025-2026"  # the profile is not changed
+
+
+def test_uncovered_catalog_year_says_so():
+    out = tools.get_flowchart(context(), catalog_year="2022-2023")
+    assert out["source"] == "minesflow" and "2022-2023" in out["note"]

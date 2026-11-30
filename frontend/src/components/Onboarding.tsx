@@ -75,7 +75,7 @@ export default function Onboarding({ initial, onDone, onCancel }: Props) {
       const bad = courses
         .split(/[,\n]/)
         .map((c) => c.replace(/\s+/g, '').toUpperCase())
-        .filter((c) => c && !/^[A-Z]{4}\d{3}[A-Z]?$/.test(c))
+        .filter((c) => c && !/^[A-Z]{3,4}\d{3}[A-Z]?$/.test(c)) //updated to include 3 letter courses (eg. CSM101)
       if (bad.length)
         return `Please list course codes only, like CSCI101 (no grades or IDs). Check: ${bad.slice(0, 3).join(', ')}`
     }

@@ -43,8 +43,8 @@ const RULES: Rule[] = [
   // "my GPA is 3.2", "GPA: 2.85", "I have a 3.4 GPA"
   { kind: 'grade', re: /((?:[Mm]y\s+)?(?:cumulative\s+|overall\s+|major\s+)?GPA\s*(?:is|was|of|:|=)\s*(?:about|around|like|a)?\s*)([0-4]\.\d{1,2})/gi },
   { kind: 'grade', re: /((?:[Hh]ave|[Gg]ot|[Hh]ad)\s+an?\s+)([0-4]\.\d{1,2})(?=\s*GPA)/g },
-  // "CSCI101: B", "MATH111 - A-"
-  { kind: 'grade', re: new RegExp(`(\\b[A-Z]{4}\\s?\\d{3}\\s*[:=–-]\\s*)([A-DF][+-]?)${B}(?!\\s+[a-z])`, 'g') },
+  // "CSCI101: B", "MATH111 - A-", "CSM202: C"
+  { kind: 'grade', re: new RegExp(`(\\b[A-Z]{3,4}\\s?\\d{3}\\s*[:=–-]\\s*)([A-DF][+-]?)${B}(?!\\s+[a-z])`, 'g') },
   // "I failed CSCI261"
   { kind: 'grade', re: /(\b[Ii]\s+(?:have\s+)?)(failed|flunked)\b/g },
 

@@ -235,3 +235,9 @@ def test_profile_update_corrects_additions_only():
     tools.propose_profile_update(ctx, "completed_courses", "remove", "CSC128", "x")
     assert [u.value for u in ctx.profile_updates] == ["CSCI128", "CSC128"]
     assert "read as 'CSCI128'" in added["note"]
+
+
+def test_unused_alternative_is_not_implied():
+    # CSCI220 needs "CSCI358 OR MATH334"; completing it with CSCI358 says nothing about MATH334.
+    done = {"MATH111", "MATH112", "MATH213", "CSCI128", "CSCI200", "CSCI358", "CSCI220"}
+    assert "MATH334" not in planner._implied_courses(done, tools._courses())
