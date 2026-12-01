@@ -1,0 +1,8681 @@
+{
+ "accessed": "2026-11-29",
+ "sources": {
+  "AMFG": "https://catalog.mines.edu/coursesaz/advmanufacturing/",
+  "AFGN": "https://catalog.mines.edu/coursesaz/airforce/",
+  "BIOL": "https://catalog.mines.edu/coursesaz/biol/",
+  "CHGN": "https://catalog.mines.edu/coursesaz/chem/",
+  "CBEN": "https://catalog.mines.edu/coursesaz/chemeng/",
+  "CHGC": "https://catalog.mines.edu/coursesaz/chemgeo/",
+  "CEEN": "https://catalog.mines.edu/coursesaz/civileng/",
+  "LICM": "https://catalog.mines.edu/coursesaz/communications/",
+  "CSCI": "https://catalog.mines.edu/coursesaz/compsci/",
+  "CSED": "https://catalog.mines.edu/coursesaz/csed/",
+  "CSM": "https://catalog.mines.edu/coursesaz/csm/",
+  "DSCI": "https://catalog.mines.edu/coursesaz/datascience/",
+  "EBGN": "https://catalog.mines.edu/coursesaz/econ/",
+  "EENG": "https://catalog.mines.edu/coursesaz/electeng/",
+  "ENGY": "https://catalog.mines.edu/coursesaz/energy/",
+  "EDNS": "https://catalog.mines.edu/coursesaz/engdesign/",
+  "FEGN": "https://catalog.mines.edu/coursesaz/fegn/",
+  "LIFL": "https://catalog.mines.edu/coursesaz/foreignlang/",
+  "GEGX": "https://catalog.mines.edu/coursesaz/geochmex/",
+  "GOGN": "https://catalog.mines.edu/coursesaz/geoeng/",
+  "GEGN": "https://catalog.mines.edu/coursesaz/geoleng/",
+  "GEOL": "https://catalog.mines.edu/coursesaz/geology/",
+  "GPGN": "https://catalog.mines.edu/coursesaz/geophyseng/",
+  "HNRS": "https://catalog.mines.edu/coursesaz/honors/",
+  "HASS": "https://catalog.mines.edu/coursesaz/humanities/",
+  "MAED": "https://catalog.mines.edu/coursesaz/maed/",
+  "MLGN": "https://catalog.mines.edu/coursesaz/materialsci/",
+  "MATH": "https://catalog.mines.edu/coursesaz/math/",
+  "MEGN": "https://catalog.mines.edu/coursesaz/mecheng/",
+  "MTGN": "https://catalog.mines.edu/coursesaz/meteng/",
+  "MSGN": "https://catalog.mines.edu/coursesaz/militarysci/",
+  "MNGN": "https://catalog.mines.edu/coursesaz/miningeng/",
+  "LIMU": "https://catalog.mines.edu/coursesaz/music/",
+  "NUGN": "https://catalog.mines.edu/coursesaz/nucleareng/",
+  "GEOC": "https://catalog.mines.edu/coursesaz/oceanography/",
+  "ORWE": "https://catalog.mines.edu/coursesaz/orwe/",
+  "PEGN": "https://catalog.mines.edu/coursesaz/petroleumeng/",
+  "PAGN": "https://catalog.mines.edu/coursesaz/physact/",
+  "PHGN": "https://catalog.mines.edu/coursesaz/physics/",
+  "ROBO": "https://catalog.mines.edu/coursesaz/robotics/",
+  "SCED": "https://catalog.mines.edu/coursesaz/sced/",
+  "SPRS": "https://catalog.mines.edu/coursesaz/spaceresources/",
+  "SYGN": "https://catalog.mines.edu/coursesaz/systems/"
+ },
+ "courses": {
+  "AFGN101": {
+   "title": "HERITAGE AND VALUES I",
+   "equivalent": []
+  },
+  "AFGN102": {
+   "title": "HERITAGE AND VALUES II",
+   "equivalent": []
+  },
+  "AFGN201": {
+   "title": "TEAM AND LEADERSHIP FUNDAMENTA",
+   "equivalent": []
+  },
+  "AFGN202": {
+   "title": "TEAM AND LEADERSHIP FUNDAMENTALS II",
+   "equivalent": []
+  },
+  "AFGN301": {
+   "title": "LEADING PEOPLE AND EFFECTIVE COMMUNICATION I",
+   "equivalent": []
+  },
+  "AFGN302": {
+   "title": "LEADING PEOPLE AND EFFECTIVE COMMUNICATION II",
+   "equivalent": []
+  },
+  "AFGN401": {
+   "title": "NATIONAL SECURITY, LEADERSHIP RESPONSIBILITIES, COMMISSIONING PREPARATION I",
+   "equivalent": []
+  },
+  "AFGN402": {
+   "title": "NATIONAL SECURITY, LEADERSHIP RESPONSIBILITIES, COMMISSIONING PREPARATION II",
+   "equivalent": []
+  },
+  "AMFG501": {
+   "title": "ADDITIVE MANUFACTURING PROCESSES",
+   "equivalent": []
+  },
+  "AMFG510": {
+   "title": "OFF EARTH ADDITIVE MANUFACTURING",
+   "equivalent": []
+  },
+  "AMFG511": {
+   "title": "DATA DRIVEN ADVANCED MANUFACTURING",
+   "equivalent": []
+  },
+  "AMFG521": {
+   "title": "DESIGN FOR ADDITIVE MANUFACTURING",
+   "equivalent": []
+  },
+  "AMFG522": {
+   "title": "LEAN MANUFACTURING",
+   "equivalent": []
+  },
+  "AMFG523": {
+   "title": "DESIGN AND ANALYSIS OF EXPERIMENTS",
+   "equivalent": []
+  },
+  "AMFG531": {
+   "title": "MATERIALS FOR ADDITIVE MANUFACTURING",
+   "equivalent": []
+  },
+  "AMFG541": {
+   "title": "ADDITIVE MANUFACTURING PROJECT",
+   "equivalent": []
+  },
+  "AMFG592": {
+   "title": "ADDITIVE MANUFACTURING BUILD PREPARATION",
+   "equivalent": []
+  },
+  "AMFG598": {
+   "title": "SPECIAL TOPICS IN ADVANCED MANUFACTURING",
+   "equivalent": []
+  },
+  "AMFG599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "BIOL300": {
+   "title": "QUANTITATIVE BIOLOGY I",
+   "equivalent": []
+  },
+  "BIOL301": {
+   "title": "QUANTITATIVE BIOLOGY II",
+   "equivalent": []
+  },
+  "BIOL398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "BIOL399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "BIOL410": {
+   "title": "ENTREPRENEURSHIP IN THE BIOLOGICAL SCIENCES SEMINAR",
+   "equivalent": []
+  },
+  "BIOL412": {
+   "title": "ENTREPRENEURSHIP IN THE BIOLOGICAL SCIENCES",
+   "equivalent": []
+  },
+  "BIOL415": {
+   "title": "QUANTITATIVE BIOSCIENCES AND ENGINEERING FIELD SESSION",
+   "equivalent": []
+  },
+  "BIOL490": {
+   "title": "QUANTITATIVE BIOSCIENCES & ENGINEERING UNDERGRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "BIOL491": {
+   "title": "QBE CAPSTONE DESIGN",
+   "equivalent": []
+  },
+  "BIOL498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "BIOL499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "BIOL500": {
+   "title": "CELL BIOLOGY AND BIOCHEMISTRY",
+   "equivalent": []
+  },
+  "BIOL501": {
+   "title": "ADVANCED BIOCHEMISTRY",
+   "equivalent": []
+  },
+  "BIOL510": {
+   "title": "BIOINFORMATICS",
+   "equivalent": []
+  },
+  "BIOL520": {
+   "title": "SYSTEMS BIOLOGY",
+   "equivalent": []
+  },
+  "BIOL590": {
+   "title": "QUANTITATIVE BIOSCIENCES + ENGINEERING GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "BIOL598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "BIOL599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "BIOL707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "CBEN110": {
+   "title": "FUNDAMENTALS OF BIOLOGY I",
+   "equivalent": [
+    "BIOL110"
+   ]
+  },
+  "CBEN120": {
+   "title": "FUNDAMENTALS OF BIOLOGY II",
+   "equivalent": [
+    "CBEN323"
+   ]
+  },
+  "CBEN121": {
+   "title": "GENERAL BIOLOGY II LABORATORY",
+   "equivalent": []
+  },
+  "CBEN198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CBEN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CBEN200": {
+   "title": "COMPUTATIONAL METHODS IN CHEMICAL ENGINEERING",
+   "equivalent": []
+  },
+  "CBEN201": {
+   "title": "MATERIAL AND ENERGY BALANCES",
+   "equivalent": [
+    "CHEN201"
+   ]
+  },
+  "CBEN210": {
+   "title": "INTRO TO THERMODYNAMICS",
+   "equivalent": []
+  },
+  "CBEN298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CBEN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CBEN304": {
+   "title": "ANATOMY AND PHYSIOLOGY",
+   "equivalent": [
+    "CBEN404"
+   ]
+  },
+  "CBEN305": {
+   "title": "ANATOMY AND PHYSIOLOGY LAB",
+   "equivalent": [
+    "CBEN405"
+   ]
+  },
+  "CBEN307": {
+   "title": "FLUID MECHANICS",
+   "equivalent": []
+  },
+  "CBEN310": {
+   "title": "INTRODUCTION TO BIOMEDICAL ENGINEERING",
+   "equivalent": []
+  },
+  "CBEN311": {
+   "title": "NEUROSCIENCE",
+   "equivalent": []
+  },
+  "CBEN312": {
+   "title": "UNIT OPERATIONS LABORATORY",
+   "equivalent": []
+  },
+  "CBEN313": {
+   "title": "UNIT OPERATIONS LABORATORY",
+   "equivalent": []
+  },
+  "CBEN314": {
+   "title": "CHEMICAL ENGINEERING HEAT AND MASS TRANSFER",
+   "equivalent": []
+  },
+  "CBEN315": {
+   "title": "INTRODUCTION TO ELECTROCHEMICAL ENGINEERING",
+   "equivalent": []
+  },
+  "CBEN320": {
+   "title": "CELL BIOLOGY AND PHYSIOLOGY",
+   "equivalent": [
+    "CBEN410"
+   ]
+  },
+  "CBEN321": {
+   "title": "GENETICS",
+   "equivalent": []
+  },
+  "CBEN322": {
+   "title": "BIOLOGICAL PSYCHOLOGY",
+   "equivalent": []
+  },
+  "CBEN324": {
+   "title": "INTRODUCTION TO BREWING SCIENCE",
+   "equivalent": []
+  },
+  "CBEN325": {
+   "title": "MCAT REVIEW",
+   "equivalent": []
+  },
+  "CBEN331": {
+   "title": "GENETICS LABORATORY",
+   "equivalent": []
+  },
+  "CBEN340": {
+   "title": "COOPERATIVE EDUCATION",
+   "equivalent": []
+  },
+  "CBEN350": {
+   "title": "HONORS UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "CBEN351": {
+   "title": "HONORS UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "CBEN357": {
+   "title": "CHEMICAL ENGINEERING THERMODYNAMICS",
+   "equivalent": []
+  },
+  "CBEN358": {
+   "title": "CHEMICAL ENGINEERING THERMODYNAMICS LABORATORY",
+   "equivalent": []
+  },
+  "CBEN360": {
+   "title": "BIOPROCESS ENGINEERING",
+   "equivalent": []
+  },
+  "CBEN365": {
+   "title": "INTRODUCTION TO CHEMICAL ENGINEERING PRACTICE",
+   "equivalent": []
+  },
+  "CBEN368": {
+   "title": "INTRODUCTION TO UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "CBEN372": {
+   "title": "INTRODUCTION TO BIOENERGY",
+   "equivalent": []
+  },
+  "CBEN375": {
+   "title": "CHEMICAL ENGINEERING SEPARATIONS",
+   "equivalent": []
+  },
+  "CBEN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CBEN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CBEN401": {
+   "title": "PROCESS OPTIMIZATION",
+   "equivalent": []
+  },
+  "CBEN402": {
+   "title": "CHEMICAL ENGINEERING DESIGN",
+   "equivalent": []
+  },
+  "CBEN403": {
+   "title": "PROCESS DYNAMICS AND CONTROL",
+   "equivalent": []
+  },
+  "CBEN408": {
+   "title": "NATURAL GAS PROCESSING",
+   "equivalent": []
+  },
+  "CBEN409": {
+   "title": "PETROLEUM PROCESSES",
+   "equivalent": []
+  },
+  "CBEN411": {
+   "title": "NEUROSCIENCE, MEMORY, AND LEARNING",
+   "equivalent": [
+    "CBEN511"
+   ]
+  },
+  "CBEN412": {
+   "title": "PHARMACOKINETICS",
+   "equivalent": []
+  },
+  "CBEN413": {
+   "title": "QUANTITATIVE HUMAN BIOLOGY",
+   "equivalent": []
+  },
+  "CBEN414": {
+   "title": "CHEMICAL PROCESS SAFETY",
+   "equivalent": []
+  },
+  "CBEN415": {
+   "title": "POLYMER SCIENCE AND TECHNOLOGY",
+   "equivalent": [
+    "CHGN430",
+    "MLGN530"
+   ]
+  },
+  "CBEN418": {
+   "title": "KINETICS AND REACTION ENGINEERING",
+   "equivalent": []
+  },
+  "CBEN420": {
+   "title": "MATHEMATICAL METHODS IN CHEMICAL ENGINEERING",
+   "equivalent": []
+  },
+  "CBEN421": {
+   "title": "SYNTHETIC BIOLOGY",
+   "equivalent": [
+    "CHEN421",
+    "EBGN321",
+    "EBGN421"
+   ]
+  },
+  "CBEN422": {
+   "title": "CHEMICAL ENGINEERING FLOW ASSURANCE",
+   "equivalent": []
+  },
+  "CBEN424": {
+   "title": "COMPUTER-AIDED PROCESS SIMULATION",
+   "equivalent": []
+  },
+  "CBEN426": {
+   "title": "ADVANCED FUNCTIONAL POROUS MATERIALS",
+   "equivalent": []
+  },
+  "CBEN428": {
+   "title": "ADVANCED REACTOR DESIGN",
+   "equivalent": []
+  },
+  "CBEN430": {
+   "title": "TRANSPORT PHENOMENA",
+   "equivalent": []
+  },
+  "CBEN431": {
+   "title": "IMMUNOLOGY FOR ENGINEERS AND SCIENTISTS",
+   "equivalent": []
+  },
+  "CBEN432": {
+   "title": "TRANSPORT PHENOMENA IN BIOLOGICAL SYSTEMS",
+   "equivalent": []
+  },
+  "CBEN435": {
+   "title": "INTERDISCIPLINARY MICROELECTRONICS",
+   "equivalent": [
+    "MLGN535",
+    "PHGN435",
+    "PHGN535"
+   ]
+  },
+  "CBEN450": {
+   "title": "HONORS UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "CBEN451": {
+   "title": "HONORS UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "CBEN469": {
+   "title": "FUEL CELL SCIENCE AND TECHNOLOGY",
+   "equivalent": [
+    "MEGN469",
+    "MTGN469"
+   ]
+  },
+  "CBEN470": {
+   "title": "INTRODUCTION TO MICROFLUIDICS",
+   "equivalent": []
+  },
+  "CBEN472": {
+   "title": "INTRODUCTION TO ENERGY TECHNOLOGIES",
+   "equivalent": []
+  },
+  "CBEN480": {
+   "title": "NATURAL GAS HYDRATES",
+   "equivalent": []
+  },
+  "CBEN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CBEN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CBEN505": {
+   "title": "NUMERICAL METHODS IN CHEMICAL ENGINEERING",
+   "equivalent": []
+  },
+  "CBEN506": {
+   "title": "ADVANCED FUNCTIONAL POROUS MATERIALS",
+   "equivalent": []
+  },
+  "CBEN507": {
+   "title": "APPLIED MATHEMATICS IN CHEMICAL ENGINEERING",
+   "equivalent": []
+  },
+  "CBEN508": {
+   "title": "NATURAL GAS PROCESSING",
+   "equivalent": []
+  },
+  "CBEN509": {
+   "title": "ADVANCED CHEMICAL ENGINEERING THERMODYNAMICS",
+   "equivalent": []
+  },
+  "CBEN511": {
+   "title": "NEUROSCIENCE, MEMORY, AND LEARNING",
+   "equivalent": [
+    "CBEN411"
+   ]
+  },
+  "CBEN516": {
+   "title": "ADVANCED TRANSPORT PHENOMENA",
+   "equivalent": []
+  },
+  "CBEN518": {
+   "title": "REACTION KINETICS AND CATALYSIS",
+   "equivalent": []
+  },
+  "CBEN519": {
+   "title": "ADVANCED TOPICS IN HETEROGENEOUS CATALYSIS",
+   "equivalent": []
+  },
+  "CBEN521": {
+   "title": "SYNTHETIC BIOLOGY",
+   "equivalent": []
+  },
+  "CBEN522": {
+   "title": "CHEMICAL ENGINEERING FLOW ASSURANCE",
+   "equivalent": []
+  },
+  "CBEN524": {
+   "title": "COMPUTER-AIDED PROCESS SIMULATION",
+   "equivalent": []
+  },
+  "CBEN528": {
+   "title": "ADVANCED REACTOR DESIGN",
+   "equivalent": []
+  },
+  "CBEN530": {
+   "title": "TRANSPORT PHENOMENA",
+   "equivalent": []
+  },
+  "CBEN531": {
+   "title": "IMMUNOLOGY FOR SCIENTISTS AND ENGINEERS",
+   "equivalent": []
+  },
+  "CBEN532": {
+   "title": "TRANSPORT PHENOMENA IN BIOLOGICAL SYSTEMS",
+   "equivalent": []
+  },
+  "CBEN535": {
+   "title": "INTERDISCIPLINARY MICROELECTRONICS PROCESSING LABORATORY",
+   "equivalent": [
+    "MLGN535",
+    "PHGN435",
+    "PHGN535"
+   ]
+  },
+  "CBEN550": {
+   "title": "MEMBRANE SEPARATION TECHNOLOGY",
+   "equivalent": []
+  },
+  "CBEN568": {
+   "title": "INTRODUCTION TO CHEMICAL ENGINEERING RESEARCH AND TEACHING",
+   "equivalent": []
+  },
+  "CBEN569": {
+   "title": "FUEL CELL SCIENCE AND TECHNOLOGY",
+   "equivalent": [
+    "MEGN569",
+    "MLGN569",
+    "MTGN569"
+   ]
+  },
+  "CBEN570": {
+   "title": "INTRODUCTION TO MICROFLUIDICS",
+   "equivalent": []
+  },
+  "CBEN580": {
+   "title": "NATURAL GAS HYDRATES",
+   "equivalent": []
+  },
+  "CBEN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CBEN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CBEN604": {
+   "title": "TOPICAL RESEARCH SEMINARS",
+   "equivalent": []
+  },
+  "CBEN605": {
+   "title": "COLLOQUIUM",
+   "equivalent": []
+  },
+  "CBEN608": {
+   "title": "ADVANCED TOPICS IN FLUID MECHANICS",
+   "equivalent": []
+  },
+  "CBEN609": {
+   "title": "ADVANCED TOPICS IN THERMODYNAMICS",
+   "equivalent": []
+  },
+  "CBEN610": {
+   "title": "APPLIED STATISTICAL THERMODYNAMICS",
+   "equivalent": []
+  },
+  "CBEN617": {
+   "title": "GRADUATE TRANSPORT PHENOMENA II",
+   "equivalent": []
+  },
+  "CBEN620": {
+   "title": "ENGINEERING OF SOFT MATTER",
+   "equivalent": []
+  },
+  "CBEN624": {
+   "title": "APPLIED STATISTICAL MECHANICS",
+   "equivalent": []
+  },
+  "CBEN625": {
+   "title": "MOLECULAR SIMULATION",
+   "equivalent": []
+  },
+  "CBEN630": {
+   "title": "PROPOSAL PREPARATION",
+   "equivalent": []
+  },
+  "CBEN645": {
+   "title": "SCIENCE AND TECHNOLOGY OF SOLAR CELLS",
+   "equivalent": []
+  },
+  "CBEN670": {
+   "title": "ADVANCED MICROSCOPY FOR RESEARCH",
+   "equivalent": []
+  },
+  "CBEN690": {
+   "title": "SUPERVISED TEACHING OF CHEMICAL ENGINEERING",
+   "equivalent": []
+  },
+  "CBEN698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CBEN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CBEN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "CEEN198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CEEN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CEEN210": {
+   "title": "INTRODUCTION TO CIVIL INFRASTRUCTURE",
+   "equivalent": []
+  },
+  "CEEN241": {
+   "title": "STATICS",
+   "equivalent": []
+  },
+  "CEEN267": {
+   "title": "DESIGN II: CIVIL ENGINEERING",
+   "equivalent": [
+    "EPIC267"
+   ]
+  },
+  "CEEN298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CEEN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CEEN301": {
+   "title": "FUNDAMENTALS OF ENVIRONMENTAL ENGINEERING: WATER",
+   "equivalent": []
+  },
+  "CEEN302": {
+   "title": "FUNDAMENTALS OF ENVIRONMENTAL ENGINEERING: AIR AND WASTE MANAGEMENT",
+   "equivalent": []
+  },
+  "CEEN303": {
+   "title": "ENVIRONMENTAL ENGINEERING LABORATORY",
+   "equivalent": [
+    "ESGN355"
+   ]
+  },
+  "CEEN310": {
+   "title": "FLUID MECHANICS FOR CIVIL AND ENVIRONMENTAL ENGINEERING",
+   "equivalent": []
+  },
+  "CEEN311": {
+   "title": "MECHANICS OF MATERIALS",
+   "equivalent": []
+  },
+  "CEEN312": {
+   "title": "SOIL MECHANICS",
+   "equivalent": []
+  },
+  "CEEN312L": {
+   "title": "SOIL MECHANICS LABORATORY",
+   "equivalent": []
+  },
+  "CEEN314": {
+   "title": "STRUCTURAL ANALYSIS",
+   "equivalent": []
+  },
+  "CEEN315": {
+   "title": "CIVIL AND ENVIRONMENTAL ENGINEERING TOOLS",
+   "equivalent": []
+  },
+  "CEEN317": {
+   "title": "EXPLORING ENGINEERING DYNAMICS",
+   "equivalent": []
+  },
+  "CEEN320": {
+   "title": "INTRODUCTION TO CONSTRUCTION ENGINEERING",
+   "equivalent": []
+  },
+  "CEEN321": {
+   "title": "CONSTRUCTION METHODS",
+   "equivalent": []
+  },
+  "CEEN322": {
+   "title": "CONSTRUCTION ESTIMATING, PLANNING & SCHEDULING",
+   "equivalent": []
+  },
+  "CEEN324": {
+   "title": "CONSTRUCTION PROJECT ADMINISTRATION & CONTROLS",
+   "equivalent": []
+  },
+  "CEEN330": {
+   "title": "ENGINEERING FIELD SESSION, ENVIRONMENTAL",
+   "equivalent": []
+  },
+  "CEEN331": {
+   "title": "ENGINEERING FIELD SESSION, CIVIL",
+   "equivalent": []
+  },
+  "CEEN340": {
+   "title": "COOPERATIVE EDUCATION",
+   "equivalent": []
+  },
+  "CEEN350": {
+   "title": "CIVIL AND CONSTRUCTION ENGINEERING MATERIALS",
+   "equivalent": []
+  },
+  "CEEN381": {
+   "title": "HYDROLOGY AND WATER RESOURCES ENGINEERING",
+   "equivalent": [
+    "CEEN481",
+    "ESGN459"
+   ]
+  },
+  "CEEN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CEEN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CEEN401": {
+   "title": "LIFE CYCLE ASSESSMENT",
+   "equivalent": []
+  },
+  "CEEN402": {
+   "title": "PROJECT ENGINEERING",
+   "equivalent": []
+  },
+  "CEEN405": {
+   "title": "NUMERICAL METHODS FOR ENGINEERS",
+   "equivalent": []
+  },
+  "CEEN406": {
+   "title": "FINITE ELEMENT METHODS FOR ENGINEERS",
+   "equivalent": []
+  },
+  "CEEN410": {
+   "title": "ADVANCED SOIL MECHANICS",
+   "equivalent": []
+  },
+  "CEEN411": {
+   "title": "UNSATURATED SOIL MECHANICS",
+   "equivalent": [
+    "CEEN512"
+   ]
+  },
+  "CEEN415": {
+   "title": "FOUNDATION ENGINEERING",
+   "equivalent": []
+  },
+  "CEEN419": {
+   "title": "RISK ASSESSMENT IN GEOTECHNICAL ENGINEERING",
+   "equivalent": []
+  },
+  "CEEN421": {
+   "title": "HIGHWAY AND TRAFFIC ENGINEERING",
+   "equivalent": []
+  },
+  "CEEN422": {
+   "title": "DESIGN OF HUMAN FACTORS AND SAFETY IN CONSTRUCTION",
+   "equivalent": []
+  },
+  "CEEN424": {
+   "title": "INTEGRATED DESIGN AND CONSTRUCTION",
+   "equivalent": []
+  },
+  "CEEN425": {
+   "title": "CEMENTITIOUS MATERIALS FOR CONSTRUCTION",
+   "equivalent": []
+  },
+  "CEEN426": {
+   "title": "DURABILITY OF CONCRETE",
+   "equivalent": []
+  },
+  "CEEN427": {
+   "title": "CONSTRUCTION AND DESIGN LAW",
+   "equivalent": []
+  },
+  "CEEN429": {
+   "title": "SURVEYING FOR ENGINEERS AND INFRASTRUCTURE DESIGN PRACTICES",
+   "equivalent": []
+  },
+  "CEEN430": {
+   "title": "ADVANCED STRUCTURAL ANALYSIS",
+   "equivalent": []
+  },
+  "CEEN433": {
+   "title": "MATRIX STRUCTURAL ANALYSIS",
+   "equivalent": [
+    "CEEN533"
+   ]
+  },
+  "CEEN439": {
+   "title": "MASONRY DESIGN ",
+   "equivalent": []
+  },
+  "CEEN442": {
+   "title": "DESIGN OF WOOD STRUCTURES",
+   "equivalent": []
+  },
+  "CEEN443": {
+   "title": "DESIGN OF STEEL STRUCTURES",
+   "equivalent": []
+  },
+  "CEEN445": {
+   "title": "DESIGN OF REINFORCED CONCRETE STRUCTURES",
+   "equivalent": []
+  },
+  "CEEN448": {
+   "title": "STRUCTURAL LOADS",
+   "equivalent": []
+  },
+  "CEEN449": {
+   "title": "INTRODUCTION TO THE SEISMIC DESIGN OF STRUCTURES",
+   "equivalent": []
+  },
+  "CEEN460": {
+   "title": "MOLECULAR MICROBIAL ECOLOGY AND THE ENVIRONMENT",
+   "equivalent": []
+  },
+  "CEEN461": {
+   "title": "FUNDAMENTALS OF ECOLOGY",
+   "equivalent": []
+  },
+  "CEEN470": {
+   "title": "WATER AND WASTEWATER TREATMENT PROCESSES",
+   "equivalent": [
+    "BELS453",
+    "EGGN453",
+    "ESGN453"
+   ]
+  },
+  "CEEN472": {
+   "title": "ONSITE WATER RECLAMATION AND REUSE",
+   "equivalent": []
+  },
+  "CEEN473": {
+   "title": "HYDRAULIC PROBLEMS",
+   "equivalent": []
+  },
+  "CEEN475": {
+   "title": "HAZARDOUS SITE REMEDIATION ENGINEERING",
+   "equivalent": []
+  },
+  "CEEN478": {
+   "title": "WATER TREATMENT DESIGN AND ANALYSIS",
+   "equivalent": []
+  },
+  "CEEN479": {
+   "title": "AIR POLLUTION",
+   "equivalent": []
+  },
+  "CEEN480": {
+   "title": "CHEMICAL FATE AND TRANSPORT IN THE ENVIRONMENT",
+   "equivalent": [
+    "ESGN440"
+   ]
+  },
+  "CEEN482": {
+   "title": "HYDROLOGY AND WATER RESOURCES LABORATORY",
+   "equivalent": []
+  },
+  "CEEN492": {
+   "title": "ENVIRONMENTAL LAW",
+   "equivalent": [
+    "CEEN592",
+    "PEGN530"
+   ]
+  },
+  "CEEN493": {
+   "title": "SUSTAINABLE ENGINEERING DESIGN",
+   "equivalent": []
+  },
+  "CEEN497": {
+   "title": "SPECIAL SUMMER COURSE",
+   "equivalent": []
+  },
+  "CEEN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CEEN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CEEN501": {
+   "title": "LIFE CYCLE ASSESSMENT",
+   "equivalent": []
+  },
+  "CEEN505": {
+   "title": "NUMERICAL METHODS FOR ENGINEERS",
+   "equivalent": []
+  },
+  "CEEN506": {
+   "title": "FINITE ELEMENT METHODS FOR ENGINEERS",
+   "equivalent": []
+  },
+  "CEEN510": {
+   "title": "ADVANCED SOIL MECHANICS",
+   "equivalent": []
+  },
+  "CEEN511": {
+   "title": "UNSATURATED SOIL MECHANICS",
+   "equivalent": []
+  },
+  "CEEN512": {
+   "title": "SOIL BEHAVIOR",
+   "equivalent": []
+  },
+  "CEEN513": {
+   "title": "ADVANCED GEOMATERIAL MECHANICS",
+   "equivalent": []
+  },
+  "CEEN515": {
+   "title": "HILLSLOPE HYDROLOGY AND STABILITY",
+   "equivalent": []
+  },
+  "CEEN519": {
+   "title": "RISK ASSESSMENT IN GEOTECHNICAL ENGINEERING",
+   "equivalent": []
+  },
+  "CEEN523": {
+   "title": "UNDERGROUND CONSTRUCTION ENGINEERING IN SOFT GROUND",
+   "equivalent": []
+  },
+  "CEEN525": {
+   "title": "CEMENTITIOUS MATERIALS FOR CONSTRUCTION",
+   "equivalent": []
+  },
+  "CEEN526": {
+   "title": "DURABILITY OF CONCRETE",
+   "equivalent": []
+  },
+  "CEEN527": {
+   "title": "CONSTRUCTION AND DESIGN LAW",
+   "equivalent": []
+  },
+  "CEEN530": {
+   "title": "ADVANCED STRUCTURAL ANALYSIS",
+   "equivalent": []
+  },
+  "CEEN531": {
+   "title": "STRUCTURAL DYNAMICS",
+   "equivalent": []
+  },
+  "CEEN532": {
+   "title": "UNDERGROUND INFRASTRUCTURE CONSTRUCTION MANAGEMENT",
+   "equivalent": []
+  },
+  "CEEN533": {
+   "title": "MATRIX STRUCTURAL ANALYSIS",
+   "equivalent": [
+    "CEEN433"
+   ]
+  },
+  "CEEN539": {
+   "title": "MASONRY DESIGN",
+   "equivalent": []
+  },
+  "CEEN540": {
+   "title": "CONCRETE BRIDGE DESIGN",
+   "equivalent": []
+  },
+  "CEEN541": {
+   "title": "DESIGN OF REINFORCED CONCRETE STRUCTURES II",
+   "equivalent": []
+  },
+  "CEEN542": {
+   "title": "DESIGN OF WOOD STRUCTURES",
+   "equivalent": []
+  },
+  "CEEN543": {
+   "title": "ADVANCED DESIGN OF STEEL STRUCTURES",
+   "equivalent": []
+  },
+  "CEEN544": {
+   "title": "STRUCTURAL PRESERVATION OF EXISTING AND HISTORIC BUILDINGS",
+   "equivalent": []
+  },
+  "CEEN545": {
+   "title": "STEEL BRIDGE DESIGN",
+   "equivalent": []
+  },
+  "CEEN546": {
+   "title": "STATISTICAL METHODS FOR RELIABILITY AND ENGINEERING DESIGN",
+   "equivalent": []
+  },
+  "CEEN547": {
+   "title": "DESIGN OF PRESTRESSED CONCRETE STRUCTURES",
+   "equivalent": []
+  },
+  "CEEN548": {
+   "title": "STRUCTURAL LOADS",
+   "equivalent": []
+  },
+  "CEEN549": {
+   "title": "INTRODUCTION TO THE SEISMIC DESIGN OF STRUCTURES",
+   "equivalent": []
+  },
+  "CEEN550": {
+   "title": "PRINCIPLES OF ENVIRONMENTAL CHEMISTRY",
+   "equivalent": []
+  },
+  "CEEN551": {
+   "title": "ENVIRONMENTAL ORGANIC CHEMISTRY",
+   "equivalent": []
+  },
+  "CEEN555": {
+   "title": "LIMNOLOGY",
+   "equivalent": []
+  },
+  "CEEN556": {
+   "title": "MINING AND THE ENVIRONMENT",
+   "equivalent": []
+  },
+  "CEEN560": {
+   "title": "MOLECULAR MICROBIAL ECOLOGY AND THE ENVIRONMENT",
+   "equivalent": []
+  },
+  "CEEN561": {
+   "title": "FUNDAMENTALS OF ECOLOGY",
+   "equivalent": []
+  },
+  "CEEN562": {
+   "title": "ENVIRONMENTAL GEOMICROBIOLOGY",
+   "equivalent": []
+  },
+  "CEEN564": {
+   "title": "ENVIRONMENTAL TOXICOLOGY",
+   "equivalent": []
+  },
+  "CEEN566": {
+   "title": "MICROBIAL PROCESSES, ANALYSIS AND MODELING",
+   "equivalent": []
+  },
+  "CEEN570": {
+   "title": "WATER AND WASTEWATER TREATMENT",
+   "equivalent": []
+  },
+  "CEEN571": {
+   "title": "ADVANCED WATER TREATMENT ENGINEERING AND WATER REUSE",
+   "equivalent": []
+  },
+  "CEEN572": {
+   "title": "ENVIRONMENTAL ENGINEERING PILOT PLANT LABORATORY",
+   "equivalent": []
+  },
+  "CEEN573": {
+   "title": "RECLAMATION OF DISTURBED LANDS",
+   "equivalent": []
+  },
+  "CEEN575": {
+   "title": "HAZARDOUS WASTE SITE REMEDIATION",
+   "equivalent": []
+  },
+  "CEEN578": {
+   "title": "WATER TREATMENT DESIGN AND ANALYSIS",
+   "equivalent": []
+  },
+  "CEEN580": {
+   "title": "CHEMICAL FATE AND TRANSPORT IN THE ENVIRONMENT",
+   "equivalent": []
+  },
+  "CEEN581": {
+   "title": "WATERSHED SYSTEMS MODELING",
+   "equivalent": []
+  },
+  "CEEN582": {
+   "title": "VADOSE ZONE HYDROLOGY",
+   "equivalent": []
+  },
+  "CEEN583": {
+   "title": "SURFACE WATER QUALITY MODELING",
+   "equivalent": []
+  },
+  "CEEN584": {
+   "title": "SUBSURFACE CONTAMINANT TRANSPORT",
+   "equivalent": []
+  },
+  "CEEN585": {
+   "title": "FLUID MECHANICS FOR HYDROLOGY",
+   "equivalent": []
+  },
+  "CEEN585L": {
+   "title": "INTRODUCTION TO COMPUTATIONAL METHODS IN HYDROLOGY",
+   "equivalent": []
+  },
+  "CEEN586": {
+   "title": "HYDROMETEOROLOGY",
+   "equivalent": []
+  },
+  "CEEN587": {
+   "title": "HYDROCHEMICAL AND TRANSPORT PROCESSES",
+   "equivalent": []
+  },
+  "CEEN589": {
+   "title": "WATER SUSTAINABILITY AND ENERGY PRODUCTION: CURRENT SCIENCE AND PRACTICE",
+   "equivalent": []
+  },
+  "CEEN590": {
+   "title": "CIVIL ENGINEERING SEMINAR",
+   "equivalent": []
+  },
+  "CEEN591": {
+   "title": "EROSION CONTROL AND LAND RESTORATION",
+   "equivalent": [
+    "ESGN571"
+   ]
+  },
+  "CEEN592": {
+   "title": "ENVIRONMENTAL LAW",
+   "equivalent": [
+    "CEEN492",
+    "PEGN530"
+   ]
+  },
+  "CEEN593": {
+   "title": "SUSTAINABLE ENGINEERING DESIGN",
+   "equivalent": [
+    "ESGN593"
+   ]
+  },
+  "CEEN594": {
+   "title": "RISK ASSESSMENT",
+   "equivalent": []
+  },
+  "CEEN595": {
+   "title": "ANALYSIS OF ENVIRONMENTAL IMPACT",
+   "equivalent": []
+  },
+  "CEEN596": {
+   "title": "ENVIRONMENTAL SCIENCE AND ENGINEERING SEMINAR",
+   "equivalent": []
+  },
+  "CEEN597": {
+   "title": "SPECIAL SUMMER COURSE",
+   "equivalent": []
+  },
+  "CEEN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CEEN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CEEN698": {
+   "title": "SPECIAL TOPICS IN CIVIL AND ENVIRONMENTAL ENGINEERING",
+   "equivalent": []
+  },
+  "CEEN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CEEN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "CHGC503": {
+   "title": "INTRODUCTION TO GEOCHEMISTRY",
+   "equivalent": []
+  },
+  "CHGC504": {
+   "title": "METHODS IN GEOCHEMISTRY",
+   "equivalent": []
+  },
+  "CHGC505": {
+   "title": "INTRODUCTION TO ENVIRONMENTAL CHEMISTRY",
+   "equivalent": [
+    "CHGN403"
+   ]
+  },
+  "CHGC509": {
+   "title": "INTRODUCTION TO AQUEOUS GEOCHEMISTRY",
+   "equivalent": []
+  },
+  "CHGC555": {
+   "title": "ENVIRONMENTAL ORGANIC CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGC598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CHGC599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CHGC698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CHGC699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CHGC707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "CHGN111": {
+   "title": "INTRODUCTORY CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN121": {
+   "title": "PRINCIPLES OF CHEMISTRY I",
+   "equivalent": []
+  },
+  "CHGN122": {
+   "title": "PRINCIPLES OF CHEMISTRY II (SC1)",
+   "equivalent": []
+  },
+  "CHGN125": {
+   "title": "MOLECULAR ENGINEERING + MATERIALS CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CHGN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CHGN209": {
+   "title": "INTRODUCTION TO CHEMICAL THERMODYNAMICS",
+   "equivalent": []
+  },
+  "CHGN221": {
+   "title": "ORGANIC CHEMISTRY I",
+   "equivalent": []
+  },
+  "CHGN222": {
+   "title": "ORGANIC CHEMISTRY II",
+   "equivalent": []
+  },
+  "CHGN223": {
+   "title": "ORGANIC CHEMISTRY I LABORATORY",
+   "equivalent": []
+  },
+  "CHGN224": {
+   "title": "ORGANIC CHEMISTRY II LABORATORY",
+   "equivalent": []
+  },
+  "CHGN298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CHGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CHGN311": {
+   "title": "INTRODUCTION TO NANOSCIENCE AND NANOTECHNOLOGY",
+   "equivalent": []
+  },
+  "CHGN323": {
+   "title": "QUALITATIVE ORGANIC ANALYSIS AND APPLIED SPECTROSCOPY",
+   "equivalent": []
+  },
+  "CHGN335": {
+   "title": "INSTRUMENTAL ANALYSIS",
+   "equivalent": []
+  },
+  "CHGN336": {
+   "title": "ANALYTICAL CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN337": {
+   "title": "ANALYTICAL CHEMISTRY LABORATORY",
+   "equivalent": []
+  },
+  "CHGN341": {
+   "title": "INORGANIC CHEMISTRY I",
+   "equivalent": []
+  },
+  "CHGN351": {
+   "title": "PHYSICAL CHEMISTRY: A MOLECULAR PERSPECTIVE I",
+   "equivalent": []
+  },
+  "CHGN353": {
+   "title": "PHYSICAL CHEMISTRY: A MOLECULAR PERSPECTIVE II",
+   "equivalent": []
+  },
+  "CHGN395": {
+   "title": "INTRODUCTION TO UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "CHGN396": {
+   "title": "UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "CHGN398": {
+   "title": "SPECIAL TOPICS IN CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CHGN401": {
+   "title": "INORGANIC CHEMISTRY II",
+   "equivalent": []
+  },
+  "CHGN403": {
+   "title": "INTRODUCTION TO ENVIRONMENTAL CHEMISTRY",
+   "equivalent": [
+    "CHGC505"
+   ]
+  },
+  "CHGN406": {
+   "title": "INTRODUCTION TO GEOCHEMISTRY",
+   "equivalent": [
+    "CHGC503"
+   ]
+  },
+  "CHGN409": {
+   "title": "BIOLOGICAL INORGANIC CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN410": {
+   "title": "SURFACE CHEMISTRY",
+   "equivalent": [
+    "MLGN510"
+   ]
+  },
+  "CHGN411": {
+   "title": "APPLIED RADIOCHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN413": {
+   "title": "CHEMISTRY OF THE LANTHANIDES AND ACTINIDES",
+   "equivalent": []
+  },
+  "CHGN420": {
+   "title": "PHYSICAL ORGANIC CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN423": {
+   "title": "SOLID-STATE CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN428": {
+   "title": "BIOCHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN429": {
+   "title": "BIOCHEMISTRY II",
+   "equivalent": []
+  },
+  "CHGN430": {
+   "title": "INTRODUCTION TO POLYMER SCIENCE",
+   "equivalent": [
+    "MLGN530"
+   ]
+  },
+  "CHGN431": {
+   "title": "INTRODUCTORY BIOCHEMISTRY LABORATORY",
+   "equivalent": []
+  },
+  "CHGN435": {
+   "title": "PHYSICAL BIOCHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN441": {
+   "title": "THE CHEMISTRY AND BIOCHEMISTRY OF PHARMACEUTICALS",
+   "equivalent": []
+  },
+  "CHGN445": {
+   "title": "CHEMICAL BIOLOGY",
+   "equivalent": []
+  },
+  "CHGN462": {
+   "title": "MICROBIOLOGY",
+   "equivalent": [
+    "CHGN562"
+   ]
+  },
+  "CHGN490": {
+   "title": "CHEMISTRY FIELD SESSION",
+   "equivalent": []
+  },
+  "CHGN495": {
+   "title": "UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "CHGN497": {
+   "title": "INTERNSHIP",
+   "equivalent": []
+  },
+  "CHGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CHGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CHGN502": {
+   "title": "ADVANCED INORGANIC CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN503": {
+   "title": "ADV PHYSICAL CHEMISTRY I",
+   "equivalent": []
+  },
+  "CHGN505": {
+   "title": "ADVANCED ORGANIC CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN507": {
+   "title": "ADVANCED ANALYTICAL CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN508": {
+   "title": "ANALYTICAL SPECTROSCOPY",
+   "equivalent": []
+  },
+  "CHGN509": {
+   "title": "BIOLOGICAL INORGANIC CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN510": {
+   "title": "CHEMICAL SEPARATIONS",
+   "equivalent": []
+  },
+  "CHGN511": {
+   "title": "APPLIED RADIOCHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN512": {
+   "title": "COLLOID AND SURFACE CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN513": {
+   "title": "CHEMISTRY OF THE LANTHANIDES AND ACTINIDES",
+   "equivalent": []
+  },
+  "CHGN520": {
+   "title": "PHYSICAL ORGANIC CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN523": {
+   "title": "SOLID STATE CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN529": {
+   "title": "BIOCHEMISTRY II",
+   "equivalent": []
+  },
+  "CHGN535": {
+   "title": "PHYSICAL BIOCHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN536": {
+   "title": "ADVANCED POLYMER SYNTHESIS",
+   "equivalent": []
+  },
+  "CHGN538": {
+   "title": "ORGANIC SEMICONDUCTORS: NEW TECHNOLOGIES FOR EMERGING APPLICATIONS",
+   "equivalent": []
+  },
+  "CHGN540": {
+   "title": "PROFESSIONAL SKILLS FOR CHEMICAL SCIENTISTS",
+   "equivalent": []
+  },
+  "CHGN545": {
+   "title": "CHEMICAL BIOLOGY",
+   "equivalent": []
+  },
+  "CHGN560": {
+   "title": "GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "CHGN581": {
+   "title": "ELECTROCHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN583": {
+   "title": "PRINCIPLES AND APPLICATIONS OF SURFACE ANALYSIS TECHNIQUES",
+   "equivalent": []
+  },
+  "CHGN584": {
+   "title": "FUNDAMENTALS OF CATALYSIS",
+   "equivalent": []
+  },
+  "CHGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CHGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CHGN625": {
+   "title": "MOLECULAR SIMULATION",
+   "equivalent": []
+  },
+  "CHGN698": {
+   "title": "SPECIAL TOPICS IN CHEMISTRY",
+   "equivalent": []
+  },
+  "CHGN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CHGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "CSCI101": {
+   "title": "INTRODUCTION TO COMPUTER SCIENCE",
+   "equivalent": []
+  },
+  "CSCI102": {
+   "title": "INTRODUCTION TO COMPUTER SCIENCE - LAB",
+   "equivalent": []
+  },
+  "CSCI128": {
+   "title": "COMPUTER SCIENCE FOR STEM",
+   "equivalent": []
+  },
+  "CSCI195": {
+   "title": "CS@MINES BRIDGE SEMINAR COURSE",
+   "equivalent": []
+  },
+  "CSCI198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSCI199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSCI200": {
+   "title": "FOUNDATIONAL PROGRAMMING CONCEPTS + DESIGN",
+   "equivalent": []
+  },
+  "CSCI210": {
+   "title": "SYSTEMS PROGRAMMING",
+   "equivalent": []
+  },
+  "CSCI220": {
+   "title": "DATA STRUCTURES AND ALGORITHMS",
+   "equivalent": []
+  },
+  "CSCI250": {
+   "title": "PYTHON-BASED COMPUTING: BUILDING A SENSOR SYSTEM",
+   "equivalent": []
+  },
+  "CSCI260": {
+   "title": "FORTRAN PROGRAMMING",
+   "equivalent": []
+  },
+  "CSCI261": {
+   "title": "PROGRAMMING CONCEPTS",
+   "equivalent": []
+  },
+  "CSCI262": {
+   "title": "DATA STRUCTURES",
+   "equivalent": []
+  },
+  "CSCI274": {
+   "title": "INTRODUCTION TO THE LINUX OPERATING SYSTEM",
+   "equivalent": []
+  },
+  "CSCI290": {
+   "title": "PROGRAMMING CHALLENGES I",
+   "equivalent": []
+  },
+  "CSCI295": {
+   "title": "INDUSTRY EXPLORATION I",
+   "equivalent": []
+  },
+  "CSCI298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSCI299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSCI303": {
+   "title": "INTRODUCTION TO DATA SCIENCE",
+   "equivalent": []
+  },
+  "CSCI306": {
+   "title": "SOFTWARE ENGINEERING",
+   "equivalent": []
+  },
+  "CSCI341": {
+   "title": "COMPUTER ORGANIZATION",
+   "equivalent": []
+  },
+  "CSCI358": {
+   "title": "DISCRETE MATHEMATICS",
+   "equivalent": []
+  },
+  "CSCI370": {
+   "title": "ADVANCED SOFTWARE ENGINEERING",
+   "equivalent": []
+  },
+  "CSCI390": {
+   "title": "PROGRAMMING CHALLENGES II",
+   "equivalent": []
+  },
+  "CSCI395": {
+   "title": "INDUSTRY EXPLORATION II",
+   "equivalent": []
+  },
+  "CSCI398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSCI399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSCI400": {
+   "title": "PRINCIPLES OF PROGRAMMING LANGUAGES",
+   "equivalent": []
+  },
+  "CSCI403": {
+   "title": "DATA BASE MANAGEMENT",
+   "equivalent": []
+  },
+  "CSCI404": {
+   "title": "ARTIFICIAL INTELLIGENCE",
+   "equivalent": []
+  },
+  "CSCI406": {
+   "title": "ALGORITHMS",
+   "equivalent": [
+    "MATH406"
+   ]
+  },
+  "CSCI410": {
+   "title": "ELEMENTS OF COMPUTING SYSTEMS",
+   "equivalent": []
+  },
+  "CSCI413": {
+   "title": "DATA SCIENCE FOR COMPUTER SCIENCE",
+   "equivalent": []
+  },
+  "CSCI421": {
+   "title": "INTRODUCTION TO HUMAN COMPUTER INTERACTION",
+   "equivalent": []
+  },
+  "CSCI422": {
+   "title": "USER INTERFACES",
+   "equivalent": []
+  },
+  "CSCI423": {
+   "title": "COMPUTER SIMULATION",
+   "equivalent": []
+  },
+  "CSCI425": {
+   "title": "COMPILER DESIGN",
+   "equivalent": []
+  },
+  "CSCI432": {
+   "title": "ROBOT ETHICS",
+   "equivalent": []
+  },
+  "CSCI436": {
+   "title": "HUMAN-ROBOT INTERACTION",
+   "equivalent": []
+  },
+  "CSCI437": {
+   "title": "INTRODUCTION TO COMPUTER VISION",
+   "equivalent": [
+    "CSCI512",
+    "EENG507",
+    "EENG512"
+   ]
+  },
+  "CSCI440": {
+   "title": "PARALLEL COMPUTING FOR SCIENTISTS AND ENGINEERS",
+   "equivalent": [
+    "MATH440"
+   ]
+  },
+  "CSCI441": {
+   "title": "COMPUTER GRAPHICS",
+   "equivalent": [
+    "MATH441"
+   ]
+  },
+  "CSCI442": {
+   "title": "OPERATING SYSTEMS",
+   "equivalent": []
+  },
+  "CSCI444": {
+   "title": "ADVANCED COMPUTER GRAPHICS",
+   "equivalent": [
+    "MATH444"
+   ]
+  },
+  "CSCI445": {
+   "title": "WEB PROGRAMMING",
+   "equivalent": []
+  },
+  "CSCI446": {
+   "title": "WEB APPLICATIONS",
+   "equivalent": []
+  },
+  "CSCI448": {
+   "title": "MOBILE APPLICATION DEVELOPMENT",
+   "equivalent": []
+  },
+  "CSCI450": {
+   "title": "CLOUD COMPUTING AND DATA CENTER TECHNOLOGY",
+   "equivalent": [
+    "CSCI550"
+   ]
+  },
+  "CSCI455": {
+   "title": "GAME THEORY AND NETWORKS",
+   "equivalent": [
+    "CSCI555"
+   ]
+  },
+  "CSCI456": {
+   "title": "NETWORK SCIENCE",
+   "equivalent": []
+  },
+  "CSCI460": {
+   "title": "SOFTWARE STARTUPS: FROM IDEA TO LAUNCH",
+   "equivalent": []
+  },
+  "CSCI470": {
+   "title": "INTRODUCTION TO MACHINE LEARNING",
+   "equivalent": []
+  },
+  "CSCI471": {
+   "title": "COMPUTER NETWORKS I",
+   "equivalent": []
+  },
+  "CSCI473": {
+   "title": "ROBOT PROGRAMMING AND PERCEPTION",
+   "equivalent": [
+    "CSCI573"
+   ]
+  },
+  "CSCI474": {
+   "title": "INTRODUCTION TO CRYPTOGRAPHY",
+   "equivalent": [
+    "MATH474"
+   ]
+  },
+  "CSCI475": {
+   "title": "INFORMATION SECURITY AND PRIVACY",
+   "equivalent": []
+  },
+  "CSCI476": {
+   "title": "DEEP LEARNING",
+   "equivalent": []
+  },
+  "CSCI477": {
+   "title": "ELEMENTS OF GAMES AND GAME DEVELOPMENT",
+   "equivalent": []
+  },
+  "CSCI478": {
+   "title": "INTRODUCTION TO BIOINFORMATICS",
+   "equivalent": []
+  },
+  "CSCI480": {
+   "title": "COMPUTER SCIENCE HONORS THESIS",
+   "equivalent": []
+  },
+  "CSCI490": {
+   "title": "PROGRAMMING CHALLENGES III",
+   "equivalent": []
+  },
+  "CSCI498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSCI499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSCI500": {
+   "title": "GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "CSCI507": {
+   "title": "INTRODUCTION TO COMPUTER VISION",
+   "equivalent": [
+    "CSCI437",
+    "CSCI512",
+    "EENG507",
+    "EENG512"
+   ]
+  },
+  "CSCI508": {
+   "title": "ADVANCED TOPICS IN PERCEPTION AND COMPUTER VISION",
+   "equivalent": [
+    "EENG508"
+   ]
+  },
+  "CSCI519": {
+   "title": "SOFTWARE DESIGN PATTERNS",
+   "equivalent": []
+  },
+  "CSCI520": {
+   "title": "SOFTWARE ENGINEERING SYSTEMS DEVELOPMENT I",
+   "equivalent": []
+  },
+  "CSCI521": {
+   "title": "SOFTWARE ENGINEERING SYSTEMS DEVELOPMENT II",
+   "equivalent": []
+  },
+  "CSCI532": {
+   "title": "ROBOT ETHICS",
+   "equivalent": []
+  },
+  "CSCI533": {
+   "title": "PLANNING FOR SENSING, PERCEPTION, AND COVERAGE",
+   "equivalent": []
+  },
+  "CSCI534": {
+   "title": "ROBOT PLANNING AND MANIPULATION",
+   "equivalent": []
+  },
+  "CSCI536": {
+   "title": "HUMAN-ROBOT INTERACTION",
+   "equivalent": []
+  },
+  "CSCI537": {
+   "title": "ROBOTIC MAPPING AND LOCALIZATION",
+   "equivalent": []
+  },
+  "CSCI538": {
+   "title": "AUGMENTED REALITY",
+   "equivalent": []
+  },
+  "CSCI542": {
+   "title": "SIMULATION",
+   "equivalent": []
+  },
+  "CSCI544": {
+   "title": "ADVANCED COMPUTER GRAPHICS",
+   "equivalent": [
+    "MATH544"
+   ]
+  },
+  "CSCI550": {
+   "title": "CLOUD COMPUTING AND DATA CENTER TECHNOLOGY",
+   "equivalent": [
+    "CSCI450"
+   ]
+  },
+  "CSCI553": {
+   "title": "ADVANCED DATA SYSTEMS",
+   "equivalent": []
+  },
+  "CSCI555": {
+   "title": "GAME THEORY AND NETWORKS",
+   "equivalent": [
+    "CSCI455"
+   ]
+  },
+  "CSCI560": {
+   "title": "FUNDAMENTALS OF COMPUTER NETWORKS",
+   "equivalent": []
+  },
+  "CSCI561": {
+   "title": "THEORY OF COMPUTATION",
+   "equivalent": []
+  },
+  "CSCI562": {
+   "title": "APPLIED ALGORITHMS AND DATA STRUCTURES",
+   "equivalent": []
+  },
+  "CSCI563": {
+   "title": "PARALLEL COMPUTING FOR SCIENTISTS AND ENGINEERS",
+   "equivalent": []
+  },
+  "CSCI564": {
+   "title": "ADVANCED COMPUTER ARCHITECTURE",
+   "equivalent": []
+  },
+  "CSCI565": {
+   "title": "DISTRIBUTED SYSTEMS",
+   "equivalent": []
+  },
+  "CSCI571": {
+   "title": "ARTIFICIAL INTELLIGENCE",
+   "equivalent": []
+  },
+  "CSCI572": {
+   "title": "COMPUTER NETWORKS II",
+   "equivalent": []
+  },
+  "CSCI573": {
+   "title": "ROBOT PROGRAMMING AND PERCEPTION",
+   "equivalent": [
+    "CSCI473"
+   ]
+  },
+  "CSCI574": {
+   "title": "THEORY OF CRYPTOGRAPHY",
+   "equivalent": [
+    "MATH574"
+   ]
+  },
+  "CSCI575": {
+   "title": "ADVANCED MACHINE LEARNING",
+   "equivalent": []
+  },
+  "CSCI576": {
+   "title": "DEEP LEARNING",
+   "equivalent": []
+  },
+  "CSCI577": {
+   "title": "ADVANCED ELEMENTS OF GAMES AND GAME DEVELOPMENT",
+   "equivalent": []
+  },
+  "CSCI578": {
+   "title": "BIOINFORMATICS",
+   "equivalent": []
+  },
+  "CSCI580": {
+   "title": "ADVANCED HIGH PERFORMANCE COMPUTING",
+   "equivalent": []
+  },
+  "CSCI581": {
+   "title": "QUANTUM PROGRAMMING",
+   "equivalent": []
+  },
+  "CSCI582": {
+   "title": "COMPUTING BEYOND CPU'S",
+   "equivalent": []
+  },
+  "CSCI583": {
+   "title": "IOT SECURITY AND PRIVACY",
+   "equivalent": []
+  },
+  "CSCI584": {
+   "title": "CYBER THREAT INTELLIGENCE: UNDERSTANDING THE ADVERSARY AND THE DEFENDER",
+   "equivalent": []
+  },
+  "CSCI585": {
+   "title": "INFORMATION SECURITY PRIVACY",
+   "equivalent": []
+  },
+  "CSCI587": {
+   "title": "CYBER PHYSICAL SYSTEMS SECURITY",
+   "equivalent": []
+  },
+  "CSCI588": {
+   "title": "INTRODUCTION TO HUMAN FACTORS IN SECURITY AND PRIVACY",
+   "equivalent": []
+  },
+  "CSCI598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSCI599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSCI698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSCI699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSCI700": {
+   "title": "MASTERS PROJECT CREDITS",
+   "equivalent": []
+  },
+  "CSCI707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "CSED199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSED299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSED399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSED430": {
+   "title": "COMPUTER SCIENCE PRACTICES AND TECHNOLOGICAL IMPACTS ON SOCIETY FOR LEADERSHIP AND INNOVATION",
+   "equivalent": []
+  },
+  "CSED435": {
+   "title": "COMPUTER SCIENCE TEACHING TECHNIQUES: LEADING AND TEACHING TEAMS",
+   "equivalent": []
+  },
+  "CSED464": {
+   "title": "STUDENT TEACHING PRACTICUM: DEVELOPING STEM EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "CSED465": {
+   "title": "STUDENT TEACHING RESIDENCY: LEADING AND INNOVATING STEM EDUCATION",
+   "equivalent": []
+  },
+  "CSED498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSED499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSED530": {
+   "title": "COMPUTER SCIENCE PRACTICES AND TECHNOLOGICAL IMPACTS ON SOCIETY FOR LEADERSHIP AND INNOVATION",
+   "equivalent": []
+  },
+  "CSED535": {
+   "title": "COMPUTER SCIENCE TEACHING TECHNIQUES: LEADING AND TEACHING TEAMS",
+   "equivalent": []
+  },
+  "CSED564": {
+   "title": "STUDENT TEACHING PRACTICUM: DEVELOPING STEM EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "CSED565": {
+   "title": "STUDENT TEACHING RESIDENCY: LEADING AND INNOVATING STEM EDUCATION",
+   "equivalent": []
+  },
+  "CSED598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSED599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSM101": {
+   "title": "FRESHMAN SUCCESS SEMINAR",
+   "equivalent": []
+  },
+  "CSM102": {
+   "title": "INTRODUCTION TO TECHNICAL WRITING",
+   "equivalent": []
+  },
+  "CSM198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSM199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "CSM201": {
+   "title": "TRANSFER STUDENT SUCCESS SEMINAR",
+   "equivalent": []
+  },
+  "CSM202": {
+   "title": "INTRODUCTION TO STUDENT WELL-BEING AT MINES",
+   "equivalent": []
+  },
+  "CSM250": {
+   "title": "ENGINEERING YOUR CAREER PATH",
+   "equivalent": []
+  },
+  "CSM275": {
+   "title": "CASA BOUNCE BACK PROGRAM",
+   "equivalent": []
+  },
+  "CSM298": {
+   "title": "SPECIAL TOPICS--",
+   "equivalent": []
+  },
+  "CSM301": {
+   "title": "INTRODUCTION TO PUBLIC SPEAKING & COMMUNICATION SKILLS",
+   "equivalent": []
+  },
+  "CSM350": {
+   "title": "STUDIES IN LEADERSHIP",
+   "equivalent": []
+  },
+  "CSM398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSM497": {
+   "title": "INTERNATIONAL CPT",
+   "equivalent": []
+  },
+  "CSM499": {
+   "title": "UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "CSM501": {
+   "title": "GRADUATE STUDENT SKILLS & SUCCESS",
+   "equivalent": []
+  },
+  "CSM550": {
+   "title": "NAVIGATING THE CAREER SEARCH FOR GRADUATE STUDENTS",
+   "equivalent": []
+  },
+  "CSM597": {
+   "title": "INTERNATIONAL CPT",
+   "equivalent": []
+  },
+  "CSM598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSM998": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "CSM999": {
+   "title": "CSM MISC COURSE",
+   "equivalent": []
+  },
+  "DSCI403": {
+   "title": "INTRODUCTION TO DATA SCIENCE",
+   "equivalent": []
+  },
+  "DSCI470": {
+   "title": "INTRODUCTION TO MACHINE LEARNING",
+   "equivalent": []
+  },
+  "DSCI503": {
+   "title": "ADVANCED DATA SCIENCE",
+   "equivalent": []
+  },
+  "DSCI530": {
+   "title": "STATISTICAL METHODS I",
+   "equivalent": []
+  },
+  "DSCI560": {
+   "title": "INTRODUCTION TO KEY STATISTICAL LEARNING METHODS I",
+   "equivalent": []
+  },
+  "DSCI561": {
+   "title": "INTRODUCTION TO KEY STATISTICAL LEARNING METHODS II",
+   "equivalent": [
+    "MATH561"
+   ]
+  },
+  "DSCI570": {
+   "title": "INTRODUCTION TO MACHINE LEARNING",
+   "equivalent": []
+  },
+  "DSCI575": {
+   "title": "ADVANCED MACHINE LEARNING",
+   "equivalent": []
+  },
+  "DSCI576": {
+   "title": "DEEP LEARNING",
+   "equivalent": []
+  },
+  "DSCI598": {
+   "title": "SPECIAL TOPICSE",
+   "equivalent": []
+  },
+  "DSCI599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EBGN198": {
+   "title": "SPECIAL TOPICS IN ECONOMICS AND BUSINESS",
+   "equivalent": []
+  },
+  "EBGN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EBGN201": {
+   "title": "PRINCIPLES OF ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN280": {
+   "title": "INTRODUCTION TO BUSINESS ANALYTICS",
+   "equivalent": []
+  },
+  "EBGN298": {
+   "title": "SPECIAL TOPICS IN ECONOMICS AND BUSINESS",
+   "equivalent": []
+  },
+  "EBGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EBGN301": {
+   "title": "INTERMEDIATE MICROECONOMICS",
+   "equivalent": [
+    "EBGN411"
+   ]
+  },
+  "EBGN302": {
+   "title": "INTERMEDIATE MACROECONOMICS",
+   "equivalent": [
+    "EBGN412"
+   ]
+  },
+  "EBGN303": {
+   "title": "ECONOMETRICS",
+   "equivalent": [
+    "EBGN390"
+   ]
+  },
+  "EBGN304": {
+   "title": "PERSONAL FINANCE",
+   "equivalent": []
+  },
+  "EBGN305": {
+   "title": "SURVEY OF ACCOUNTING",
+   "equivalent": []
+  },
+  "EBGN307": {
+   "title": "BUSINESS COMMUNICATIONS",
+   "equivalent": []
+  },
+  "EBGN308": {
+   "title": "PRINCIPLES OF MARKETING",
+   "equivalent": []
+  },
+  "EBGN309": {
+   "title": "FUNDAMENTALS OF MANAGEMENT",
+   "equivalent": []
+  },
+  "EBGN310": {
+   "title": "ENVIRONMENTAL AND RESOURCE ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN315": {
+   "title": "THE ECONOMICS OF STRATEGY",
+   "equivalent": []
+  },
+  "EBGN320": {
+   "title": "ECONOMICS AND TECHNOLOGY",
+   "equivalent": []
+  },
+  "EBGN321": {
+   "title": "ENGINEERING ECONOMICS",
+   "equivalent": [
+    "CHEN421"
+   ]
+  },
+  "EBGN330": {
+   "title": "ENERGY ECONOMICS",
+   "equivalent": [
+    "ENGY330"
+   ]
+  },
+  "EBGN340": {
+   "title": "ENERGY AND ENVIRONMENTAL POLICY",
+   "equivalent": []
+  },
+  "EBGN345": {
+   "title": "PRINCIPLES OF CORPORATE FINANCE",
+   "equivalent": []
+  },
+  "EBGN346": {
+   "title": "INTRODUCTION TO INVESTMENTS",
+   "equivalent": []
+  },
+  "EBGN351": {
+   "title": "INTRODUCTION TO DECISION SCIENCE",
+   "equivalent": []
+  },
+  "EBGN360": {
+   "title": "INTRODUCTION TO ENTREPRENEURSHIP",
+   "equivalent": []
+  },
+  "EBGN381": {
+   "title": "PREDICTIVE BUSINESS ANALYTICS",
+   "equivalent": []
+  },
+  "EBGN382": {
+   "title": "PRESCRIPTIVE BUSINESS ANALYTICS",
+   "equivalent": []
+  },
+  "EBGN397": {
+   "title": "GLOBAL BUSINESS EXPERIENTIAL LEARNING",
+   "equivalent": []
+  },
+  "EBGN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "EBGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EBGN403": {
+   "title": "ECONOMICS CAPSTONE",
+   "equivalent": [
+    "EBGN402"
+   ]
+  },
+  "EBGN430": {
+   "title": "ECONOMICS OF INTERNATIONAL ENERGY MARKETS",
+   "equivalent": []
+  },
+  "EBGN431": {
+   "title": "ECONOMICS OF METAL INDUSTRIES AND MARKETS",
+   "equivalent": []
+  },
+  "EBGN434": {
+   "title": "PROPERTY RIGHTS AND NATURAL RESOURCES",
+   "equivalent": []
+  },
+  "EBGN435": {
+   "title": "ECONOMICS OF WATER RESOURCES",
+   "equivalent": []
+  },
+  "EBGN436": {
+   "title": "MINERAL POLICIES AND INTERNATIONAL INVESTMENT",
+   "equivalent": []
+  },
+  "EBGN437": {
+   "title": "REGIONAL ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN441": {
+   "title": "INTERNATIONAL ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN443": {
+   "title": "PUBLIC ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN447": {
+   "title": "FINANCIAL RISK MANAGEMENT",
+   "equivalent": []
+  },
+  "EBGN453": {
+   "title": "PROJECT MANAGEMENT",
+   "equivalent": []
+  },
+  "EBGN458": {
+   "title": "DECISION ANALYTICS",
+   "equivalent": []
+  },
+  "EBGN459": {
+   "title": "SUPPLY CHAIN ANALYTICS",
+   "equivalent": []
+  },
+  "EBGN460": {
+   "title": "BUSINESS MODEL DEVELOPMENT",
+   "equivalent": []
+  },
+  "EBGN461": {
+   "title": "STOCHASTIC MODELS IN MANAGEMENT SCIENCE",
+   "equivalent": []
+  },
+  "EBGN470": {
+   "title": "ENVIRONMENTAL ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN472": {
+   "title": "INTERNATIONAL BUSINESS",
+   "equivalent": []
+  },
+  "EBGN474": {
+   "title": "INVENTING, PATENTING AND LICENSING",
+   "equivalent": []
+  },
+  "EBGN477": {
+   "title": "ORGANIZATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "EBGN485": {
+   "title": "BUSINESS STRATEGY",
+   "equivalent": []
+  },
+  "EBGN490": {
+   "title": "BUSINESS ANALYTICS CAPSTONE",
+   "equivalent": []
+  },
+  "EBGN495": {
+   "title": "ECONOMIC FORECASTING",
+   "equivalent": []
+  },
+  "EBGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "EBGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EBGN502": {
+   "title": "POLITICAL ECONOMY OF THE ENERGY TRANSITION",
+   "equivalent": []
+  },
+  "EBGN504": {
+   "title": "ECONOMIC EVALUATION AND INVESTMENT DECISION METHODS",
+   "equivalent": []
+  },
+  "EBGN509": {
+   "title": "MATHEMATICAL ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN510": {
+   "title": "NATURAL RESOURCE ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN512": {
+   "title": "MACROECONOMICS",
+   "equivalent": []
+  },
+  "EBGN521": {
+   "title": "MICROECONOMICS OF MINERAL AND ENERGY MARKETS",
+   "equivalent": []
+  },
+  "EBGN525": {
+   "title": "BUSINESS ANALYTICS",
+   "equivalent": []
+  },
+  "EBGN526": {
+   "title": "STOCHASTIC MODELS IN MANAGEMENT SCIENCE",
+   "equivalent": []
+  },
+  "EBGN527": {
+   "title": "BUSINESS OPTIMIZATION MODELS",
+   "equivalent": []
+  },
+  "EBGN528": {
+   "title": "INDUSTRIAL SYSTEMS SIMULATION",
+   "equivalent": []
+  },
+  "EBGN530": {
+   "title": "ECONOMICS OF INTERNATIONAL ENERGY MARKETS",
+   "equivalent": []
+  },
+  "EBGN535": {
+   "title": "ECONOMICS OF METAL INDUSTRIES AND MARKETS",
+   "equivalent": []
+  },
+  "EBGN536": {
+   "title": "MINERAL POLICIES AND INTERNATIONAL INVESTMENT",
+   "equivalent": []
+  },
+  "EBGN537": {
+   "title": "ECONOMICS OF WATER",
+   "equivalent": []
+  },
+  "EBGN540": {
+   "title": "ACCOUNTING AND FINANCE",
+   "equivalent": []
+  },
+  "EBGN541": {
+   "title": "INTERNATIONAL TRADE",
+   "equivalent": []
+  },
+  "EBGN546": {
+   "title": "INVESTMENT AND PORTFOLIO MANAGEMENT",
+   "equivalent": []
+  },
+  "EBGN547": {
+   "title": "FINANCIAL RISK MANAGEMENT",
+   "equivalent": []
+  },
+  "EBGN553": {
+   "title": "PROJECT MANAGEMENT",
+   "equivalent": []
+  },
+  "EBGN559": {
+   "title": "SUPPLY CHAIN ANALYTICS",
+   "equivalent": []
+  },
+  "EBGN560": {
+   "title": "DECISION ANALYTICS",
+   "equivalent": []
+  },
+  "EBGN562": {
+   "title": "STRATEGIC DECISION MAKING",
+   "equivalent": []
+  },
+  "EBGN563": {
+   "title": "MANAGEMENT OF TECHNOLOGY AND INNOVATION",
+   "equivalent": []
+  },
+  "EBGN565": {
+   "title": "MARKETING FOR TECHNOLOGY-BASED COMPANIES",
+   "equivalent": []
+  },
+  "EBGN566": {
+   "title": "TECHNOLOGY ENTREPRENEURSHIP",
+   "equivalent": []
+  },
+  "EBGN568": {
+   "title": "ADVANCED PROJECT ANALYSIS",
+   "equivalent": []
+  },
+  "EBGN570": {
+   "title": "ENVIRONMENTAL ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN571": {
+   "title": "MARKETING ANALYTICS",
+   "equivalent": []
+  },
+  "EBGN572": {
+   "title": "INTERNATIONAL BUSINESS STRATEGY",
+   "equivalent": []
+  },
+  "EBGN576": {
+   "title": "MANAGING AND MARKETING NEW PRODUCT DEVELOPMENTS",
+   "equivalent": []
+  },
+  "EBGN577": {
+   "title": "LEADING AND MANAGING HIGH PERFORMING TEAMS",
+   "equivalent": []
+  },
+  "EBGN578": {
+   "title": "BUSINESS OPERATIONS AND SUPPLY CHAIN MANAGEMENT",
+   "equivalent": []
+  },
+  "EBGN585": {
+   "title": "ENGINEERING AND TECHNOLOGY MANAGEMENT CAPSTONE",
+   "equivalent": []
+  },
+  "EBGN590": {
+   "title": "ECONOMETRICS I",
+   "equivalent": []
+  },
+  "EBGN594": {
+   "title": "TIME-SERIES ECONOMETRICS",
+   "equivalent": []
+  },
+  "EBGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "EBGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EBGN610": {
+   "title": "ADVANCED NATURAL RESOURCE ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN611": {
+   "title": "ADVANCED MICROECONOMICS",
+   "equivalent": []
+  },
+  "EBGN632": {
+   "title": "PRIMARY FUELS",
+   "equivalent": []
+  },
+  "EBGN645": {
+   "title": "COMPUTATIONAL ECONOMICS",
+   "equivalent": []
+  },
+  "EBGN690": {
+   "title": "ECONOMETRICS II",
+   "equivalent": []
+  },
+  "EBGN698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "EBGN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EBGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "EDNS151": {
+   "title": "CORNERSTONE - DESIGN I",
+   "equivalent": [
+    "EPIC151"
+   ]
+  },
+  "EDNS155": {
+   "title": "CORNERSTONE DESIGN I: GRAPHICS",
+   "equivalent": [
+    "EPIC155"
+   ]
+  },
+  "EDNS156": {
+   "title": "AUTOCAD BASICS",
+   "equivalent": []
+  },
+  "EDNS157": {
+   "title": "SOLIDWORKS BASICS (FOR CERTIFICATION)",
+   "equivalent": []
+  },
+  "EDNS198": {
+   "title": "SPECIAL TOPCS",
+   "equivalent": [
+    "EPIC198A"
+   ]
+  },
+  "EDNS199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EDNS200": {
+   "title": "INTRODUCTION TO DESIGN ENGINEERING",
+   "equivalent": []
+  },
+  "EDNS210": {
+   "title": "PHYSICAL PROTOTYPING",
+   "equivalent": []
+  },
+  "EDNS220": {
+   "title": "DESIGN METHODS",
+   "equivalent": []
+  },
+  "EDNS251": {
+   "title": "CORNERSTONE DESIGN II",
+   "equivalent": [
+    "EPIC251"
+   ]
+  },
+  "EDNS298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": [
+    "EPIC298A"
+   ]
+  },
+  "EDNS299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": [
+    "EPIC299A"
+   ]
+  },
+  "EDNS310": {
+   "title": "SYSTEMS MODELING + DESIGN",
+   "equivalent": []
+  },
+  "EDNS315": {
+   "title": "ENGINEERING FOR SOCIAL AND ENVIRONMENTAL RESPONSIBILITY",
+   "equivalent": []
+  },
+  "EDNS320": {
+   "title": "ENGINEERING JUDGMENT",
+   "equivalent": []
+  },
+  "EDNS398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": [
+    "EPIC398A"
+   ]
+  },
+  "EDNS399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EDNS401": {
+   "title": "PROJECTS FOR PEOPLE",
+   "equivalent": []
+  },
+  "EDNS430": {
+   "title": "CORPORATE SOCIAL RESPONSIBILITY",
+   "equivalent": [
+    "LAIS430"
+   ]
+  },
+  "EDNS440": {
+   "title": "PROTOTYPING FOR CONCEPT VALIDATION",
+   "equivalent": []
+  },
+  "EDNS444": {
+   "title": "INNOV8X",
+   "equivalent": []
+  },
+  "EDNS445": {
+   "title": "PRODUCT REDESIGN",
+   "equivalent": []
+  },
+  "EDNS450": {
+   "title": "DESIGN FOR THE BUILT ENVIRONMENT",
+   "equivalent": []
+  },
+  "EDNS477": {
+   "title": "ENGINEERING AND SUSTAINABLE COMMUNITY DEVELOPMENT",
+   "equivalent": []
+  },
+  "EDNS478": {
+   "title": "ENGINEERING AND SOCIAL JUSTICE",
+   "equivalent": [
+    "LAIS478"
+   ]
+  },
+  "EDNS479": {
+   "title": "COMMUNITY-BASED RESEARCH",
+   "equivalent": []
+  },
+  "EDNS491": {
+   "title": "CAPSTONE DESIGN I",
+   "equivalent": [
+    "EGGN491"
+   ]
+  },
+  "EDNS492": {
+   "title": "CAPSTONE DESIGN II",
+   "equivalent": []
+  },
+  "EDNS498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "EDNS499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EDNS515": {
+   "title": "INTRODUCTION TO SCIENCE AND TECHNOLOGY STUDIES",
+   "equivalent": []
+  },
+  "EDNS540": {
+   "title": "PROTOTYPING FOR CONCEPT VALIDATION",
+   "equivalent": []
+  },
+  "EDNS544": {
+   "title": "INNOV8X",
+   "equivalent": []
+  },
+  "EDNS545": {
+   "title": "PRODUCT REDESIGN",
+   "equivalent": []
+  },
+  "EDNS577": {
+   "title": "ADVANCED ENGINEERING AND SUSTAINABLE COMMUNITY DEVELOPMENT",
+   "equivalent": []
+  },
+  "EDNS579": {
+   "title": "COMMUNITY-BASED RESEARCH METHODS",
+   "equivalent": []
+  },
+  "EDNS580": {
+   "title": "HUMANITARIAN ENGINEERING AND SCIENCE CAPSTONE PRACTICUM",
+   "equivalent": []
+  },
+  "EDNS590": {
+   "title": "RISKS IN HUMANITARIAN ENGINEERING AND SCIENCE",
+   "equivalent": []
+  },
+  "EDNS598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "EDNS599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EDNS707": {
+   "title": "GRADUATE THESES",
+   "equivalent": []
+  },
+  "EENG198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "EENG199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EENG281": {
+   "title": "ELECTRICAL CIRCUITS",
+   "equivalent": []
+  },
+  "EENG282": {
+   "title": "ELECTRICAL CIRCUITS LABORATORY",
+   "equivalent": []
+  },
+  "EENG284": {
+   "title": "DIGITAL LOGIC",
+   "equivalent": []
+  },
+  "EENG298": {
+   "title": "SPECIAL TOPICS IN ELECTRICAL ENGINEERING",
+   "equivalent": []
+  },
+  "EENG299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EENG307": {
+   "title": "INTRODUCTION TO FEEDBACK CONTROL SYSTEMS",
+   "equivalent": []
+  },
+  "EENG310": {
+   "title": "INFORMATION SYSTEMS SCIENCE I",
+   "equivalent": [
+    "EENG388"
+   ]
+  },
+  "EENG311": {
+   "title": "INFORMATION SYSTEMS SCIENCE II",
+   "equivalent": []
+  },
+  "EENG340": {
+   "title": "COOPERATIVE EDUCATION",
+   "equivalent": []
+  },
+  "EENG350": {
+   "title": "ELECTRICAL ENGINEERING INTEGRATION AND DESIGN",
+   "equivalent": []
+  },
+  "EENG383": {
+   "title": "EMBEDDED SYSTEMS",
+   "equivalent": []
+  },
+  "EENG385": {
+   "title": "ELECTRONIC DEVICES AND CIRCUITS",
+   "equivalent": []
+  },
+  "EENG386": {
+   "title": "FUNDAMENTALS OF ENGINEERING ELECTROMAGNETICS",
+   "equivalent": []
+  },
+  "EENG389": {
+   "title": "FUNDAMENTALS OF ELECTRIC MACHINERY",
+   "equivalent": []
+  },
+  "EENG391": {
+   "title": "FIELD SESSION \u2013 COMPUTATIONAL METHODS FOR ELECTRICAL ENGINEERS",
+   "equivalent": []
+  },
+  "EENG393": {
+   "title": "FIELD SESSION \u2013 PRINTED CIRCUIT BOARD DESIGN",
+   "equivalent": []
+  },
+  "EENG394": {
+   "title": "FIELD SESSION \u2013 ANTENNAS AND WIRELESS COMMUNICATIONS",
+   "equivalent": []
+  },
+  "EENG398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "EENG399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EENG411": {
+   "title": "DIGITAL SIGNAL PROCESSING",
+   "equivalent": []
+  },
+  "EENG415": {
+   "title": "DATA SCIENCE FOR ELECTRICAL ENGINEERING",
+   "equivalent": []
+  },
+  "EENG417": {
+   "title": "MODERN CONTROL DESIGN",
+   "equivalent": []
+  },
+  "EENG421": {
+   "title": "SEMICONDUCTOR DEVICE PHYSICS AND DESIGN",
+   "equivalent": []
+  },
+  "EENG423": {
+   "title": "INTRODUCTION TO VLSI DESIGN",
+   "equivalent": []
+  },
+  "EENG424": {
+   "title": "ELECTROMAGNETIC FIELDS AND WAVES",
+   "equivalent": []
+  },
+  "EENG425": {
+   "title": "INTRODUCTION TO ANTENNAS",
+   "equivalent": []
+  },
+  "EENG427": {
+   "title": "WIRELESS COMMUNICATIONS",
+   "equivalent": []
+  },
+  "EENG428": {
+   "title": "COMPUTATIONAL ELECTROMAGNETICS",
+   "equivalent": []
+  },
+  "EENG430": {
+   "title": "PASSIVE RF + MICROWAVE DEVICES",
+   "equivalent": []
+  },
+  "EENG433": {
+   "title": "ACTIVE RF & MICROWAVE DEVICES",
+   "equivalent": []
+  },
+  "EENG437": {
+   "title": "INTRODUCTION TO COMPUTER VISION",
+   "equivalent": []
+  },
+  "EENG470": {
+   "title": "INTRODUCTION TO HIGH POWER ELECTRONICS",
+   "equivalent": []
+  },
+  "EENG475": {
+   "title": "INTERCONNECTION OF RENEWABLE ENERGY",
+   "equivalent": [
+    "MEGN475"
+   ]
+  },
+  "EENG480": {
+   "title": "POWER SYSTEMS ANALYSIS",
+   "equivalent": []
+  },
+  "EENG484": {
+   "title": "ADVANCED DIGITAL DESIGN",
+   "equivalent": []
+  },
+  "EENG497": {
+   "title": "SPECIAL SUMMER COURSE",
+   "equivalent": []
+  },
+  "EENG498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "EENG499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EENG500": {
+   "title": "ELECTRICAL ENGINEERING SEMINAR",
+   "equivalent": []
+  },
+  "EENG507": {
+   "title": "INTRODUCTION TO COMPUTER VISION",
+   "equivalent": [
+    "CSCI507",
+    "CSCI512",
+    "EENG512"
+   ]
+  },
+  "EENG509": {
+   "title": "SPARSE SIGNAL PROCESSING",
+   "equivalent": []
+  },
+  "EENG510": {
+   "title": "ADVANCED DIGITAL SIGNAL PROCESSING",
+   "equivalent": [
+    "CSCI510",
+    "EGGN510"
+   ]
+  },
+  "EENG511": {
+   "title": "CONVEX OPTIMIZATION AND ITS ENGINEERING APPLICATIONS",
+   "equivalent": []
+  },
+  "EENG514": {
+   "title": "DATA SCIENCE FOR ELECTRICAL ENGINEERING",
+   "equivalent": []
+  },
+  "EENG515": {
+   "title": "MATHEMATICAL METHODS FOR SIGNALS AND SYSTEMS",
+   "equivalent": []
+  },
+  "EENG517": {
+   "title": "THEORY AND DESIGN OF ADVANCED CONTROL SYSTEMS",
+   "equivalent": []
+  },
+  "EENG519": {
+   "title": "ESTIMATION THEORY AND KALMAN FILTERING",
+   "equivalent": []
+  },
+  "EENG520": {
+   "title": "DIGITAL IMAGING",
+   "equivalent": []
+  },
+  "EENG521": {
+   "title": "NUMERICAL OPTIMIZATION",
+   "equivalent": []
+  },
+  "EENG525": {
+   "title": "ANTENNAS",
+   "equivalent": []
+  },
+  "EENG526": {
+   "title": "ADVANCED ELECTROMAGNETICS",
+   "equivalent": []
+  },
+  "EENG527": {
+   "title": "WIRELESS COMMUNICATIONS",
+   "equivalent": [
+    "EENG513"
+   ]
+  },
+  "EENG528": {
+   "title": "COMPUTATIONAL ELECTROMAGNETICS",
+   "equivalent": []
+  },
+  "EENG530": {
+   "title": "PASSIVE RF + MICROWAVE DEVICES",
+   "equivalent": []
+  },
+  "EENG532": {
+   "title": "LOW TEMPERATURE MICROWAVE MEASUREMENTS FOR QUANTUM ENGINEERING",
+   "equivalent": []
+  },
+  "EENG533": {
+   "title": "ACTIVE RF & MICROWAVE DEVICES",
+   "equivalent": []
+  },
+  "EENG540": {
+   "title": "INTRODUCTION TO RADAR SYSTEMS",
+   "equivalent": []
+  },
+  "EENG570": {
+   "title": "ADVANCED HIGH POWER ELECTRONICS",
+   "equivalent": []
+  },
+  "EENG572": {
+   "title": "RENEWABLE ENERGY AND DISTRIBUTED GENERATION",
+   "equivalent": []
+  },
+  "EENG573": {
+   "title": "ELECTRIC POWER QUALITY",
+   "equivalent": []
+  },
+  "EENG577": {
+   "title": "ADVANCED ELECTRICAL MACHINE DYNAMICS FOR SMART-GRID SYSTEMS",
+   "equivalent": []
+  },
+  "EENG581": {
+   "title": "POWER SYSTEM OPERATION AND MANAGEMENT",
+   "equivalent": []
+  },
+  "EENG582": {
+   "title": "HIGH VOLTAGE DC (HVDC) SYSTEMS",
+   "equivalent": []
+  },
+  "EENG584": {
+   "title": "POWER SYSTEM RISK MANAGEMENT",
+   "equivalent": []
+  },
+  "EENG585": {
+   "title": "AI FOR POWER AND RENEWABLE ENERGY SYSTEMS",
+   "equivalent": []
+  },
+  "EENG586": {
+   "title": "COMMUNICATION NETWORKS FOR POWER SYSTEMS",
+   "equivalent": []
+  },
+  "EENG587": {
+   "title": "POWER SYSTEMS PROTECTION AND RELAYING",
+   "equivalent": []
+  },
+  "EENG588": {
+   "title": "POWER SYSTEM ECONOMICS AND ELECTRICITY MARKETS",
+   "equivalent": []
+  },
+  "EENG589": {
+   "title": "DESIGN AND CONTROL OF WIND ENERGY SYSTEMS",
+   "equivalent": []
+  },
+  "EENG597": {
+   "title": "SUMMER PROGRAMS",
+   "equivalent": []
+  },
+  "EENG598": {
+   "title": "SPECIAL TOPICS IN ELECTRICAL ENGINEERING",
+   "equivalent": []
+  },
+  "EENG599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EENG600": {
+   "title": "GRADUATE SEMINAR ON SMART-GRID ELECTRICAL POWER AND ENERGY SYSTEMS",
+   "equivalent": []
+  },
+  "EENG617": {
+   "title": "INTELLIGENT CONTROL SYSTEMS",
+   "equivalent": []
+  },
+  "EENG618": {
+   "title": "NONLINEAR AND ADAPTIVE CONTROL",
+   "equivalent": []
+  },
+  "EENG683": {
+   "title": "COMPUTER METHODS IN ELECTRIC POWER SYSTEMS",
+   "equivalent": []
+  },
+  "EENG698": {
+   "title": "SPECIAL TOPICS IN ELECTRICAL ENGINEERING",
+   "equivalent": []
+  },
+  "EENG699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "EENG707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "ENGY198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "ENGY200": {
+   "title": "INTRODUCTION TO ENERGY",
+   "equivalent": []
+  },
+  "ENGY298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "ENGY310": {
+   "title": "INTRO TO FOSSIL ENERGY",
+   "equivalent": []
+  },
+  "ENGY320": {
+   "title": "INTRO TO RENEWABLE ENERGY",
+   "equivalent": []
+  },
+  "ENGY340": {
+   "title": "NUCLEAR ENERGY",
+   "equivalent": []
+  },
+  "ENGY350": {
+   "title": "GEOTHERMAL ENERGY",
+   "equivalent": []
+  },
+  "ENGY398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "ENGY399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "ENGY419": {
+   "title": "THE PRINCIPLES OF SOLAR ENERGY SYSTEMS",
+   "equivalent": []
+  },
+  "ENGY450": {
+   "title": "FUNDAMENTALS OF SOLAR ENERGY ENGINEERING",
+   "equivalent": []
+  },
+  "ENGY475": {
+   "title": "INTRODUCTION TO NUCLEAR ENGINEERING",
+   "equivalent": []
+  },
+  "ENGY497": {
+   "title": "SUMMER PROGRAMS",
+   "equivalent": []
+  },
+  "ENGY498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "ENGY499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "ENGY501": {
+   "title": "PHYSICS OF ENERGY RESOURCES + CONVERSION",
+   "equivalent": []
+  },
+  "ENGY502": {
+   "title": "ENERGY FOR TRANSPORTATION",
+   "equivalent": []
+  },
+  "ENGY503": {
+   "title": "ENERGY & POWER SYSTEMS INTEGRATION",
+   "equivalent": []
+  },
+  "ENGY550": {
+   "title": "FUNDAMENTALS OF SOLAR ENERGY ENGINEERING",
+   "equivalent": []
+  },
+  "ENGY598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "ENGY599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "ENGY691": {
+   "title": "INTRODUCTION TO RESEARCH METHODS IN THE ENERGY SCIENCES",
+   "equivalent": []
+  },
+  "ENGY692": {
+   "title": "PROJECT FOCUSED RESEARCH IN ENERGY SCIENCE & TECHNOLOGY",
+   "equivalent": []
+  },
+  "ENGY693": {
+   "title": "AES GRADUATE STUDENT SEMINAR",
+   "equivalent": []
+  },
+  "ENGY707": {
+   "title": "GRADUATE THESIS",
+   "equivalent": []
+  },
+  "FEGN525": {
+   "title": "ADVANCED FEA THEORY + PRACTICE",
+   "equivalent": []
+  },
+  "FEGN526": {
+   "title": "STATIC AND DYNAMIC APPLICATIONS IN FEA",
+   "equivalent": []
+  },
+  "FEGN527": {
+   "title": "NONLINEAR APPLICATIONS IN FEA",
+   "equivalent": []
+  },
+  "FEGN528": {
+   "title": "FEA FOR ADVANCED DESIGN APPLICATIONS",
+   "equivalent": []
+  },
+  "FEGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEGN101": {
+   "title": "EARTH AND ENVIRONMENTAL SYSTEMS",
+   "equivalent": [
+    "SYGN101"
+   ]
+  },
+  "GEGN198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEGN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEGN203": {
+   "title": "ENGINEERING TERRAIN ANALYSIS",
+   "equivalent": []
+  },
+  "GEGN212": {
+   "title": "THE ROCK CYCLE",
+   "equivalent": []
+  },
+  "GEGN217": {
+   "title": "GEOLOGIC FIELD METHODS",
+   "equivalent": []
+  },
+  "GEGN298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEGN299": {
+   "title": "INDEPENDENT STUDY IN ENGINEERING GEOLOGY OR ENGINEERING HYDROGEOLOGY",
+   "equivalent": []
+  },
+  "GEGN307": {
+   "title": "PETROLOGY",
+   "equivalent": [
+    "GEOL307"
+   ]
+  },
+  "GEGN316": {
+   "title": "FIELD GEOLOGY",
+   "equivalent": []
+  },
+  "GEGN317": {
+   "title": "GEOLOGIC FIELD SKILLS",
+   "equivalent": []
+  },
+  "GEGN330": {
+   "title": "GEOSCIENTISTS THERMODYNAMICS",
+   "equivalent": []
+  },
+  "GEGN340": {
+   "title": "COOPERATIVE EDUCATION",
+   "equivalent": []
+  },
+  "GEGN342": {
+   "title": "ENGINEERING GEOMORPHOLOGY",
+   "equivalent": []
+  },
+  "GEGN351": {
+   "title": "GEOLOGICAL FLUID MECHANICS",
+   "equivalent": []
+  },
+  "GEGN398": {
+   "title": "SEMINAR IN GEOLOGY OR GEOLOGICAL ENGINEERING",
+   "equivalent": []
+  },
+  "GEGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEGN401": {
+   "title": "MINERAL DEPOSITS",
+   "equivalent": []
+  },
+  "GEGN403": {
+   "title": "MINERAL EXPLORATION DESIGN",
+   "equivalent": []
+  },
+  "GEGN404": {
+   "title": "ORE MICROSCOPY",
+   "equivalent": []
+  },
+  "GEGN432": {
+   "title": "GEOLOGICAL DATA MANAGEMENT",
+   "equivalent": []
+  },
+  "GEGN438": {
+   "title": "PETROLEUM GEOLOGY",
+   "equivalent": []
+  },
+  "GEGN439": {
+   "title": "PETROLEUM EXPLORATION DESIGN",
+   "equivalent": [
+    "PEGN439"
+   ]
+  },
+  "GEGN466": {
+   "title": "GROUNDWATER ENGINEERING",
+   "equivalent": []
+  },
+  "GEGN466L": {
+   "title": "GROUNDWATER ENGINEERING",
+   "equivalent": []
+  },
+  "GEGN468": {
+   "title": "ENGINEERING GEOLOGY AND GEOTECHNICS",
+   "equivalent": []
+  },
+  "GEGN469": {
+   "title": "ENGINEERING GEOLOGY DESIGN",
+   "equivalent": []
+  },
+  "GEGN470": {
+   "title": "GROUND-WATER ENGINEERING DESIGN",
+   "equivalent": []
+  },
+  "GEGN473": {
+   "title": "GEOLOGICAL ENGINEERING SITE INVESTIGATION",
+   "equivalent": []
+  },
+  "GEGN475": {
+   "title": "APPLICATIONS OF GEOGRAPHIC INFORMATION SYSTEMS",
+   "equivalent": []
+  },
+  "GEGN481": {
+   "title": "ANALYTICAL HYDROLOGY",
+   "equivalent": [
+    "GEGN581"
+   ]
+  },
+  "GEGN483": {
+   "title": "MATHEMATICAL MODELING OF GROUNDWATER SYSTEMS",
+   "equivalent": []
+  },
+  "GEGN497": {
+   "title": "SUMMER PROGRAMS",
+   "equivalent": []
+  },
+  "GEGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEGN501": {
+   "title": "MINERAL DEPOSITS",
+   "equivalent": []
+  },
+  "GEGN502": {
+   "title": "MINERAL EXPLORATION DESIGN",
+   "equivalent": []
+  },
+  "GEGN503": {
+   "title": "INTEGRATED EXPLORATION AND DEVELOPMENT",
+   "equivalent": []
+  },
+  "GEGN504": {
+   "title": "INTEGRATED EXPLORATION AND DEVELOPMENT",
+   "equivalent": []
+  },
+  "GEGN508": {
+   "title": "ADVANCED ROCK MECHANICS",
+   "equivalent": [
+    "MNGN418"
+   ]
+  },
+  "GEGN509": {
+   "title": "INTRODUCTION TO AQUEOUS GEOCHEMISTRY",
+   "equivalent": []
+  },
+  "GEGN520": {
+   "title": "INDUSTRIAL MINERALS AND ROCKS",
+   "equivalent": []
+  },
+  "GEGN527": {
+   "title": "ORGANIC GEOCHEMISTRY OF FOSSIL FUELS AND ORE DEPOSITS",
+   "equivalent": []
+  },
+  "GEGN530": {
+   "title": "CLAY CHARACTERIZATION",
+   "equivalent": [
+    "GEOL530"
+   ]
+  },
+  "GEGN532": {
+   "title": "GEOLOGICAL DATA ANALYSIS",
+   "equivalent": []
+  },
+  "GEGN542": {
+   "title": "ADVANCED DIGITAL TERRAIN ANALYSIS",
+   "equivalent": []
+  },
+  "GEGN561": {
+   "title": "UNDERGROUND CONSTRUCTION ENGINEERING LABORATORY",
+   "equivalent": []
+  },
+  "GEGN563": {
+   "title": "APPLIED NUMERICAL MODELLING FOR GEOMECHANICS",
+   "equivalent": []
+  },
+  "GEGN566": {
+   "title": "GROUNDWATER ENGINEERING",
+   "equivalent": []
+  },
+  "GEGN568": {
+   "title": "POINT CLOUD DATA ANALYSIS IN EARTH SCIENCE AND ENGINEERING",
+   "equivalent": []
+  },
+  "GEGN570": {
+   "title": "CASE HISTORIES IN GEOLOGICAL ENGINEERING AND HYDROGEOLOGY",
+   "equivalent": []
+  },
+  "GEGN571": {
+   "title": "ADVANCED ENGINEERING GEOLOGY",
+   "equivalent": []
+  },
+  "GEGN572": {
+   "title": "ENGINEERING GEOLOGY AND GEOTECHNICS",
+   "equivalent": []
+  },
+  "GEGN573": {
+   "title": "GEOLOGICAL ENGINEERING SITE INVESTIGATION",
+   "equivalent": []
+  },
+  "GEGN575": {
+   "title": "APPLICATIONS OF GEOGRAPHIC INFORMATION SYSTEMS",
+   "equivalent": []
+  },
+  "GEGN578": {
+   "title": "GIS PROJECT DESIGN",
+   "equivalent": []
+  },
+  "GEGN579": {
+   "title": "PYTHON SCRIPTING FOR GEOGRAPHIC INFORMATION SYSTEMS",
+   "equivalent": []
+  },
+  "GEGN580": {
+   "title": "APPLIED REMOTE SENSING FOR GEOENGINEERING AND GEOSCIENCES",
+   "equivalent": []
+  },
+  "GEGN581": {
+   "title": "ANALYTICAL HYDROLOGY",
+   "equivalent": [
+    "GEGN481"
+   ]
+  },
+  "GEGN582": {
+   "title": "INTEGRATED SURFACE WATER HYDROLOGY",
+   "equivalent": []
+  },
+  "GEGN583": {
+   "title": "MATHEMATICAL MODELING OF GROUNDWATER SYSTEMS",
+   "equivalent": []
+  },
+  "GEGN584": {
+   "title": "FIELD METHODS IN HYDROLOGY",
+   "equivalent": []
+  },
+  "GEGN585": {
+   "title": "FLUID MECHANICS FOR HYDROLOGY",
+   "equivalent": []
+  },
+  "GEGN585L": {
+   "title": "INTRODUCTION TO COMPUTATIONAL METHODS IN HYDROLOGY",
+   "equivalent": []
+  },
+  "GEGN586": {
+   "title": "NUMERICAL MODELING OF GEOCHEMICAL SYSTEMS",
+   "equivalent": []
+  },
+  "GEGN587": {
+   "title": "HYDROCHEMICAL AND TRANSPORT PROCESSES",
+   "equivalent": []
+  },
+  "GEGN588": {
+   "title": "ADVANCED PLANETARY GEOGRAPHIC INFORMATION SYSTEMS",
+   "equivalent": []
+  },
+  "GEGN590": {
+   "title": "GIS-BASED REAL WORLD LEARNING PROJECT I - FUNDAMENTALS",
+   "equivalent": []
+  },
+  "GEGN592": {
+   "title": "GIS-BASED REAL WORLD LEARNING PROJECT II - ADVANCED APPLICATIONS",
+   "equivalent": []
+  },
+  "GEGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEGN669": {
+   "title": "ADVANCED TOPICS IN ENGINEERING HYDROGEOLOGY",
+   "equivalent": []
+  },
+  "GEGN670": {
+   "title": "ADVANCED TOPICS IN GEOLOGICAL ENGINEERING",
+   "equivalent": []
+  },
+  "GEGN671": {
+   "title": "LANDSLIDES: INVESTIGATION, ANALYSIS + MITIGATION",
+   "equivalent": []
+  },
+  "GEGN672": {
+   "title": "ADVANCED GEOTECHNICS",
+   "equivalent": []
+  },
+  "GEGN673": {
+   "title": "ADVANCED GEOLOGICAL ENGINEERING DESIGN",
+   "equivalent": []
+  },
+  "GEGN681": {
+   "title": "VADOSE ZONE HYDROLOGY",
+   "equivalent": []
+  },
+  "GEGN682": {
+   "title": "FLOW AND TRANSPORT IN FRACTURED ROCK",
+   "equivalent": []
+  },
+  "GEGN683": {
+   "title": "ADVANCED GROUND WATER MODELING",
+   "equivalent": []
+  },
+  "GEGN698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEGN699": {
+   "title": "INDEPENDENT STUDY IN ENGINEERING GEOLOGY OR ENGINEERING HYDROGEOLOGY",
+   "equivalent": []
+  },
+  "GEGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "GEGX571": {
+   "title": "GEOCHEMICAL EXPLORATION",
+   "equivalent": []
+  },
+  "GEOC407": {
+   "title": "ATMOSPHERE, WEATHER AND CLIMATE",
+   "equivalent": []
+  },
+  "GEOC408": {
+   "title": "INTRODUCTION TO OCEANOGRAPHY",
+   "equivalent": []
+  },
+  "GEOL102": {
+   "title": "INTRODUCTION TO GEOLOGICAL ENGINEERING",
+   "equivalent": []
+  },
+  "GEOL198": {
+   "title": "SEMINAR IN GEOLOGY OR GEOLOGICAL ENGINEERING",
+   "equivalent": []
+  },
+  "GEOL199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEOL298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEOL299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEOL308": {
+   "title": "INTRODUCTORY APPLIED STRUCTURAL GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL309": {
+   "title": "STRUCTURAL GEOLOGY AND TECTONICS",
+   "equivalent": []
+  },
+  "GEOL310": {
+   "title": "EARTH MATERIALS",
+   "equivalent": []
+  },
+  "GEOL311": {
+   "title": "MINING GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL314": {
+   "title": "STRATIGRAPHY",
+   "equivalent": []
+  },
+  "GEOL315": {
+   "title": "SEDIMENTOLOGY AND STRATIGRAPHY",
+   "equivalent": []
+  },
+  "GEOL321": {
+   "title": "MINERALOGY AND MINERAL CHARACTERIZATION",
+   "equivalent": []
+  },
+  "GEOL398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEOL399": {
+   "title": "INDEPENDENT STUDY IN GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL410": {
+   "title": "PLANETARY GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL440": {
+   "title": "PLATE TECTONICS",
+   "equivalent": []
+  },
+  "GEOL443": {
+   "title": "UNDERGRADUATE FIELD SEMINAR",
+   "equivalent": []
+  },
+  "GEOL444": {
+   "title": "INVERTEBRATE PALEONTOLOGY",
+   "equivalent": []
+  },
+  "GEOL466": {
+   "title": "PALEOCLIMATOLOGY AND PALEOCEANOGRAPHY",
+   "equivalent": []
+  },
+  "GEOL470": {
+   "title": "APPLICATIONS OF SATELLITE REMOTE SENSING",
+   "equivalent": []
+  },
+  "GEOL497": {
+   "title": "SPECIAL SUMMER COURSE",
+   "equivalent": []
+  },
+  "GEOL498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEOL499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEOL501": {
+   "title": "APPLIED STRATIGRAPHY",
+   "equivalent": []
+  },
+  "GEOL502": {
+   "title": "STRUCTURAL METHODS FOR SEISMIC INTERPRETATION",
+   "equivalent": []
+  },
+  "GEOL503": {
+   "title": "INTEGRATED GEOLOGICAL INTERPRETATION OF 3D SEISMIC DATA",
+   "equivalent": []
+  },
+  "GEOL504": {
+   "title": "UNCERTAINTY IN GEOSCIENCES",
+   "equivalent": []
+  },
+  "GEOL505": {
+   "title": "ADVANCED STRUCTURAL GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL508": {
+   "title": "SKARNS AND RELATED DEPOSITS",
+   "equivalent": []
+  },
+  "GEOL512": {
+   "title": "MINERALOGY AND CRYSTAL CHEMISTRY",
+   "equivalent": []
+  },
+  "GEOL513": {
+   "title": "HYDROTHERMAL GEOCHEMISTRY",
+   "equivalent": [
+    "CHGC513"
+   ]
+  },
+  "GEOL514": {
+   "title": "BUSINESS OF ECONOMIC GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL515": {
+   "title": "ADVANCED MINERAL DEPOSITS",
+   "equivalent": []
+  },
+  "GEOL517": {
+   "title": "DRILL CORE LOGGING FOR ECONOMIC GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL518": {
+   "title": "MINERAL EXPLORATION",
+   "equivalent": []
+  },
+  "GEOL519": {
+   "title": "ORE DEPOSITS OF THE WESTERN US",
+   "equivalent": []
+  },
+  "GEOL520": {
+   "title": "NEW DEVELOPMENTS IN THE GEOLOGY AND EXPLORATION OF ORE DEPOSITS",
+   "equivalent": []
+  },
+  "GEOL521": {
+   "title": "FIELD AND ORE DEPOSIT GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL522": {
+   "title": "TECTONICS AND SEDIMENTATION",
+   "equivalent": []
+  },
+  "GEOL523": {
+   "title": "REFLECTED LIGHT AND ELECTRON MICROSCOPY",
+   "equivalent": []
+  },
+  "GEOL524": {
+   "title": "ORE DEPOSIT MODELS AND EXPLORATION STRATEGIES",
+   "equivalent": []
+  },
+  "GEOL525": {
+   "title": "PRINCIPLES OF METAMORPHIC GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL526": {
+   "title": "PLATE TECTONICS",
+   "equivalent": []
+  },
+  "GEOL527": {
+   "title": "SWIR (SHORT WAVELENGTH INFRA-RED) SPECTRAL ANALYSIS",
+   "equivalent": []
+  },
+  "GEOL528": {
+   "title": "MINING GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL529": {
+   "title": "CRITICAL RESOURCES AND EXPLORATION METHODS FOR THE ENERGY TRANSITION",
+   "equivalent": []
+  },
+  "GEOL532": {
+   "title": "LA-ICP-MS/MS TRACE ELEMENT ANALYSIS AND DATING",
+   "equivalent": []
+  },
+  "GEOL535": {
+   "title": "LITHO ORE FORMING PROCESSES",
+   "equivalent": []
+  },
+  "GEOL540": {
+   "title": "ISOTOPE GEOCHEMISTRY AND GEOCHRONOLOGY",
+   "equivalent": []
+  },
+  "GEOL550": {
+   "title": "INTEGRATED BASIN MODELING",
+   "equivalent": []
+  },
+  "GEOL551": {
+   "title": "APPLIED PETROLEUM GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL552": {
+   "title": "UNCONVENTIONAL PETROLEUM SYSTEMS",
+   "equivalent": []
+  },
+  "GEOL553": {
+   "title": "GEOLOGY AND SEISMIC SIGNATURES OF RESERVOIR SYSTEMS",
+   "equivalent": []
+  },
+  "GEOL555": {
+   "title": "STRUCTURAL FIELD RESEARCH",
+   "equivalent": []
+  },
+  "GEOL556": {
+   "title": "VIRTUAL STRUCTURAL FIELD MAPPING",
+   "equivalent": []
+  },
+  "GEOL557": {
+   "title": "EARTH RESOURCE DATA SCIENCE 1: FUNDAMENTALS",
+   "equivalent": []
+  },
+  "GEOL558": {
+   "title": "EARTH RESOURCE DATA SCIENCE 2: APPLICATIONS AND MACHINE-LEARNING",
+   "equivalent": []
+  },
+  "GEOL559": {
+   "title": "APPLIED STRUCTURAL FIELD MAPPING",
+   "equivalent": []
+  },
+  "GEOL560": {
+   "title": "IMPERIAL BARREL AAPG COMPETITION CLASS",
+   "equivalent": []
+  },
+  "GEOL565": {
+   "title": "RISKS AND VOLUMES ASSESSMENT FOR CONVENTIONAL AND UNCONVENTIONAL PROSPECTS AND PLAYS",
+   "equivalent": []
+  },
+  "GEOL566": {
+   "title": "PALEOCLIMATOLOGY AND PALEOCEANOGRAPHY",
+   "equivalent": []
+  },
+  "GEOL570": {
+   "title": "APPLICATIONS OF SATELLITE REMOTE SENSING",
+   "equivalent": []
+  },
+  "GEOL575": {
+   "title": "PETROLEUM SYSTEMS ANALYSIS",
+   "equivalent": []
+  },
+  "GEOL585": {
+   "title": "APPLICATION OF SEISMIC GEOMORPHOLOGY",
+   "equivalent": []
+  },
+  "GEOL597": {
+   "title": "SPECIAL SUMMER COURSE",
+   "equivalent": []
+  },
+  "GEOL598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEOL599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEOL601": {
+   "title": "CORE TO OUTCROP STRATIGRAPHY",
+   "equivalent": []
+  },
+  "GEOL608": {
+   "title": "HISTORY OF GEOLOGICAL CONCEPTS",
+   "equivalent": []
+  },
+  "GEOL609": {
+   "title": "ADVANCED PETROLEUM GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL610": {
+   "title": "ADVANCED SEDIMENTOLOGY",
+   "equivalent": []
+  },
+  "GEOL611": {
+   "title": "SEQUENCE STRATIGRAPHY IN SEISMIC, WELL LOGS, AND OUTCROP",
+   "equivalent": []
+  },
+  "GEOL613": {
+   "title": "GEOLOGIC RESERVOIR CHARACTERIZATION",
+   "equivalent": []
+  },
+  "GEOL617": {
+   "title": "THERMODYNAMICS AND MINERAL PHASE EQUILIBRIA",
+   "equivalent": []
+  },
+  "GEOL621": {
+   "title": "PETROLOGY OF DETRITAL ROCKS",
+   "equivalent": []
+  },
+  "GEOL624": {
+   "title": "CARBONATE SEDIMENTOLOGY AND PETROLOGY",
+   "equivalent": []
+  },
+  "GEOL628": {
+   "title": "ADVANCED IGNEOUS PETROLOGY",
+   "equivalent": []
+  },
+  "GEOL642": {
+   "title": "FIELD GEOLOGY",
+   "equivalent": []
+  },
+  "GEOL643": {
+   "title": "GRADUATE FIELD SEMINARS",
+   "equivalent": []
+  },
+  "GEOL645": {
+   "title": "VOLCANOLOGY",
+   "equivalent": []
+  },
+  "GEOL653": {
+   "title": "CARBONATE DIAGENESIS AND GEOCHEMISTRY",
+   "equivalent": []
+  },
+  "GEOL660": {
+   "title": "CARBONATE RESERVOIRS - EXPLORATION TO PRODUCTION ENGINEERING",
+   "equivalent": [
+    "PEGN660"
+   ]
+  },
+  "GEOL698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GEOL699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GEOL707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "GOGN501": {
+   "title": "SITE INVESTIGATION AND CHARACTERIZATION",
+   "equivalent": []
+  },
+  "GOGN502": {
+   "title": "SOLID MECHANICS APPLIED TO ROCKS",
+   "equivalent": []
+  },
+  "GOGN503": {
+   "title": "CHARACTERIZATION AND MODELING LABORATORY",
+   "equivalent": []
+  },
+  "GOGN504": {
+   "title": "SURFACE STRUCTURES IN EARTH MATERIALS",
+   "equivalent": []
+  },
+  "GOGN505": {
+   "title": "UNDERGROUND EXCAVATION IN ROCK",
+   "equivalent": []
+  },
+  "GOGN625": {
+   "title": "GEO-ENGINEERING SEMINAR",
+   "equivalent": []
+  },
+  "GPGN198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GPGN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GPGN228": {
+   "title": "INTRODUCTION TO GEOPHYSICS",
+   "equivalent": []
+  },
+  "GPGN229": {
+   "title": "MATHEMATICAL GEOPHYSICS",
+   "equivalent": []
+  },
+  "GPGN268": {
+   "title": "GEOPHYSICAL DATA ANALYSIS",
+   "equivalent": []
+  },
+  "GPGN298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GPGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GPGN318": {
+   "title": "APPLIED GEOPHYSICS I",
+   "equivalent": []
+  },
+  "GPGN319": {
+   "title": "APPLIED GEOPHYSICS II",
+   "equivalent": []
+  },
+  "GPGN328": {
+   "title": "PHYSICS OF THE EARTH - I",
+   "equivalent": []
+  },
+  "GPGN329": {
+   "title": "PHYSICS OF THE EARTH - II",
+   "equivalent": []
+  },
+  "GPGN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GPGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GPGN404": {
+   "title": "DIGITAL SIGNAL PROCESSING",
+   "equivalent": []
+  },
+  "GPGN409": {
+   "title": "INVERSION",
+   "equivalent": []
+  },
+  "GPGN410": {
+   "title": "MACHINE LEARNING INVERSION IN APPLIED GEOSCIENCE",
+   "equivalent": []
+  },
+  "GPGN411": {
+   "title": "GRAVITY AND MAGNETIC METHODS",
+   "equivalent": []
+  },
+  "GPGN420": {
+   "title": "ELECTRICAL AND ELECTROMAGNETIC METHODS",
+   "equivalent": [
+    "GPGN422"
+   ]
+  },
+  "GPGN436": {
+   "title": "GEOPHYSICAL COMPUTING",
+   "equivalent": [
+    "GPGN435"
+   ]
+  },
+  "GPGN438": {
+   "title": "GEOPHYSICS PROJECT DESIGN",
+   "equivalent": []
+  },
+  "GPGN455": {
+   "title": "EARTHQUAKE SEISMOLOGY",
+   "equivalent": [
+    "GPGN555"
+   ]
+  },
+  "GPGN458": {
+   "title": "SEISMIC INTERPRETATION",
+   "equivalent": []
+  },
+  "GPGN461": {
+   "title": "SEISMIC DATA PROCESSING",
+   "equivalent": [
+    "GPGN452"
+   ]
+  },
+  "GPGN470": {
+   "title": "APPLICATIONS OF SATELLITE REMOTE SENSING",
+   "equivalent": []
+  },
+  "GPGN474": {
+   "title": "HYDROGEOPHYSICS",
+   "equivalent": []
+  },
+  "GPGN486": {
+   "title": "GEOPHYSICS FIELD CAMP",
+   "equivalent": []
+  },
+  "GPGN498": {
+   "title": "SPECIAL TOPICS IN GEOPHYSICS",
+   "equivalent": []
+  },
+  "GPGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GPGN503": {
+   "title": "INTEGRATED EXPLORATION AND DEVELOPMENT",
+   "equivalent": []
+  },
+  "GPGN509": {
+   "title": "INVERSION",
+   "equivalent": []
+  },
+  "GPGN510": {
+   "title": "MACHINE LEARNING INVERSION IN APPLIED GEOSCIENCE",
+   "equivalent": []
+  },
+  "GPGN511": {
+   "title": "ADVANCED GRAVITY AND MAGNETIC METHODS",
+   "equivalent": []
+  },
+  "GPGN519": {
+   "title": "ADVANCED FORMATION EVALUATION",
+   "equivalent": []
+  },
+  "GPGN520": {
+   "title": "ELECTRICAL AND ELECTROMAGNETIC EXPLORATION",
+   "equivalent": []
+  },
+  "GPGN530": {
+   "title": "APPLIED GEOPHYSICS",
+   "equivalent": []
+  },
+  "GPGN533": {
+   "title": "GEOPHYSICAL DATA INTEGRATION & GEOSTATISTICS",
+   "equivalent": []
+  },
+  "GPGN536": {
+   "title": "ADVANCED GEOPHYSICAL COMPUTING I",
+   "equivalent": []
+  },
+  "GPGN537": {
+   "title": "ADVANCED GEOPHYSICAL COMPUTING II",
+   "equivalent": []
+  },
+  "GPGN543": {
+   "title": "MINERAL EXPLORATION GEOPHYSICS",
+   "equivalent": []
+  },
+  "GPGN545": {
+   "title": "INTRODUCTION TO DISTRIBUTED FIBER-OPTIC SENSING AND ITS APPLICATIONS",
+   "equivalent": []
+  },
+  "GPGN547": {
+   "title": "PHYSICS, MECHANICS, AND PETROPHYSICS OF ROCKS",
+   "equivalent": []
+  },
+  "GPGN552": {
+   "title": "INTRODUCTION TO SEISMOLOGY I",
+   "equivalent": []
+  },
+  "GPGN553": {
+   "title": "INTRODUCTION TO SEISMOLOGY II",
+   "equivalent": []
+  },
+  "GPGN555": {
+   "title": "EARTHQUAKE SEISMOLOGY",
+   "equivalent": [
+    "GPGN455"
+   ]
+  },
+  "GPGN558": {
+   "title": "SEISMIC DATA INTERPRETATION AND QUANTITATIVE ANALYSIS",
+   "equivalent": []
+  },
+  "GPGN561": {
+   "title": "SEISMIC DATA PROCESSING I",
+   "equivalent": []
+  },
+  "GPGN570": {
+   "title": "APPLICATIONS OF SATELLITE REMOTE SENSING",
+   "equivalent": []
+  },
+  "GPGN573": {
+   "title": "POLAR CRYOSPHERE IN THE EARTH SYSTEM",
+   "equivalent": []
+  },
+  "GPGN574": {
+   "title": "ADVANCED HYDROGEOPHYSICS",
+   "equivalent": []
+  },
+  "GPGN577": {
+   "title": "HUMANITARIAN GEOSCIENCE",
+   "equivalent": []
+  },
+  "GPGN581": {
+   "title": "GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "GPGN583": {
+   "title": "READING SEMINAR",
+   "equivalent": []
+  },
+  "GPGN590": {
+   "title": "INSTRUMENTAL DESIGN IN APPLIED GEOSCIENCES",
+   "equivalent": []
+  },
+  "GPGN597": {
+   "title": "SUMMER PROGRAMS",
+   "equivalent": []
+  },
+  "GPGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GPGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GPGN651": {
+   "title": "ADVANCED SEISMOLOGY",
+   "equivalent": []
+  },
+  "GPGN658": {
+   "title": "SEISMIC WAVEFIELD IMAGING",
+   "equivalent": []
+  },
+  "GPGN698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "GPGN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "GPGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "HASS100": {
+   "title": "NATURE AND HUMAN VALUES",
+   "equivalent": [
+    "CSM191",
+    "CSM192",
+    "HNRS105",
+    "HNRS115",
+    "HNRS198A",
+    "LAIS100"
+   ]
+  },
+  "HASS101": {
+   "title": "ACADEMIC ENGLISH PROFICIENCY",
+   "equivalent": []
+  },
+  "HASS110": {
+   "title": "NHV Writing Proficiency",
+   "equivalent": []
+  },
+  "HASS111": {
+   "title": "NATURE AND HUMAN VALUES SHORT FORM",
+   "equivalent": []
+  },
+  "HASS125": {
+   "title": "BEGINNING DRAWING AND PAINTING",
+   "equivalent": []
+  },
+  "HASS198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": [
+    "LAIS198B"
+   ]
+  },
+  "HASS199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "HASS200": {
+   "title": "GLOBAL STUDIES",
+   "equivalent": [
+    "LAIS200",
+    "SYGN200"
+   ]
+  },
+  "HASS202": {
+   "title": "TECHNICAL COMMUNICATION",
+   "equivalent": []
+  },
+  "HASS215": {
+   "title": "FUTURES",
+   "equivalent": []
+  },
+  "HASS220": {
+   "title": "INTRODUCTION TO PHILOSOPHY",
+   "equivalent": [
+    "LAIS220"
+   ]
+  },
+  "HASS226": {
+   "title": "BEGINNING CLASS PIANO AND FUNDAMENTALS OF MUSIC",
+   "equivalent": [
+    "LAIS226"
+   ]
+  },
+  "HASS227": {
+   "title": "BEGINNING ORCHESTRAL STRINGS AND FUNDAMENTALS OF MUSIC",
+   "equivalent": []
+  },
+  "HASS298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": [
+    "LAIS298C"
+   ]
+  },
+  "HASS299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": [
+    "LAIS299D"
+   ]
+  },
+  "HASS300": {
+   "title": "INTERMEDIATE FICTION",
+   "equivalent": [
+    "LAIS300"
+   ]
+  },
+  "HASS301": {
+   "title": "INTERMEDIATE POETRY WRITING WORKSHOP",
+   "equivalent": [
+    "LAIS301"
+   ]
+  },
+  "HASS302": {
+   "title": "FOUNDATIONS IN CREATIVE WRITING",
+   "equivalent": []
+  },
+  "HASS305": {
+   "title": "AMERICAN LITERATURE: COLONIAL PERIOD TO THE PRESENT",
+   "equivalent": [
+    "LAIS305"
+   ]
+  },
+  "HASS307": {
+   "title": "EXPLORATIONS IN COMPARATIVE LITERATURE",
+   "equivalent": [
+    "LAIS307"
+   ]
+  },
+  "HASS309": {
+   "title": "LITERATURE AND SOCIETY",
+   "equivalent": [
+    "LAIS309"
+   ]
+  },
+  "HASS314": {
+   "title": "INTRODUCTION TO THEATRICAL IMPROVISATION",
+   "equivalent": []
+  },
+  "HASS315": {
+   "title": "MUSICAL TRADITIONS OF THE WESTERN WORLD",
+   "equivalent": [
+    "LAIS315"
+   ]
+  },
+  "HASS316": {
+   "title": "JAZZ AND AMERICAN POPULAR MUSIC",
+   "equivalent": []
+  },
+  "HASS317": {
+   "title": "ACTING, LOCUTION + PUBLIC PERFORMANCE",
+   "equivalent": []
+  },
+  "HASS318": {
+   "title": "THEATER TECHNOLOGY, PRODUCTION & PERFORMANCE",
+   "equivalent": []
+  },
+  "HASS319": {
+   "title": "INTRODUCTION TO VOICE, MOVEMENT AND IMPROVISATION IN PERFORMANCE AND PRESENTATION",
+   "equivalent": []
+  },
+  "HASS320": {
+   "title": "ETHICS",
+   "equivalent": [
+    "LAIS320"
+   ]
+  },
+  "HASS323": {
+   "title": "INTRODUCTION TO SCIENCE COMMUNICATION",
+   "equivalent": [
+    "LAIS323"
+   ]
+  },
+  "HASS324": {
+   "title": "AUDIO/ACOUSTICAL ENGINEERING AND SCIENCE",
+   "equivalent": [
+    "LAIS324"
+   ]
+  },
+  "HASS326": {
+   "title": "MUSIC THEORY",
+   "equivalent": [
+    "LAIS326"
+   ]
+  },
+  "HASS327": {
+   "title": "MUSIC TECHNOLOGY",
+   "equivalent": [
+    "LAIS327"
+   ]
+  },
+  "HASS328": {
+   "title": "BASIC MUSIC COMPOSITION AND ARRANGING",
+   "equivalent": [
+    "LAIS328"
+   ]
+  },
+  "HASS329": {
+   "title": "REEVALUATION OF DESIGN AND SUSTAINABLE FUTURE OF MUSICAL INSTRUMENT",
+   "equivalent": []
+  },
+  "HASS330": {
+   "title": "MUSIC TECHNOLOGY CAPSTONE",
+   "equivalent": [
+    "LAIS330"
+   ]
+  },
+  "HASS339": {
+   "title": "MIDDLE EAST: POLITICS + SOCIETY",
+   "equivalent": [
+    "LAIS339"
+   ]
+  },
+  "HASS344": {
+   "title": "INTERNATIONAL RELATIONS",
+   "equivalent": [
+    "LAIS344"
+   ]
+  },
+  "HASS360": {
+   "title": "RESEARCH, VALUES, AND COMMUNICATION",
+   "equivalent": []
+  },
+  "HASS365": {
+   "title": "HISTORY OF WAR",
+   "equivalent": [
+    "LAIS365"
+   ]
+  },
+  "HASS366": {
+   "title": "DIVIDED STATES OF AMERICA",
+   "equivalent": []
+  },
+  "HASS370": {
+   "title": "HISTORY OF SCIENCE",
+   "equivalent": [
+    "LAIS370"
+   ]
+  },
+  "HASS372": {
+   "title": "HISTORY OF MEDICINE",
+   "equivalent": []
+  },
+  "HASS374": {
+   "title": "THE HISTORY OF EVERYDAY LIFE",
+   "equivalent": []
+  },
+  "HASS376": {
+   "title": "COMMUNITY ENGAGEMENT THROUGH SERVICE LEARNING",
+   "equivalent": [
+    "LAIS376"
+   ]
+  },
+  "HASS398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": [
+    "LAIS398D"
+   ]
+  },
+  "HASS399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": [
+    "LAIS399E"
+   ]
+  },
+  "HASS400": {
+   "title": "ADVANCED SHORT FICTION WRITING WORKSHOP",
+   "equivalent": []
+  },
+  "HASS401": {
+   "title": "ADVANCED POETRY WRITING WORKSHOP",
+   "equivalent": [
+    "LAIS401"
+   ]
+  },
+  "HASS404": {
+   "title": "WOMEN, LITERATURE, AND SOCIETY",
+   "equivalent": [
+    "LAIS404"
+   ]
+  },
+  "HASS406": {
+   "title": "THE LITERATURE OF WAR AND REMEMBRANCE",
+   "equivalent": [
+    "LAIS406"
+   ]
+  },
+  "HASS407": {
+   "title": "SCIENCE IN LITERATURE",
+   "equivalent": [
+    "LAIS407"
+   ]
+  },
+  "HASS408": {
+   "title": "CREATIVE NONFICTION WRITING: LIFE STORIES",
+   "equivalent": [
+    "LAIS408"
+   ]
+  },
+  "HASS410": {
+   "title": "CRITICAL PERSPECTIVES ON 20TH CENTURY LITERATURE",
+   "equivalent": [
+    "LAIS410"
+   ]
+  },
+  "HASS411": {
+   "title": "LITERATURES OF THE AFRICAN WORLD",
+   "equivalent": [
+    "LAIS411"
+   ]
+  },
+  "HASS412": {
+   "title": "LITERATURE AND THE ENVIRONMENT",
+   "equivalent": [
+    "LAIS412"
+   ]
+  },
+  "HASS413": {
+   "title": "ENVIRONMENTAL FILM",
+   "equivalent": []
+  },
+  "HASS414": {
+   "title": "EXTREME RHETORIC",
+   "equivalent": []
+  },
+  "HASS415": {
+   "title": "MASS MEDIA STUDIES",
+   "equivalent": [
+    "LAIS415"
+   ]
+  },
+  "HASS416": {
+   "title": "FILM STUDIES",
+   "equivalent": [
+    "LAIS416"
+   ]
+  },
+  "HASS417": {
+   "title": "INDIGENOUS LITERATURE",
+   "equivalent": []
+  },
+  "HASS418": {
+   "title": "NARRATING THE NATION",
+   "equivalent": [
+    "LAIS418"
+   ]
+  },
+  "HASS419": {
+   "title": "ENVIRONMENTAL COMMUNICATION",
+   "equivalent": [
+    "LAIS419"
+   ]
+  },
+  "HASS420": {
+   "title": "SPECULATIVE FICTIONS: CREATIVE WRITING, SCIENTIFIC INNOVATION, AND THE FUTURE",
+   "equivalent": []
+  },
+  "HASS421": {
+   "title": "ENVIRONMENTAL PHILOSOPHY AND POLICY",
+   "equivalent": [
+    "LAIS421"
+   ]
+  },
+  "HASS422": {
+   "title": "ART AND ENVIRONMENTALISM",
+   "equivalent": []
+  },
+  "HASS423": {
+   "title": "ADVANCED SCIENCE COMMUNICATION",
+   "equivalent": [
+    "LAIS423"
+   ]
+  },
+  "HASS425": {
+   "title": "INTERCULTURAL COMMUNICATION",
+   "equivalent": [
+    "LAIS425"
+   ]
+  },
+  "HASS427": {
+   "title": "RISK COMMUNICATION",
+   "equivalent": []
+  },
+  "HASS429": {
+   "title": "REAL WORLD RECORDING/RESEARCH",
+   "equivalent": [
+    "LAIS429"
+   ]
+  },
+  "HASS430": {
+   "title": "PSYCHOLOGY FOR ENGINEERING",
+   "equivalent": []
+  },
+  "HASS431": {
+   "title": "MORAL PSYCHOLOGY, RELIGION, AND AMERICAN SOCIETY",
+   "equivalent": [
+    "LAIS431"
+   ]
+  },
+  "HASS432": {
+   "title": "ROBOT ETHICS",
+   "equivalent": []
+  },
+  "HASS435": {
+   "title": "LATIN AMERICAN DEVELOPMENT",
+   "equivalent": [
+    "LAIS435"
+   ]
+  },
+  "HASS437": {
+   "title": "ASIAN DEVELOPMENT",
+   "equivalent": [
+    "LAIS437"
+   ]
+  },
+  "HASS439": {
+   "title": "MIDDLE EAST DEVELOPMENT",
+   "equivalent": [
+    "LAIS439"
+   ]
+  },
+  "HASS441": {
+   "title": "AFRICAN DEVELOPMENT",
+   "equivalent": [
+    "LAIS441"
+   ]
+  },
+  "HASS448": {
+   "title": "GLOBAL ENVIRONMENTAL ISSUES",
+   "equivalent": [
+    "LAIS448"
+   ]
+  },
+  "HASS460": {
+   "title": "GEOPOLITICS OF NATURAL RESOURCES",
+   "equivalent": [
+    "LAIS460"
+   ]
+  },
+  "HASS461": {
+   "title": "QUEER NARRATIVES: PAST, PRESENT, FUTURE",
+   "equivalent": []
+  },
+  "HASS462": {
+   "title": "AMERICA DECLASSIFIED: THE SECRET HISTORY OF INTELLIGENCE",
+   "equivalent": []
+  },
+  "HASS463": {
+   "title": "HISTORY OF EPIDEMICS",
+   "equivalent": []
+  },
+  "HASS464": {
+   "title": "HISTORY OF ENERGY AND THE ENVIRONMENT",
+   "equivalent": [
+    "LAIS464"
+   ]
+  },
+  "HASS465": {
+   "title": "THE GOOD LIFE, FROM ARISTOTLE TO THE ANTHROPOCENE",
+   "equivalent": []
+  },
+  "HASS466": {
+   "title": "SCIENCE, TECHNOLOGY, AND CONFUCIAN ETHICS",
+   "equivalent": []
+  },
+  "HASS467": {
+   "title": "HISTORY OF EARTH AND ENVIRONMENTAL SCIENCES",
+   "equivalent": [
+    "LAIS467"
+   ]
+  },
+  "HASS468": {
+   "title": "ENVIRONMENTAL JUSTICE",
+   "equivalent": []
+  },
+  "HASS469": {
+   "title": "SCIENCE AND SPIRITUALITY",
+   "equivalent": []
+  },
+  "HASS470": {
+   "title": "SWEAT THE SMALL STUFF: MICROHISTORY AND THE HUMAN EXPERIENCE",
+   "equivalent": []
+  },
+  "HASS482": {
+   "title": "EMPLOYMENT LAW - UNDERSTANDING HOW TO NAVIGATE WORKPLACE ENVIRONMENTS FROM ONBOARDING TO TERMINATION",
+   "equivalent": []
+  },
+  "HASS483": {
+   "title": "INTELLECTUAL PROPERTY FOR ENGINEERS AND ARTISTS",
+   "equivalent": []
+  },
+  "HASS484": {
+   "title": "US WATER POLITICS AND POLICY",
+   "equivalent": []
+  },
+  "HASS485": {
+   "title": "CONSTITUTIONAL LAW AND POLITICS",
+   "equivalent": [
+    "LAIS485"
+   ]
+  },
+  "HASS486": {
+   "title": "SCIENCE AND TECHNOLOGY POLICY",
+   "equivalent": [
+    "LAIS486"
+   ]
+  },
+  "HASS487": {
+   "title": "ENVIRONMENTAL POLITICS AND POLICY",
+   "equivalent": [
+    "LAIS487"
+   ]
+  },
+  "HASS488": {
+   "title": "GLOBAL WATER POLITICS AND POLICY",
+   "equivalent": [
+    "LAIS488"
+   ]
+  },
+  "HASS490": {
+   "title": "ENERGY AND SOCIETY",
+   "equivalent": [
+    "ENGY490",
+    "LAIS490",
+    "MNGN490"
+   ]
+  },
+  "HASS491": {
+   "title": "ENERGY TRANSITION: POLITICS AND POLICY",
+   "equivalent": []
+  },
+  "HASS498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": [
+    "LAIS498H"
+   ]
+  },
+  "HASS499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": [
+    "LAIS499H"
+   ]
+  },
+  "HASS521": {
+   "title": "ENVIRONMENTAL PHILOSOPHY",
+   "equivalent": [
+    "LAIS521"
+   ]
+  },
+  "HASS523": {
+   "title": "ADVANCED SCIENCE COMMUNICATION",
+   "equivalent": [
+    "LAIS523"
+   ]
+  },
+  "HASS525": {
+   "title": "ENVIRONMENTAL COMMUNICATION",
+   "equivalent": [
+    "LAIS525"
+   ]
+  },
+  "HASS526": {
+   "title": "INTERCULTURAL COMMUNICATION",
+   "equivalent": []
+  },
+  "HASS527": {
+   "title": "RISK COMMUNICATION",
+   "equivalent": []
+  },
+  "HASS535": {
+   "title": "INTERNATIONAL DEVELOPMENT",
+   "equivalent": [
+    "LAIS535"
+   ]
+  },
+  "HASS541": {
+   "title": "AFRICAN DEVELOPMENT",
+   "equivalent": [
+    "LAIS541"
+   ]
+  },
+  "HASS550": {
+   "title": "POLITICAL RISK ASSESSMENT",
+   "equivalent": [
+    "LAIS550"
+   ]
+  },
+  "HASS560": {
+   "title": "GEOPOLITICS OF NATURAL RESOURCES",
+   "equivalent": [
+    "LAIS560"
+   ]
+  },
+  "HASS565": {
+   "title": "SCIENCE, TECHNOLOGY, AND SOCIETY",
+   "equivalent": [
+    "LAIS565"
+   ]
+  },
+  "HASS568": {
+   "title": "ENVIRONMENTAL JUSTICE",
+   "equivalent": []
+  },
+  "HASS578": {
+   "title": "GLOBAL ENVIRONMENTAL ISSUES",
+   "equivalent": []
+  },
+  "HASS584": {
+   "title": "US WATER POLITICS AND POLICY",
+   "equivalent": []
+  },
+  "HASS586": {
+   "title": "SCIENCE AND TECHNOLOGY POLICY",
+   "equivalent": [
+    "LAIS586"
+   ]
+  },
+  "HASS587": {
+   "title": "ENVIRONMENTAL POLITICS AND POLICY",
+   "equivalent": [
+    "LAIS587"
+   ]
+  },
+  "HASS588": {
+   "title": "GLOBAL WATER POLITICS AND POLICY",
+   "equivalent": [
+    "LAIS588"
+   ]
+  },
+  "HASS590": {
+   "title": "ENERGY AND SOCIETY",
+   "equivalent": [
+    "LAIS590"
+   ]
+  },
+  "HASS591": {
+   "title": "ENERGY TRANSITION: POLITICS & POLICY",
+   "equivalent": []
+  },
+  "HASS593": {
+   "title": "NATURAL RESOURCES & ENERGY POLICY: THEORIES AND PRACTICE",
+   "equivalent": []
+  },
+  "HASS598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": [
+    "LAIS598G"
+   ]
+  },
+  "HASS599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": [
+    "LAIS599P"
+   ]
+  },
+  "HASS601": {
+   "title": "ACADEMIC PUBLISHING",
+   "equivalent": [
+    "LAIS601"
+   ]
+  },
+  "HASS698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": [
+    "LAIS698A"
+   ]
+  },
+  "HASS699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": [
+    "LAIS699A"
+   ]
+  },
+  "HASS707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": [
+    "LAIS707"
+   ]
+  },
+  "HNRS105": {
+   "title": "INNOVATION AND DISCOVERY IN ENGINEERING, ARTS, AND SCIENCES I",
+   "equivalent": []
+  },
+  "HNRS110": {
+   "title": "LEADERSHIP BY DESIGN I",
+   "equivalent": []
+  },
+  "HNRS115": {
+   "title": "INNOVATION AND DISCOVERY IN ENGINEERING, ARTS, AND SCIENCES II",
+   "equivalent": []
+  },
+  "HNRS120": {
+   "title": "LEADERSHIP BY DESIGN II",
+   "equivalent": []
+  },
+  "HNRS150": {
+   "title": "ENTERING RESEARCH",
+   "equivalent": []
+  },
+  "HNRS155": {
+   "title": "VERTICALLY INTEGRATED PROJECTS FOR EXPERIENTIAL RESEARCH",
+   "equivalent": []
+  },
+  "HNRS198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "HNRS199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "HNRS255": {
+   "title": "VERTICALLY INTEGRATED PROJECTS FOR EXPERIENTIAL RESEARCH",
+   "equivalent": []
+  },
+  "HNRS298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "HNRS299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "HNRS305": {
+   "title": "EXPLORATIONS IN MODERN AMERICA",
+   "equivalent": []
+  },
+  "HNRS315": {
+   "title": "EXPLORATIONS IN THE MODERN WORLD",
+   "equivalent": []
+  },
+  "HNRS350": {
+   "title": "RESEARCH METHODS IN STEM",
+   "equivalent": []
+  },
+  "HNRS355": {
+   "title": "VERTICALLY INTEGRATED PROJECTS FOR EXPERIENTIAL RESEARCH",
+   "equivalent": []
+  },
+  "HNRS398": {
+   "title": "SPECIAL TOPICS IN THE UNIVERSITY HONORS AND SCHOLARS PROGRAM",
+   "equivalent": []
+  },
+  "HNRS399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "HNRS405": {
+   "title": "MCBRIDE PRACTICUM",
+   "equivalent": []
+  },
+  "HNRS425": {
+   "title": "EXPLORATIONS IN POLITICS, POLICY, AND LEADERSHIP",
+   "equivalent": []
+  },
+  "HNRS430": {
+   "title": "EXPLORATIONS IN IDEAS, ETHICS, AND RELIGION",
+   "equivalent": []
+  },
+  "HNRS435": {
+   "title": "EXPLORATIONS IN CULTURE, SOCIETY, AND CREATIVE ARTS",
+   "equivalent": []
+  },
+  "HNRS440": {
+   "title": "EXPLORATIONS IN INTERNATIONAL STUDIES + GLOBAL AFFAIRS",
+   "equivalent": []
+  },
+  "HNRS445": {
+   "title": "EXPLORATIONS IN SCIENCE, TECHNOLOGY, AND SOCIETY",
+   "equivalent": []
+  },
+  "HNRS450": {
+   "title": "EXPLORATIONS IN EARTH, ENERGY, AND ENVIRONMENT",
+   "equivalent": []
+  },
+  "HNRS455": {
+   "title": "VERTICALLY INTEGRATED PROJECTS FOR EXPERIENTIAL RESEARCH",
+   "equivalent": []
+  },
+  "HNRS476": {
+   "title": "COMMUNITY ENGAGEMENT THROUGH SERVICE LEARNING",
+   "equivalent": []
+  },
+  "HNRS496": {
+   "title": "PAYNE SCHOLARS PROGRAM",
+   "equivalent": []
+  },
+  "HNRS497": {
+   "title": "SUMMER COURSE",
+   "equivalent": []
+  },
+  "HNRS498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "HNRS499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "LICM198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LICM298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LICM501": {
+   "title": "PROFESSIONAL ORAL COMMUNICATION",
+   "equivalent": []
+  },
+  "LIFL113": {
+   "title": "SPANISH I",
+   "equivalent": []
+  },
+  "LIFL115": {
+   "title": "GERMAN I",
+   "equivalent": []
+  },
+  "LIFL119": {
+   "title": "FRENCH I",
+   "equivalent": []
+  },
+  "LIFL123": {
+   "title": "SPANISH II",
+   "equivalent": []
+  },
+  "LIFL125": {
+   "title": "GERMAN II",
+   "equivalent": []
+  },
+  "LIFL129": {
+   "title": "FRENCH II",
+   "equivalent": []
+  },
+  "LIFL198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LIFL199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "LIFL213": {
+   "title": "SPANISH III",
+   "equivalent": []
+  },
+  "LIFL298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LIFL299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "LIFL398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LIFL399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "LIFL498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LIFL499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "LIMU101": {
+   "title": "CSM CONCERT/MARCH BAND-FRESHMAN",
+   "equivalent": []
+  },
+  "LIMU102": {
+   "title": "COLORADO SCHOOL OF MINES SYMPHONY ORCHESTRA - FRESHMAN",
+   "equivalent": []
+  },
+  "LIMU111": {
+   "title": "CSM CONCERT CHOIR - FRESHMAN",
+   "equivalent": []
+  },
+  "LIMU112": {
+   "title": "CSM CONCERT CHOIR - FRESHMAN",
+   "equivalent": []
+  },
+  "LIMU121": {
+   "title": "GUITAR ENSEMBLE",
+   "equivalent": []
+  },
+  "LIMU189": {
+   "title": "INDIVIDUAL INSTRUMENTAL OR VOCAL MUSIC INSTRUCTION",
+   "equivalent": []
+  },
+  "LIMU198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LIMU199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "LIMU201": {
+   "title": "CSM CONCERT/MARCH BAND-SOPHOMORE",
+   "equivalent": []
+  },
+  "LIMU202": {
+   "title": "COLORADO SCHOOL OF MINES SYMPHONY ORCHESTRA - SOPHOMORE",
+   "equivalent": []
+  },
+  "LIMU211": {
+   "title": "csm CONCERT CHOIR - SOPHOMORE",
+   "equivalent": []
+  },
+  "LIMU212": {
+   "title": "CSM CONCERT CHOIR - SOPHOMORE",
+   "equivalent": []
+  },
+  "LIMU298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LIMU299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "LIMU301": {
+   "title": "CSM CONCERT/MARCH BAND-JUNIOR",
+   "equivalent": []
+  },
+  "LIMU302": {
+   "title": "COLORADO SCHOOL OF MINES SYMPHONY ORCHESTRA - JUNIOR",
+   "equivalent": []
+  },
+  "LIMU311": {
+   "title": "CSM CONCERT CHOIR - JUNIOR",
+   "equivalent": []
+  },
+  "LIMU312": {
+   "title": "CSM CONCERT CHOIR - JUNIOR",
+   "equivalent": []
+  },
+  "LIMU398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LIMU399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "LIMU401": {
+   "title": "CSM CONCERT/MARCH BAND-SENIOR",
+   "equivalent": []
+  },
+  "LIMU402": {
+   "title": "COLORADO SCHOOL OF MINES SYMPHONY ORCHESTRA - SENIOR",
+   "equivalent": []
+  },
+  "LIMU411": {
+   "title": "CSM CONCERT CHOIR - SENIOR",
+   "equivalent": []
+  },
+  "LIMU412": {
+   "title": "CSM CONCERT CHOIR - SENIOR ",
+   "equivalent": []
+  },
+  "LIMU421": {
+   "title": "JAZZ ENSEMBLE",
+   "equivalent": []
+  },
+  "LIMU422": {
+   "title": "JAZZ ENSEMBLE - SPRING",
+   "equivalent": []
+  },
+  "LIMU423": {
+   "title": "JAZZ LAB",
+   "equivalent": []
+  },
+  "LIMU498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "LIMU499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MAED262": {
+   "title": "K-12 FIELD EXPERIENCE AND BUILDING STUDENT RELATIONSHIPS",
+   "equivalent": []
+  },
+  "MAED405": {
+   "title": "MATHEMATICAL PRACTICES AND THE SOCIAL CONTEXT OF MATHEMATICS FOR EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "MAED425": {
+   "title": "PRE-ALGEBRA AND ALGEBRA TEACHING TECHNIQUES: LEADING, TEACHING, AND ASSESSING TEAMS AND STUDENTS",
+   "equivalent": []
+  },
+  "MAED464": {
+   "title": "STUDENT TEACHING PRACTICUM: DEVELOPING STEM EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "MAED465": {
+   "title": "STUDENT TEACHING RESIDENCY: LEADING AND INNOVATING STEM EDUCATION",
+   "equivalent": []
+  },
+  "MAED498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MAED505": {
+   "title": "MATHEMATICAL PRACTICES AND THE SOCIAL CONTEXT OF MATHEMATICS FOR EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "MAED525": {
+   "title": "PRE-ALGEBRA AND ALGEBRA TEACHING TECHNIQUES: LEADING, TEACHING, AND ASSESSING TEAMS AND STUDENTS",
+   "equivalent": []
+  },
+  "MAED562": {
+   "title": "K-12 FIELD EXPERIENCE AND BUILDING STUDENT RELATIONSHIPS",
+   "equivalent": []
+  },
+  "MAED564": {
+   "title": "STUDENT TEACHING PRACTICUM: DEVELOPING STEM EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "MAED565": {
+   "title": "STUDENT TEACHING RESIDENCY: LEADING AND INNOVATING STEM EDUCATION",
+   "equivalent": []
+  },
+  "MAED598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MAED599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MATH100": {
+   "title": "INTRODUCTORY TOPICS FOR CALCULUS",
+   "equivalent": []
+  },
+  "MATH111": {
+   "title": "CALCULUS FOR SCIENTISTS AND ENGINEERS I",
+   "equivalent": []
+  },
+  "MATH112": {
+   "title": "CALCULUS FOR SCIENTISTS AND ENGINEERS II",
+   "equivalent": [
+    "MATH122"
+   ]
+  },
+  "MATH122": {
+   "title": "CALCULUS FOR SCIENTISTS AND ENGINEERS II HONORS",
+   "equivalent": [
+    "MATH112"
+   ]
+  },
+  "MATH198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MATH199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MATH201": {
+   "title": "INTRODUCTION TO STATISTICS",
+   "equivalent": [
+    "MATH323"
+   ]
+  },
+  "MATH213": {
+   "title": "CALCULUS FOR SCIENTISTS AND ENGINEERS III",
+   "equivalent": [
+    "MATH223"
+   ]
+  },
+  "MATH223": {
+   "title": "CALCULUS FOR SCIENTISTS AND ENGINEERS III HONORS",
+   "equivalent": []
+  },
+  "MATH225": {
+   "title": "DIFFERENTIAL EQUATIONS",
+   "equivalent": [
+    "MATH235"
+   ]
+  },
+  "MATH235": {
+   "title": "DIFFERENTIAL EQUATIONS HONORS",
+   "equivalent": [
+    "MATH225"
+   ]
+  },
+  "MATH298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MATH299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MATH300": {
+   "title": "FOUNDATIONS OF ADVANCED MATHEMATICS",
+   "equivalent": []
+  },
+  "MATH301": {
+   "title": "INTRODUCTION TO ANALYSIS",
+   "equivalent": [
+    "MATH401"
+   ]
+  },
+  "MATH307": {
+   "title": "INTRODUCTION TO SCIENTIFIC COMPUTING",
+   "equivalent": [
+    "CSCI407",
+    "MATH407"
+   ]
+  },
+  "MATH310": {
+   "title": "INTRODUCTION TO MATHEMATICAL MODELING",
+   "equivalent": []
+  },
+  "MATH324": {
+   "title": "STATISTICAL MODELING",
+   "equivalent": []
+  },
+  "MATH332": {
+   "title": "LINEAR ALGEBRA",
+   "equivalent": []
+  },
+  "MATH334": {
+   "title": "INTRODUCTION TO PROBABILITY",
+   "equivalent": []
+  },
+  "MATH335": {
+   "title": "INTRODUCTION TO MATHEMATICAL STATISTICS",
+   "equivalent": []
+  },
+  "MATH342": {
+   "title": "HONORS LINEAR ALGEBRA",
+   "equivalent": []
+  },
+  "MATH398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MATH399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MATH408": {
+   "title": "COMPUTATIONAL METHODS FOR DIFFERENTIAL EQUATIONS",
+   "equivalent": []
+  },
+  "MATH431": {
+   "title": "MATHEMATICAL BIOLOGY",
+   "equivalent": []
+  },
+  "MATH432": {
+   "title": "SPATIAL STATISTICS",
+   "equivalent": []
+  },
+  "MATH433": {
+   "title": "TIME SERIES AND ITS APPLICATIONS",
+   "equivalent": [
+    "BELS331",
+    "BELS433",
+    "MACS433",
+    "MATH331"
+   ]
+  },
+  "MATH436": {
+   "title": "ADVANCED STATISTICAL MODELING",
+   "equivalent": []
+  },
+  "MATH437": {
+   "title": "MULTIVARIATE ANALYSIS",
+   "equivalent": []
+  },
+  "MATH438": {
+   "title": "STOCHASTIC MODELS",
+   "equivalent": []
+  },
+  "MATH439": {
+   "title": "SURVIVAL ANALYSIS",
+   "equivalent": []
+  },
+  "MATH440": {
+   "title": "PARALLEL SCIENTIFIC COMPUTING",
+   "equivalent": [
+    "CSCI440"
+   ]
+  },
+  "MATH443": {
+   "title": "INTRODUCTION TO BAYESIAN STATISTICS",
+   "equivalent": []
+  },
+  "MATH454": {
+   "title": "COMPLEX ANALYSIS",
+   "equivalent": []
+  },
+  "MATH455": {
+   "title": "PARTIAL DIFFERENTIAL EQUATIONS",
+   "equivalent": []
+  },
+  "MATH457": {
+   "title": "INTEGRAL EQUATIONS",
+   "equivalent": []
+  },
+  "MATH458": {
+   "title": "ABSTRACT ALGEBRA",
+   "equivalent": []
+  },
+  "MATH459": {
+   "title": "ASYMPTOTICS",
+   "equivalent": [
+    "MATH559"
+   ]
+  },
+  "MATH470": {
+   "title": "MATHEMATICAL MODELING OF SPATIAL PROCESSES IN BIOLOGY",
+   "equivalent": []
+  },
+  "MATH472": {
+   "title": "MATHEMATICAL AND COMPUTATIONAL NEUROSCIENCE",
+   "equivalent": []
+  },
+  "MATH482": {
+   "title": "STATISTICS PRACTICUM (CAPSTONE)",
+   "equivalent": []
+  },
+  "MATH484": {
+   "title": "MATHEMATICAL AND COMPUTATIONAL MODELING (CAPSTONE)",
+   "equivalent": []
+  },
+  "MATH491": {
+   "title": "UNDERGRADUATE RESEARCH",
+   "equivalent": []
+  },
+  "MATH498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MATH499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MATH500": {
+   "title": "LINEAR VECTOR SPACES",
+   "equivalent": []
+  },
+  "MATH501": {
+   "title": "APPLIED ANALYSIS",
+   "equivalent": []
+  },
+  "MATH503": {
+   "title": "FUNCTIONAL ANALYSIS",
+   "equivalent": []
+  },
+  "MATH506": {
+   "title": "COMPLEX ANALYSIS II",
+   "equivalent": []
+  },
+  "MATH510": {
+   "title": "ORDINARY DIFFERENTIAL EQUATIONS AND DYNAMICAL SYSTEMS",
+   "equivalent": []
+  },
+  "MATH514": {
+   "title": "APPLIED MATHEMATICS I",
+   "equivalent": []
+  },
+  "MATH515": {
+   "title": "APPLIED MATHEMATICS II",
+   "equivalent": []
+  },
+  "MATH521": {
+   "title": "NUMERICAL OPTIMIZATION",
+   "equivalent": []
+  },
+  "MATH530": {
+   "title": "INTRODUCTION TO STATISTICAL METHODS",
+   "equivalent": []
+  },
+  "MATH531": {
+   "title": "THEORY OF LINEAR MODELS",
+   "equivalent": []
+  },
+  "MATH532": {
+   "title": "SPATIAL STATISTICS",
+   "equivalent": []
+  },
+  "MATH533": {
+   "title": "TIME SERIES ANALYSIS AND ITS APPLICATIONS",
+   "equivalent": []
+  },
+  "MATH534": {
+   "title": "MATHEMATICAL STATISTICS I",
+   "equivalent": []
+  },
+  "MATH535": {
+   "title": "MATHEMATICAL STATISTICS II",
+   "equivalent": []
+  },
+  "MATH536": {
+   "title": "ADVANCED STATISTICAL MODELING",
+   "equivalent": []
+  },
+  "MATH537": {
+   "title": "MULTIVARIATE ANALYSIS",
+   "equivalent": []
+  },
+  "MATH538": {
+   "title": "STOCHASTIC MODELS",
+   "equivalent": []
+  },
+  "MATH539": {
+   "title": "SURVIVAL ANALYSIS",
+   "equivalent": []
+  },
+  "MATH540": {
+   "title": "PARALLEL SCIENTIFIC COMPUTING",
+   "equivalent": []
+  },
+  "MATH543": {
+   "title": "INTRODUCTION TO BAYESIAN STATISTICS",
+   "equivalent": []
+  },
+  "MATH547": {
+   "title": "SCIENTIFIC VISUALIZATION",
+   "equivalent": [
+    "CSCI547"
+   ]
+  },
+  "MATH550": {
+   "title": "NUMERICAL SOLUTION OF PARTIAL DIFFERENTIAL EQUATIONS",
+   "equivalent": []
+  },
+  "MATH551": {
+   "title": "COMPUTATIONAL LINEAR ALGEBRA",
+   "equivalent": []
+  },
+  "MATH552": {
+   "title": "KERNEL-BASED APPROXIMATION METHODS",
+   "equivalent": []
+  },
+  "MATH557": {
+   "title": "INTEGRAL EQUATIONS",
+   "equivalent": []
+  },
+  "MATH559": {
+   "title": "ASYMPTOTICS",
+   "equivalent": [
+    "MATH459"
+   ]
+  },
+  "MATH560": {
+   "title": "INTRODUCTION TO KEY STATISTICAL LEARNING METHODS I",
+   "equivalent": [
+    "DSCI560"
+   ]
+  },
+  "MATH561": {
+   "title": "INTRODUCTION TO KEY STATISTICAL LEARNING METHODS II",
+   "equivalent": []
+  },
+  "MATH570": {
+   "title": "MATHEMATICAL MODELING OF SPATIAL PROCESSES IN BIOLOGY",
+   "equivalent": []
+  },
+  "MATH572": {
+   "title": "MATHEMATICAL AND COMPUTATIONAL NEUROSCIENCE",
+   "equivalent": []
+  },
+  "MATH582": {
+   "title": "STATISTICS PRACTICUM",
+   "equivalent": []
+  },
+  "MATH588": {
+   "title": "INTRODUCTION TO QUANTITATIVE AND COMPUTATIONAL RESEARCH",
+   "equivalent": []
+  },
+  "MATH589": {
+   "title": "APPLIED MATHEMATICS AND STATISTICS TEACHING SEMINAR",
+   "equivalent": []
+  },
+  "MATH598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MATH599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MATH691": {
+   "title": "GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "MATH692": {
+   "title": "GRADUATE SEMINAR",
+   "equivalent": [
+    "CSCI692"
+   ]
+  },
+  "MATH693": {
+   "title": "WAVE PHENOMENA SEMINAR",
+   "equivalent": []
+  },
+  "MATH698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MATH699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MATH707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "MEGN200": {
+   "title": "INTRODUCTION TO MECHANICAL ENGINEERING: PROGRAMMING + HARDWARE INTERFACE",
+   "equivalent": []
+  },
+  "MEGN201": {
+   "title": "INTRODUCTION TO MECHANICAL ENGINEERING: DESIGN + FABRICATION",
+   "equivalent": []
+  },
+  "MEGN212": {
+   "title": "INTRODUCTION TO SOLID MECHANICS",
+   "equivalent": [
+    "MEGN312"
+   ]
+  },
+  "MEGN261": {
+   "title": "THERMODYNAMICS I",
+   "equivalent": []
+  },
+  "MEGN298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MEGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MEGN300": {
+   "title": "INSTRUMENTATION + AUTOMATION",
+   "equivalent": []
+  },
+  "MEGN301": {
+   "title": "MECHANICAL INTEGRATION + DESIGN",
+   "equivalent": []
+  },
+  "MEGN315": {
+   "title": "DYNAMICS",
+   "equivalent": []
+  },
+  "MEGN324": {
+   "title": "INTRODUCTION TO FINITE ELEMENT ANALYSIS",
+   "equivalent": [
+    "MEGN424"
+   ]
+  },
+  "MEGN330": {
+   "title": "INTRODUCTION TO BIOMECHANICAL ENGINEERING",
+   "equivalent": []
+  },
+  "MEGN340": {
+   "title": "COOPERATIVE EDUCATION",
+   "equivalent": []
+  },
+  "MEGN351": {
+   "title": "FLUID MECHANICS",
+   "equivalent": []
+  },
+  "MEGN381": {
+   "title": "MANUFACTURING PROCESSES",
+   "equivalent": [
+    "MEGN380"
+   ]
+  },
+  "MEGN385": {
+   "title": "INTRODUCTION TO CNC AND CAM PROGRAMMING",
+   "equivalent": []
+  },
+  "MEGN391": {
+   "title": "INTRODUCTION TO AUTOMOTIVE DESIGN",
+   "equivalent": []
+  },
+  "MEGN398": {
+   "title": "SPECIAL TOPICS IN MECHANICAL ENGINEERING",
+   "equivalent": []
+  },
+  "MEGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MEGN412": {
+   "title": "ADVANCED MECHANICS OF MATERIALS",
+   "equivalent": []
+  },
+  "MEGN414": {
+   "title": "MECHANICS OF COMPOSITE MATERIALS",
+   "equivalent": []
+  },
+  "MEGN416": {
+   "title": "ENGINEERING VIBRATION",
+   "equivalent": []
+  },
+  "MEGN417": {
+   "title": "VEHICLE DYNAMICS + POWERTRAIN SYSTEMS",
+   "equivalent": []
+  },
+  "MEGN423": {
+   "title": "APPLIED COMPUTATIONAL FLUID DYNAMICS",
+   "equivalent": []
+  },
+  "MEGN430": {
+   "title": "MUSCULOSKELETAL BIOMECHANICS",
+   "equivalent": []
+  },
+  "MEGN435": {
+   "title": "MODELING AND SIMULATION OF HUMAN MOVEMENT",
+   "equivalent": []
+  },
+  "MEGN441": {
+   "title": "INTRODUCTION TO ROBOTICS",
+   "equivalent": []
+  },
+  "MEGN451": {
+   "title": "AERODYNAMICS",
+   "equivalent": []
+  },
+  "MEGN452": {
+   "title": "INTRO TO SPACE EXPLORATION AND RESOURCES",
+   "equivalent": []
+  },
+  "MEGN453": {
+   "title": "AEROSPACE STRUCTURES",
+   "equivalent": []
+  },
+  "MEGN454": {
+   "title": "ORBITAL MECHANICS",
+   "equivalent": []
+  },
+  "MEGN455": {
+   "title": "AEROSPACE SYSTEMS ENGINEERING",
+   "equivalent": []
+  },
+  "MEGN456": {
+   "title": "SPACE OPERATIONS AND MISSION DESIGN",
+   "equivalent": []
+  },
+  "MEGN461": {
+   "title": "THERMODYNAMICS II",
+   "equivalent": []
+  },
+  "MEGN465": {
+   "title": "ELECTRIC VEHICLE POWERTRAIN SYSTEMS",
+   "equivalent": []
+  },
+  "MEGN466": {
+   "title": "INTRODUCTION TO INTERNAL COMBUSTION ENGINES",
+   "equivalent": []
+  },
+  "MEGN467": {
+   "title": "PRINCIPLES OF BUILDING SCIENCE",
+   "equivalent": []
+  },
+  "MEGN469": {
+   "title": "FUEL CELL SCIENCE AND TECHNOLOGY",
+   "equivalent": [
+    "CBEN469",
+    "MTGN469"
+   ]
+  },
+  "MEGN471": {
+   "title": "HEAT TRANSFER",
+   "equivalent": []
+  },
+  "MEGN475": {
+   "title": "INTRODUCTION TO NUCLEAR ENGINEERING",
+   "equivalent": []
+  },
+  "MEGN479": {
+   "title": "OPTIMIZATION MODELS IN MANUFACTURING",
+   "equivalent": []
+  },
+  "MEGN481": {
+   "title": "MACHINE DESIGN",
+   "equivalent": []
+  },
+  "MEGN485": {
+   "title": "MANUFACTURING OPTIMIZATION WITH NETWORK MODELS",
+   "equivalent": [
+    "EBGN456"
+   ]
+  },
+  "MEGN486": {
+   "title": "LINEAR OPTIMIZATION",
+   "equivalent": []
+  },
+  "MEGN487": {
+   "title": "NONLINEAR OPTIMIZATION",
+   "equivalent": [
+    "MEGN587"
+   ]
+  },
+  "MEGN488": {
+   "title": "INTEGER OPTIMIZATION",
+   "equivalent": [
+    "MEGN588"
+   ]
+  },
+  "MEGN497": {
+   "title": "SPECIAL SUMMER COURSE",
+   "equivalent": []
+  },
+  "MEGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MEGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MEGN500": {
+   "title": "INTRODUCTION TO ENGINEERING RESEARCH",
+   "equivalent": []
+  },
+  "MEGN501": {
+   "title": "ADVANCED ENGINEERING MEASUREMENTS",
+   "equivalent": [
+    "EGGN501"
+   ]
+  },
+  "MEGN502": {
+   "title": "ADVANCED ENGINEERING ANALYSIS",
+   "equivalent": []
+  },
+  "MEGN503": {
+   "title": "GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "MEGN505": {
+   "title": "ADVANCED DYNAMICS",
+   "equivalent": []
+  },
+  "MEGN510": {
+   "title": "THEORY OF ELASTICITY",
+   "equivalent": []
+  },
+  "MEGN511": {
+   "title": "FATIGUE AND FRACTURE",
+   "equivalent": [
+    "MTGN545"
+   ]
+  },
+  "MEGN514": {
+   "title": "CONTINUUM MECHANICS",
+   "equivalent": []
+  },
+  "MEGN515": {
+   "title": "COMPUTATIONAL MECHANICS",
+   "equivalent": []
+  },
+  "MEGN517": {
+   "title": "NONLINEAR MATERIAL BEHAVIOR",
+   "equivalent": []
+  },
+  "MEGN523": {
+   "title": "APPLIED COMPUTATIONAL FLUID DYNAMICS",
+   "equivalent": []
+  },
+  "MEGN527": {
+   "title": "VEHICLE DYNAMICS AND POWERTRAIN SYSTEMS",
+   "equivalent": []
+  },
+  "MEGN532": {
+   "title": "EXPERIMENTAL METHODS IN BIOMECHANICS",
+   "equivalent": []
+  },
+  "MEGN533": {
+   "title": "MUSCULOSKELETAL BIOMECHANICS",
+   "equivalent": []
+  },
+  "MEGN535": {
+   "title": "MODELING AND SIMULATION OF HUMAN MOVEMENT",
+   "equivalent": []
+  },
+  "MEGN536": {
+   "title": "COMPUTATIONAL BIOMECHANICS",
+   "equivalent": []
+  },
+  "MEGN540": {
+   "title": "MECHATRONICS",
+   "equivalent": []
+  },
+  "MEGN544": {
+   "title": "ROBOT MECHANICS: KINEMATICS, DYNAMICS, AND CONTROL",
+   "equivalent": []
+  },
+  "MEGN545": {
+   "title": "ADVANCED ROBOT CONTROL",
+   "equivalent": []
+  },
+  "MEGN551": {
+   "title": "ADVANCED FLUID MECHANICS",
+   "equivalent": []
+  },
+  "MEGN552": {
+   "title": "FLUID, THERMAL, AND MASS TRANSPORT",
+   "equivalent": []
+  },
+  "MEGN553": {
+   "title": "COMPUTATIONAL FLUID DYNAMICS",
+   "equivalent": []
+  },
+  "MEGN554": {
+   "title": "ORBITAL MECHANICS",
+   "equivalent": []
+  },
+  "MEGN560": {
+   "title": "DESIGN AND SIMULATION OF THERMAL SYSTEMS",
+   "equivalent": []
+  },
+  "MEGN561": {
+   "title": "ADVANCED ENGINEERING THERMODYNAMICS",
+   "equivalent": []
+  },
+  "MEGN564": {
+   "title": "FUNDAMENTALS OF ELECTROCHEMICAL ENGINEERING",
+   "equivalent": []
+  },
+  "MEGN565": {
+   "title": "ELECTRIC VEHICLE POWERTRAIN SYSTEMS",
+   "equivalent": []
+  },
+  "MEGN566": {
+   "title": "COMBUSTION",
+   "equivalent": []
+  },
+  "MEGN567": {
+   "title": "PRINCIPLES OF BUILDING SCIENCE",
+   "equivalent": []
+  },
+  "MEGN569": {
+   "title": "FUEL CELL SCIENCE AND TECHNOLOGY",
+   "equivalent": [
+    "CBEN569",
+    "CHEN569",
+    "MLGN569",
+    "MTGN569"
+   ]
+  },
+  "MEGN570": {
+   "title": "ELECTROCHEMICAL SYSTEMS ENGINEERING",
+   "equivalent": []
+  },
+  "MEGN571": {
+   "title": "ADVANCED HEAT TRANSFER",
+   "equivalent": []
+  },
+  "MEGN572": {
+   "title": "MECHANISTIC UNDERSTANDING ACROSS SCALES TO BUILD BETTER BATTERIES",
+   "equivalent": []
+  },
+  "MEGN579": {
+   "title": "OPTIMIZATION MODELS IN MANUFACTURING",
+   "equivalent": []
+  },
+  "MEGN585": {
+   "title": "NETWORK MODELS",
+   "equivalent": []
+  },
+  "MEGN586": {
+   "title": "LINEAR OPTIMIZATION",
+   "equivalent": []
+  },
+  "MEGN587": {
+   "title": "NONLINEAR OPTIMIZATION",
+   "equivalent": [
+    "MEGN487"
+   ]
+  },
+  "MEGN588": {
+   "title": "INTEGER OPTIMIZATION",
+   "equivalent": [
+    "MEGN488"
+   ]
+  },
+  "MEGN592": {
+   "title": "RISK AND RELIABILITY ENGINEERING ANALYSIS AND DESIGN",
+   "equivalent": []
+  },
+  "MEGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MEGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MEGN651": {
+   "title": "ADVANCED COMPUTATIONAL FLUID DYNAMICS",
+   "equivalent": []
+  },
+  "MEGN686": {
+   "title": "ADVANCED LINEAR OPTIMIZATION",
+   "equivalent": []
+  },
+  "MEGN688": {
+   "title": "ADVANCED INTEGER OPTIMIZATION",
+   "equivalent": []
+  },
+  "MEGN698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MEGN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MEGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "MLGN500": {
+   "title": "PROCESSING, MICROSTRUCTURE, AND PROPERTIES OF MATERIALS",
+   "equivalent": []
+  },
+  "MLGN502": {
+   "title": "SOLID STATE PHYSICS",
+   "equivalent": []
+  },
+  "MLGN505": {
+   "title": "MECHANICAL PROPERTIES OF MATERIALS",
+   "equivalent": []
+  },
+  "MLGN510": {
+   "title": "SURFACE CHEMISTRY",
+   "equivalent": []
+  },
+  "MLGN512": {
+   "title": "CERAMIC ENGINEERING",
+   "equivalent": []
+  },
+  "MLGN515": {
+   "title": "ELECTRICAL PROPERTIES AND APPLICATIONS OF MATERIALS",
+   "equivalent": []
+  },
+  "MLGN516": {
+   "title": "PROPERTIES OF CERAMICS",
+   "equivalent": []
+  },
+  "MLGN517": {
+   "title": "THEORY OF ELASTICITY",
+   "equivalent": []
+  },
+  "MLGN519": {
+   "title": "NON-CRYSTALLINE MATERIALS",
+   "equivalent": []
+  },
+  "MLGN530": {
+   "title": "INTRODUCTION TO POLYMER SCIENCE",
+   "equivalent": []
+  },
+  "MLGN531": {
+   "title": "POLYMER ENGINEERING AND TECHNOLOGY",
+   "equivalent": []
+  },
+  "MLGN535": {
+   "title": "INTERDISCIPLINARY MICROELECTRONICS PROCESSING LABORATORY",
+   "equivalent": [
+    "CBEN435",
+    "CBEN535",
+    "CHEN435",
+    "CHEN535",
+    "PHGN435",
+    "PHGN535"
+   ]
+  },
+  "MLGN536": {
+   "title": "ADVANCED POLYMER SYNTHESIS",
+   "equivalent": []
+  },
+  "MLGN544": {
+   "title": "ADVANCED PROCESSING OF CERAMICS",
+   "equivalent": []
+  },
+  "MLGN561": {
+   "title": "TRANSPORT PHENOMENA IN MATERIALS PROCESSING",
+   "equivalent": []
+  },
+  "MLGN563": {
+   "title": "POLYMER ENGINEERING: STRUCTURE, PROPERTIES AND PROCESSING",
+   "equivalent": []
+  },
+  "MLGN565": {
+   "title": "MECHANICAL PROPERTIES OF CERAMICS AND COMPOSITES",
+   "equivalent": []
+  },
+  "MLGN569": {
+   "title": "FUEL CELL SCIENCE AND TECHNOLOGY",
+   "equivalent": [
+    "MTGN569"
+   ]
+  },
+  "MLGN570": {
+   "title": "BIOCOMPATIBILITY OF MATERIALS",
+   "equivalent": []
+  },
+  "MLGN572": {
+   "title": "BIOMATERIALS",
+   "equivalent": [
+    "MTGN572"
+   ]
+  },
+  "MLGN583": {
+   "title": "PRINCIPLES AND APPLICATIONS OF SURFACE ANALYSIS TECHNIQUES",
+   "equivalent": []
+  },
+  "MLGN591": {
+   "title": "MATERIALS THERMODYNAMICS",
+   "equivalent": []
+  },
+  "MLGN592": {
+   "title": "ADVANCED MATERIALS KINETICS AND TRANSPORT",
+   "equivalent": []
+  },
+  "MLGN593": {
+   "title": "BONDING, STRUCTURE, AND CRYSTALLOGRAPHY",
+   "equivalent": []
+  },
+  "MLGN597": {
+   "title": "CASE STUDY - MATERIALS SCIENCE",
+   "equivalent": []
+  },
+  "MLGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MLGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MLGN607": {
+   "title": "CONDENSED MATTER",
+   "equivalent": []
+  },
+  "MLGN698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MLGN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MLGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "MNGN198": {
+   "title": "SPECIAL TOPICS IN MINING ENGINEERING",
+   "equivalent": []
+  },
+  "MNGN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MNGN203": {
+   "title": "SOFTWARE FUNDAMENTALS FOR 3D DATA ANALYSIS AND MINE PLANNING",
+   "equivalent": []
+  },
+  "MNGN205": {
+   "title": "MINING ENGINEERING FIELD EXPERIENCE",
+   "equivalent": []
+  },
+  "MNGN209": {
+   "title": "DATA ANALYTICS FOR MINING ENGINEERS",
+   "equivalent": []
+  },
+  "MNGN210": {
+   "title": "INTRODUCTORY MINING",
+   "equivalent": []
+  },
+  "MNGN298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MNGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MNGN301": {
+   "title": "MINE SURVEYING",
+   "equivalent": []
+  },
+  "MNGN308": {
+   "title": "MINE SAFETY",
+   "equivalent": []
+  },
+  "MNGN309": {
+   "title": "MINE SAFETY AND OPERATIONS",
+   "equivalent": []
+  },
+  "MNGN310": {
+   "title": "EARTH MATERIALS",
+   "equivalent": []
+  },
+  "MNGN311": {
+   "title": "MINING GEOLOGY",
+   "equivalent": []
+  },
+  "MNGN312": {
+   "title": "SURFACE MINE DESIGN",
+   "equivalent": []
+  },
+  "MNGN314": {
+   "title": "UNDERGROUND MINE DESIGN",
+   "equivalent": []
+  },
+  "MNGN316": {
+   "title": "COAL MINING METHODS",
+   "equivalent": []
+  },
+  "MNGN317": {
+   "title": "DYNAMICS FOR MINING ENGINEERS",
+   "equivalent": []
+  },
+  "MNGN318": {
+   "title": "STATICS AND DYNAMICS COMBINED FOR MN",
+   "equivalent": []
+  },
+  "MNGN320": {
+   "title": "MINING AND SUSTAINABILITY",
+   "equivalent": []
+  },
+  "MNGN321": {
+   "title": "INTRODUCTION TO ROCK MECHANICS",
+   "equivalent": []
+  },
+  "MNGN322": {
+   "title": "INTRODUCTION TO MINERAL PROCESSING AND LABORATORY",
+   "equivalent": []
+  },
+  "MNGN323": {
+   "title": "INTRODUCTION TO EXTRACTIVE METALLURGY",
+   "equivalent": []
+  },
+  "MNGN333": {
+   "title": "EXPLOSIVES ENGINEERING I",
+   "equivalent": []
+  },
+  "MNGN335": {
+   "title": "COMMUNITIES AND NATURAL RESOURCE DEVELOPMENT",
+   "equivalent": []
+  },
+  "MNGN340": {
+   "title": "COOPERATIVE EDUCATION",
+   "equivalent": []
+  },
+  "MNGN350": {
+   "title": "INTRODUCTION TO GEOTHERMAL ENERGY",
+   "equivalent": []
+  },
+  "MNGN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MNGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MNGN404": {
+   "title": "TUNNELING",
+   "equivalent": []
+  },
+  "MNGN405": {
+   "title": "ROCK MECHANICS IN MINING",
+   "equivalent": []
+  },
+  "MNGN406": {
+   "title": "DESIGN AND SUPPORT OF UNDERGROUND EXCAVATIONS",
+   "equivalent": []
+  },
+  "MNGN407": {
+   "title": "ROCK FRAGMENTATION",
+   "equivalent": []
+  },
+  "MNGN408": {
+   "title": "UNDERGROUND DESIGN AND CONSTRUCTION",
+   "equivalent": []
+  },
+  "MNGN412": {
+   "title": "MINE WATER, WASTE AND CLOSURE",
+   "equivalent": []
+  },
+  "MNGN414": {
+   "title": "MINE PLANT DESIGN",
+   "equivalent": []
+  },
+  "MNGN418": {
+   "title": "ADVANCED ROCK MECHANICS",
+   "equivalent": [
+    "MNGN508"
+   ]
+  },
+  "MNGN421": {
+   "title": "DESIGN OF UNDERGROUND EXCAVATIONS",
+   "equivalent": []
+  },
+  "MNGN422": {
+   "title": "FLOTATION",
+   "equivalent": []
+  },
+  "MNGN423": {
+   "title": "FLOTATION LABORATORY",
+   "equivalent": []
+  },
+  "MNGN425": {
+   "title": "MINE VENTILATION AND THERMODYNAMICS",
+   "equivalent": []
+  },
+  "MNGN426": {
+   "title": "HYDRO- AND ELECTRO-METALLURGY",
+   "equivalent": []
+  },
+  "MNGN427": {
+   "title": "MINE VALUATION",
+   "equivalent": []
+  },
+  "MNGN428": {
+   "title": "MINING ENGINEERING EVALUATION AND DESIGN REPORT I",
+   "equivalent": []
+  },
+  "MNGN429": {
+   "title": "MINING ENGINEERING EVALUATION AND DESIGN REPORT II",
+   "equivalent": []
+  },
+  "MNGN430": {
+   "title": "PHYSICAL CHEMISTRY OF IRON AND STEELMAKING",
+   "equivalent": []
+  },
+  "MNGN431": {
+   "title": "MINING AND METALLURGICAL ENVIRONMENT",
+   "equivalent": []
+  },
+  "MNGN432": {
+   "title": "PYROMETALLURGY",
+   "equivalent": []
+  },
+  "MNGN433": {
+   "title": "MINE SYSTEMS ANALYSIS",
+   "equivalent": []
+  },
+  "MNGN436": {
+   "title": "UNDERGROUND COAL MINE DESIGN",
+   "equivalent": []
+  },
+  "MNGN438": {
+   "title": "GEOSTATISTICS",
+   "equivalent": []
+  },
+  "MNGN440": {
+   "title": "EQUIPMENT REPLACEMENT ANALYSIS",
+   "equivalent": []
+  },
+  "MNGN444": {
+   "title": "EXPLOSIVES ENGINEERING II",
+   "equivalent": []
+  },
+  "MNGN445": {
+   "title": "ROCK SLOPE ENGINEERING",
+   "equivalent": []
+  },
+  "MNGN452": {
+   "title": "SOLUTION MINING AND PROCESSING OF ORES",
+   "equivalent": []
+  },
+  "MNGN460": {
+   "title": "INDUSTRIAL MINERALS PRODUCTION",
+   "equivalent": []
+  },
+  "MNGN461": {
+   "title": "METALLURGICAL TRANSPORT AND RATE PHENOMENA",
+   "equivalent": []
+  },
+  "MNGN462": {
+   "title": "SOLID WASTE MINIMIZATION AND RECYCLING",
+   "equivalent": []
+  },
+  "MNGN470": {
+   "title": "SAFETY AND HEALTH MANAGEMENT IN THE MINING INDUSTRY",
+   "equivalent": []
+  },
+  "MNGN482": {
+   "title": "RISK AND PROJECT MANAGEMENT",
+   "equivalent": []
+  },
+  "MNGN490": {
+   "title": "ENERGY AND SOCIETY",
+   "equivalent": [
+    "ENGY490",
+    "LAIS490"
+   ]
+  },
+  "MNGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MNGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MNGN501": {
+   "title": "REGULATORY MINING LAWS AND CONTRACTS",
+   "equivalent": []
+  },
+  "MNGN502": {
+   "title": "GEOSPATIAL BIG DATA ANALYTICS",
+   "equivalent": []
+  },
+  "MNGN503": {
+   "title": "MINING TECHNOLOGY FOR SUSTAINABLE DEVELOPMENT",
+   "equivalent": []
+  },
+  "MNGN504": {
+   "title": "UNDERGROUND CONSTRUCTION ENGINEERING IN HARD ROCK",
+   "equivalent": []
+  },
+  "MNGN505": {
+   "title": "ROCK MECHANICS IN MINING",
+   "equivalent": []
+  },
+  "MNGN506": {
+   "title": "DESIGN AND SUPPORT OF UNDERGROUND EXCAVATIONS",
+   "equivalent": []
+  },
+  "MNGN507": {
+   "title": "ADVANCED DRILLING AND BLASTING",
+   "equivalent": []
+  },
+  "MNGN508": {
+   "title": "ADVANCED ROCK MECHANICS",
+   "equivalent": [
+    "MNGN418"
+   ]
+  },
+  "MNGN509": {
+   "title": "CONSTRUCTION ENGINEERING AND MANAGEMENT",
+   "equivalent": [
+    "GOGN506"
+   ]
+  },
+  "MNGN510": {
+   "title": "FUNDAMENTALS OF MINING AND MINERAL RESOURCE DEVELOPMENT",
+   "equivalent": []
+  },
+  "MNGN511": {
+   "title": "MINING INVESTIGATIONS",
+   "equivalent": []
+  },
+  "MNGN512": {
+   "title": "SURFACE MINE DESIGN",
+   "equivalent": []
+  },
+  "MNGN514": {
+   "title": "MINING ROBOTICS",
+   "equivalent": []
+  },
+  "MNGN515": {
+   "title": "MINE MECHANIZATION AND AUTOMATION",
+   "equivalent": []
+  },
+  "MNGN516": {
+   "title": "UNDERGROUND MINE DESIGN",
+   "equivalent": []
+  },
+  "MNGN517": {
+   "title": "ADVANCED UNDERGROUND MINING",
+   "equivalent": []
+  },
+  "MNGN518": {
+   "title": "ADVANCED BULK UNDERGROUND MINING TECHNIQUES",
+   "equivalent": []
+  },
+  "MNGN519": {
+   "title": "ADVANCED SURFACE COAL MINE DESIGN",
+   "equivalent": []
+  },
+  "MNGN520": {
+   "title": "ROCK MECHANICS IN UNDERGROUND COAL MINING",
+   "equivalent": []
+  },
+  "MNGN521": {
+   "title": "EXTRACTIVE METALLURGY OF COPPER, GOLD AND SILVER",
+   "equivalent": []
+  },
+  "MNGN522": {
+   "title": "FLOTATION",
+   "equivalent": []
+  },
+  "MNGN523": {
+   "title": "SELECTED TOPICS",
+   "equivalent": []
+  },
+  "MNGN524": {
+   "title": "ADVANCED MINE VENTILATION",
+   "equivalent": []
+  },
+  "MNGN525": {
+   "title": "INTRODUCTION TO NUMERICAL TECHNIQUES IN ROCK MECHANICS",
+   "equivalent": []
+  },
+  "MNGN526": {
+   "title": "MODELING AND MEASURING IN GEOMECHANICS",
+   "equivalent": []
+  },
+  "MNGN527": {
+   "title": "SOLID WASTE MINIMIZATION AND RECYCLING",
+   "equivalent": []
+  },
+  "MNGN528": {
+   "title": "MINING GEOLOGY",
+   "equivalent": []
+  },
+  "MNGN529": {
+   "title": "URANIUM MINING",
+   "equivalent": []
+  },
+  "MNGN530": {
+   "title": "INTRODUCTION TO MICRO COMPUTERS IN MINING",
+   "equivalent": []
+  },
+  "MNGN531": {
+   "title": "THERMODYNAMICS OF METALLURGICAL AND MATERIALS PROCESSING",
+   "equivalent": []
+  },
+  "MNGN532": {
+   "title": "PARTICULATE MATERIAL PROCESSING I - COMMINUTION AND PHYSICAL SEPARATIONS",
+   "equivalent": []
+  },
+  "MNGN533": {
+   "title": "PARTICULATE MATERIAL PROCESSING II - APPLIED SEPARATIONS",
+   "equivalent": []
+  },
+  "MNGN534": {
+   "title": "ADVANCED IRON AND STEELMAKING",
+   "equivalent": []
+  },
+  "MNGN535": {
+   "title": "PYROMETALLURGICAL PROCESSES",
+   "equivalent": []
+  },
+  "MNGN536": {
+   "title": "OPERATIONS RESEARCH TECHNIQUES IN THE MINERAL INDUSTRY",
+   "equivalent": []
+  },
+  "MNGN537": {
+   "title": "EXTRACTIVE METALLURGY OF COPPER, GOLD AND SILVER",
+   "equivalent": []
+  },
+  "MNGN538": {
+   "title": "GEOSTATISTICAL ORE RESERVE ESTIMATION",
+   "equivalent": []
+  },
+  "MNGN539": {
+   "title": "ADVANCED MINING GEOSTATISTICS",
+   "equivalent": []
+  },
+  "MNGN540": {
+   "title": "CLEAN COAL TECHNOLOGY",
+   "equivalent": []
+  },
+  "MNGN541": {
+   "title": "ELECTROMETALLURGY",
+   "equivalent": []
+  },
+  "MNGN542": {
+   "title": "HYDROMETALLURGY",
+   "equivalent": []
+  },
+  "MNGN543": {
+   "title": "PRINCIPLES OF MATERIALS PROCESSING REACTOR DESIGN",
+   "equivalent": []
+  },
+  "MNGN545": {
+   "title": "ROCK SLOPE ENGINEERING",
+   "equivalent": []
+  },
+  "MNGN546": {
+   "title": "MINE HEALTH AND SAFETY",
+   "equivalent": []
+  },
+  "MNGN547": {
+   "title": "GEOLOGY AND MINING",
+   "equivalent": []
+  },
+  "MNGN548": {
+   "title": "INFORMATION TECHNOLOGIES FOR MINING SYSTEMS",
+   "equivalent": []
+  },
+  "MNGN549": {
+   "title": "MARINE MINING SYSTEMS",
+   "equivalent": []
+  },
+  "MNGN550": {
+   "title": "NEW TECHNIQUES IN MINING",
+   "equivalent": []
+  },
+  "MNGN551": {
+   "title": "MINE ACCOUNTING",
+   "equivalent": []
+  },
+  "MNGN552": {
+   "title": "SOLUTION MINING AND PROCESSING OF ORES",
+   "equivalent": []
+  },
+  "MNGN553": {
+   "title": "MINE DESIGN AND OPERATION PLANNING",
+   "equivalent": []
+  },
+  "MNGN554": {
+   "title": "MINE FINANCE",
+   "equivalent": []
+  },
+  "MNGN555": {
+   "title": "MINE INVESTMENT EVALUATION",
+   "equivalent": []
+  },
+  "MNGN556": {
+   "title": "MINE WATER AND ENVIRONMENT",
+   "equivalent": [
+    "CEEN556"
+   ]
+  },
+  "MNGN557": {
+   "title": "MINERAL ECONOMICS AND POLICY",
+   "equivalent": []
+  },
+  "MNGN558": {
+   "title": "MINERAL PROCESSING",
+   "equivalent": []
+  },
+  "MNGN559": {
+   "title": "MECHANICS OF PARTICULATE MEDIA",
+   "equivalent": []
+  },
+  "MNGN560": {
+   "title": "INDUSTRIAL MINERALS PRODUCTION",
+   "equivalent": []
+  },
+  "MNGN561": {
+   "title": "PROJECT MANAGEMENT",
+   "equivalent": []
+  },
+  "MNGN562": {
+   "title": "MINING ENVIRONMENTAL AND SOCIAL RESPONSIBILITY",
+   "equivalent": []
+  },
+  "MNGN563": {
+   "title": "WATER WASTE AND MINE CLOSURE",
+   "equivalent": []
+  },
+  "MNGN565": {
+   "title": "MINE RISK MANAGEMENT",
+   "equivalent": []
+  },
+  "MNGN566": {
+   "title": "INNOV8X",
+   "equivalent": []
+  },
+  "MNGN567": {
+   "title": "SUSTAINABLE DEVELOPMENT AND EARTH RESOURCES",
+   "equivalent": []
+  },
+  "MNGN570": {
+   "title": "SAFETY AND HEALTH MANAGEMENT IN THE MINING INDUSTRY",
+   "equivalent": []
+  },
+  "MNGN571": {
+   "title": "ENERGY, NATURAL RESOURCES, AND SOCIETY",
+   "equivalent": []
+  },
+  "MNGN572A": {
+   "title": "MINING INDUSTRY MANAGEMENT CAPSTONE DESIGN",
+   "equivalent": []
+  },
+  "MNGN572B": {
+   "title": "MINING INDUSTRY MANAGEMENT CAPSTONE DEVELOPMENT",
+   "equivalent": []
+  },
+  "MNGN572C": {
+   "title": "MINING INDUSTRY MANAGEMENT CAPSTONE DELIVERY - FINAL SECTION",
+   "equivalent": []
+  },
+  "MNGN575": {
+   "title": "HEAT MINING",
+   "equivalent": []
+  },
+  "MNGN581": {
+   "title": "FUNDAMENTALS OF TAILINGS ENGINEERING I",
+   "equivalent": []
+  },
+  "MNGN582": {
+   "title": "FUNDAMENTALS OF TAILINGS ENGINEERING II",
+   "equivalent": []
+  },
+  "MNGN585": {
+   "title": "MINING ECONOMICS",
+   "equivalent": []
+  },
+  "MNGN590": {
+   "title": "MECHANICAL EXCAVATION IN MINING",
+   "equivalent": []
+  },
+  "MNGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MNGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MNGN625": {
+   "title": "GRADUATE MINING SEMINAR",
+   "equivalent": []
+  },
+  "MNGN631": {
+   "title": "TRANSPORT PHENOMENA IN METALLURGICAL AND MATERIALS SYSTEMS",
+   "equivalent": []
+  },
+  "MNGN698": {
+   "title": "SPECIAL TOPICS IN MINING ENGINEERING",
+   "equivalent": []
+  },
+  "MNGN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MNGN700": {
+   "title": "GRADUATE ENGINEERING REPORTMASTER OF ENGINEERING",
+   "equivalent": []
+  },
+  "MNGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "MSGN103": {
+   "title": "ADVENTURES IN LEADERSHIP I",
+   "equivalent": []
+  },
+  "MSGN104": {
+   "title": "ADVENTURES IN LEADERSHIP II",
+   "equivalent": []
+  },
+  "MSGN198": {
+   "title": "SPECIAL TOPICS IN MILITARY SCIENCE",
+   "equivalent": []
+  },
+  "MSGN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MSGN203": {
+   "title": "METHODS OF LEADERSHIP AND MANAGEMENT I",
+   "equivalent": []
+  },
+  "MSGN204": {
+   "title": "METHODS OF LEADERSHIP AND MANAGEMENT II",
+   "equivalent": []
+  },
+  "MSGN298": {
+   "title": "SPECIAL TOPICS IN MILITARY SCIENCE",
+   "equivalent": []
+  },
+  "MSGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MSGN301": {
+   "title": "MILITARY OPERATIONS AND TRAINING I",
+   "equivalent": []
+  },
+  "MSGN302": {
+   "title": "MILITARY OPERATIONS AND TRAINING II",
+   "equivalent": []
+  },
+  "MSGN303": {
+   "title": "LEADERSHIP LABORATORY",
+   "equivalent": []
+  },
+  "MSGN304": {
+   "title": "LEADERSHIP LABORATORY",
+   "equivalent": []
+  },
+  "MSGN398": {
+   "title": "SPECIAL TOPICS IN MILITARY SCIENCE",
+   "equivalent": []
+  },
+  "MSGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MSGN401": {
+   "title": "OFFICER LEADERSHIP AND DEVELOPMENT I",
+   "equivalent": []
+  },
+  "MSGN402": {
+   "title": "OFFICER LEADERSHIP AND DEVELOPMENT II",
+   "equivalent": []
+  },
+  "MSGN403": {
+   "title": "LEADERSHIP LABORATORY",
+   "equivalent": []
+  },
+  "MSGN404": {
+   "title": "LEADERSHIP LABORATORY",
+   "equivalent": []
+  },
+  "MSGN498": {
+   "title": "SPECIAL TOPICS IN MILITARY SCIENCE",
+   "equivalent": []
+  },
+  "MSGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MSGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MTGN198": {
+   "title": "SPECIAL TOPICS IN METALLURGICAL AND MATERIALS ENGINEERING",
+   "equivalent": []
+  },
+  "MTGN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MTGN202": {
+   "title": "ENGINEERED MATERIALS",
+   "equivalent": [
+    "SYGN202"
+   ]
+  },
+  "MTGN211": {
+   "title": "STRUCTURE OF MATERIALS",
+   "equivalent": []
+  },
+  "MTGN219": {
+   "title": "ART AND SCIENCE OF GLASSBLOWING",
+   "equivalent": []
+  },
+  "MTGN251": {
+   "title": "METALLURGICAL AND MATERIALS THERMODYNAMICS",
+   "equivalent": []
+  },
+  "MTGN272": {
+   "title": "MME FIELD SESSION",
+   "equivalent": []
+  },
+  "MTGN281": {
+   "title": "INTRODUCTION TO PHASE EQUILIBRIA IN MATERIALS SYSTEMS",
+   "equivalent": []
+  },
+  "MTGN298": {
+   "title": "SPECIAL TOPICS IN METALLURGICAL AND MATERIALS ENGINEERING",
+   "equivalent": []
+  },
+  "MTGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MTGN300": {
+   "title": "FOUNDRY METALLURGY",
+   "equivalent": []
+  },
+  "MTGN300L": {
+   "title": "FOUNDRY METALLURGY LABORATORY",
+   "equivalent": [
+    "MTGN302"
+   ]
+  },
+  "MTGN310": {
+   "title": "POWDER PROCESSING AND FORMING",
+   "equivalent": []
+  },
+  "MTGN310L": {
+   "title": "POWDER PROCESSING AND FORMING LABORATORY",
+   "equivalent": []
+  },
+  "MTGN315": {
+   "title": "ELECTRICAL PROPERTIES AND APPLICATIONS OF MATERIALS",
+   "equivalent": []
+  },
+  "MTGN319": {
+   "title": "INTRODUCTION TO GLASS SCIENCE AND TECHNOLOGY",
+   "equivalent": []
+  },
+  "MTGN319L": {
+   "title": "INTRODUCTION TO GLASS SCIENCE AND TECHNOLOGY LABORATORY",
+   "equivalent": []
+  },
+  "MTGN333": {
+   "title": "INTRODUCTION TO BLADESMITHING",
+   "equivalent": []
+  },
+  "MTGN334": {
+   "title": "CHEMICAL PROCESSING OF MATERIALS",
+   "equivalent": []
+  },
+  "MTGN334L": {
+   "title": "CHEMICAL PROCESSING OF MATERIALS LABORATORY",
+   "equivalent": []
+  },
+  "MTGN340": {
+   "title": "COOPERATIVE EDUCATION",
+   "equivalent": []
+  },
+  "MTGN345": {
+   "title": "SINTERING OF CERAMICS",
+   "equivalent": []
+  },
+  "MTGN345L": {
+   "title": "SINTERING OF CERAMICS LABORATORY",
+   "equivalent": []
+  },
+  "MTGN348": {
+   "title": "MICROSTRUCTURAL DEVELOPMENT",
+   "equivalent": []
+  },
+  "MTGN348L": {
+   "title": "MICROSTRUCTURAL DEVELOPMENT LABORATORY",
+   "equivalent": []
+  },
+  "MTGN350": {
+   "title": "STATISTICAL PROCESS CONTROL AND DESIGN OF EXPERIMENTS",
+   "equivalent": []
+  },
+  "MTGN352": {
+   "title": "METALLURGICAL AND MATERIALS KINETICS",
+   "equivalent": []
+  },
+  "MTGN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MTGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MTGN403": {
+   "title": "SENIOR THESIS",
+   "equivalent": []
+  },
+  "MTGN410": {
+   "title": "THERMAL PROPERTIES OF CERAMICS",
+   "equivalent": []
+  },
+  "MTGN414": {
+   "title": "ADVANCED PROCESSING AND SINTERING OF CERAMICS",
+   "equivalent": []
+  },
+  "MTGN419": {
+   "title": "NON-CRYSTALLINE MATERIALS",
+   "equivalent": []
+  },
+  "MTGN429": {
+   "title": "METALLURGICAL ENVIRONMENT",
+   "equivalent": []
+  },
+  "MTGN430": {
+   "title": "PHYSICAL CHEMISTRY OF IRON AND STEELMAKING",
+   "equivalent": []
+  },
+  "MTGN431": {
+   "title": "HYDRO- AND ELECTRO-METALLURGY",
+   "equivalent": []
+  },
+  "MTGN432": {
+   "title": "PYROMETALLURGY",
+   "equivalent": []
+  },
+  "MTGN435": {
+   "title": "PYROMETALLURGICAL PROCESSES",
+   "equivalent": []
+  },
+  "MTGN440": {
+   "title": "MAGNETIC MATERIALS AND MODERN TECHNOLOGIES",
+   "equivalent": []
+  },
+  "MTGN441": {
+   "title": "SUSTAINABLE METALLURGY AND WASTE RECYCLING",
+   "equivalent": []
+  },
+  "MTGN442": {
+   "title": "ENGINEERING ALLOYS",
+   "equivalent": []
+  },
+  "MTGN445": {
+   "title": "MECHANICAL PROPERTIES OF MATERIALS",
+   "equivalent": []
+  },
+  "MTGN445L": {
+   "title": "MECHANICAL PROPERTIES OF MATERIALS LABORATORY",
+   "equivalent": []
+  },
+  "MTGN451": {
+   "title": "CORROSION ENGINEERING",
+   "equivalent": []
+  },
+  "MTGN456": {
+   "title": "ELECTRON MICROSCOPY",
+   "equivalent": []
+  },
+  "MTGN456L": {
+   "title": "ELECTRON MICROSCOPY LABORATORY",
+   "equivalent": [
+    "MTGN458"
+   ]
+  },
+  "MTGN457": {
+   "title": "SOLIDIFICATION",
+   "equivalent": []
+  },
+  "MTGN461": {
+   "title": "TRANSPORT PHENOMENA AND REACTOR DESIGN FOR METALLURGICAL AND MATERIALS ENGINEERS",
+   "equivalent": []
+  },
+  "MTGN462": {
+   "title": "SOLID WASTE MINIMIZATION AND RECYCLING",
+   "equivalent": []
+  },
+  "MTGN464": {
+   "title": "FORGING AND FORMING",
+   "equivalent": []
+  },
+  "MTGN464L": {
+   "title": "FORGING AND FORMING LABORATORY",
+   "equivalent": []
+  },
+  "MTGN465": {
+   "title": "MECHANICAL PROPERTIES OF CERAMICS",
+   "equivalent": []
+  },
+  "MTGN465L": {
+   "title": "MECHANICAL PROPERTIES OF CERAMICS AND COMPOSITES LABORATORY",
+   "equivalent": []
+  },
+  "MTGN467": {
+   "title": "MATERIALS DESIGN: SYNTHESIS, CHARACTERIZATION AND SELECTION",
+   "equivalent": []
+  },
+  "MTGN468": {
+   "title": "MATERIALS DESIGN: SYNTHESIS, CHARACTERIZATION AND SELECTION",
+   "equivalent": []
+  },
+  "MTGN469": {
+   "title": "FUEL CELL SCIENCE AND TECHNOLOGY",
+   "equivalent": []
+  },
+  "MTGN472": {
+   "title": "BIOMATERIALS I",
+   "equivalent": []
+  },
+  "MTGN473": {
+   "title": "COMPUTATIONAL MATERIALS",
+   "equivalent": []
+  },
+  "MTGN475": {
+   "title": "METALLURGY OF WELDING",
+   "equivalent": []
+  },
+  "MTGN475L": {
+   "title": "METALLURGY OF WELDING LABORATORY",
+   "equivalent": [
+    "MTGN477"
+   ]
+  },
+  "MTGN480": {
+   "title": "ADVANCED WELDING METALLURGY",
+   "equivalent": []
+  },
+  "MTGN497": {
+   "title": "SUMMER PROGRAMS",
+   "equivalent": []
+  },
+  "MTGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MTGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MTGN501": {
+   "title": "MME GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "MTGN505": {
+   "title": "MECHANICAL PROPERTIES OF MATERIALS",
+   "equivalent": []
+  },
+  "MTGN510": {
+   "title": "THERMAL PROPERTIES OF CERAMICS",
+   "equivalent": []
+  },
+  "MTGN511": {
+   "title": "SPECIAL METALLURGICAL AND MATERIALS ENGINEERING PROBLEMS",
+   "equivalent": []
+  },
+  "MTGN512": {
+   "title": "SPECIAL METALLURGICAL AND MATERIALS ENGINEERING PROBLEMS",
+   "equivalent": []
+  },
+  "MTGN519": {
+   "title": "ADVANCED GLASS SCIENCE AND TECHNOLOGY",
+   "equivalent": []
+  },
+  "MTGN523": {
+   "title": "APPLIED SURFACE AND SOLUTION CHEMISTRY",
+   "equivalent": []
+  },
+  "MTGN525": {
+   "title": "SINTERING OF CERAMICS",
+   "equivalent": []
+  },
+  "MTGN526": {
+   "title": "GEL SCIENCE AND TECHNOLOGY",
+   "equivalent": []
+  },
+  "MTGN527": {
+   "title": "SOLID WASTE MINIMIZATION AND RECYCLING",
+   "equivalent": []
+  },
+  "MTGN528": {
+   "title": "EXTRACTIVE METALLURGY OF COPPER, GOLD AND SILVER",
+   "equivalent": []
+  },
+  "MTGN529": {
+   "title": "METALLURGICAL ENVIRONMENT",
+   "equivalent": []
+  },
+  "MTGN530": {
+   "title": "ADVANCED IRON AND STEELMAKING",
+   "equivalent": []
+  },
+  "MTGN531": {
+   "title": "THERMODYNAMICS OF METALLURGICAL AND MATERIALS PROCESSING",
+   "equivalent": []
+  },
+  "MTGN532": {
+   "title": "PARTICULATE MATERIAL PROCESSING I - COMMINUTION AND PHYSICAL SEPARATIONS",
+   "equivalent": []
+  },
+  "MTGN533": {
+   "title": "PARTICULATE MATERIAL PROCESSING II - APPLIED SEPARATIONS",
+   "equivalent": []
+  },
+  "MTGN535": {
+   "title": "PYROMETALLURGICAL PROCESSES",
+   "equivalent": []
+  },
+  "MTGN536": {
+   "title": "OPTIMIZATION AND CONTROL OF METALLURGICAL SYSTEMS",
+   "equivalent": []
+  },
+  "MTGN537": {
+   "title": "ELECTROMETALLURGY",
+   "equivalent": []
+  },
+  "MTGN538": {
+   "title": "HYDROMETALLURGY",
+   "equivalent": []
+  },
+  "MTGN539": {
+   "title": "PRINCIPLES OF MATERIALS PROCESSING REACTOR DESIGN",
+   "equivalent": []
+  },
+  "MTGN540": {
+   "title": "MAGNETIC MATERIALS AND MODERN TECHNOLOGIES",
+   "equivalent": []
+  },
+  "MTGN545": {
+   "title": "FATIGUE AND FRACTURE",
+   "equivalent": []
+  },
+  "MTGN545L": {
+   "title": "MECHANICAL PROPERTIES OF MATERIALS LABORATORY",
+   "equivalent": []
+  },
+  "MTGN548": {
+   "title": "TRANSFORMATIONS IN METALS",
+   "equivalent": []
+  },
+  "MTGN549": {
+   "title": "CURRENT DEVELOPMENTS IN FERROUS ALLOYS",
+   "equivalent": []
+  },
+  "MTGN551": {
+   "title": "ADVANCED CORROSION ENGINEERING",
+   "equivalent": []
+  },
+  "MTGN553": {
+   "title": "STRENGTHENING MECHANISMS",
+   "equivalent": []
+  },
+  "MTGN555": {
+   "title": "SOLID STATE THERMODYNAMICS",
+   "equivalent": []
+  },
+  "MTGN556": {
+   "title": "TRANSPORT IN SOLIDS",
+   "equivalent": []
+  },
+  "MTGN556L": {
+   "title": "ELECTRON MICROSCOPY LABORATORY",
+   "equivalent": []
+  },
+  "MTGN557": {
+   "title": "SOLIDIFICATION",
+   "equivalent": []
+  },
+  "MTGN560": {
+   "title": "ANALYSIS OF METALLURGICAL FAILURES",
+   "equivalent": []
+  },
+  "MTGN564": {
+   "title": "ADVANCED FORGING AND FORMING",
+   "equivalent": []
+  },
+  "MTGN565": {
+   "title": "MECHANICAL PROPERTIES OF CERAMICS AND COMPOSITES",
+   "equivalent": []
+  },
+  "MTGN569": {
+   "title": "FUEL CELL SCIENCE AND TECHNOLOGY",
+   "equivalent": [
+    "CBEN569",
+    "MEGN569",
+    "MLGN569"
+   ]
+  },
+  "MTGN570": {
+   "title": "BIOCOMPATIBILITY OF MATERIALS",
+   "equivalent": []
+  },
+  "MTGN572": {
+   "title": "BIOMATERIALS",
+   "equivalent": [
+    "MLGN572"
+   ]
+  },
+  "MTGN573": {
+   "title": "COMPUTATIONAL MATERIALS",
+   "equivalent": []
+  },
+  "MTGN575": {
+   "title": "METALLURGY OF WELDING",
+   "equivalent": []
+  },
+  "MTGN580": {
+   "title": "ADVANCED WELDING METALLURGY",
+   "equivalent": []
+  },
+  "MTGN593": {
+   "title": "NUCLEAR MATERIALS SCIENCE AND ENGINEERING",
+   "equivalent": []
+  },
+  "MTGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "MTGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MTGN605": {
+   "title": "ADVANCED TRANSMISSION ELECTRON MICROSCOPY",
+   "equivalent": []
+  },
+  "MTGN605L": {
+   "title": "ADVANCED TRANSMISSION ELECTRON MICROSCOPY LABORATORY",
+   "equivalent": []
+  },
+  "MTGN631": {
+   "title": "TRANSPORT PHENOMENA IN METALLURGICAL AND MATERIALS SYSTEMS",
+   "equivalent": []
+  },
+  "MTGN656": {
+   "title": "ADVANCED ELECTRON MICROSCOPY",
+   "equivalent": []
+  },
+  "MTGN656L": {
+   "title": "ADVANCED ELECTRON MICROSCOPY LABORATORY",
+   "equivalent": []
+  },
+  "MTGN698": {
+   "title": "SPECIAL TOPICS IN METALLURGICAL AND MATERIALS ENGINEERING",
+   "equivalent": []
+  },
+  "MTGN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "MTGN700": {
+   "title": "GRADUATE RESEARCH CREDIT: MASTER OF ENGINEERING",
+   "equivalent": []
+  },
+  "MTGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "NUGN505": {
+   "title": "NUCLEAR SCIENCE AND ENGINEERING SEMINAR",
+   "equivalent": []
+  },
+  "NUGN506": {
+   "title": "NUCLEAR FUEL CYCLE",
+   "equivalent": []
+  },
+  "NUGN507": {
+   "title": "MATH METHODS IN NUCLEAR",
+   "equivalent": []
+  },
+  "NUGN510": {
+   "title": "INTRODUCTION TO NUCLEAR REACTOR PHYSICS",
+   "equivalent": []
+  },
+  "NUGN520": {
+   "title": "INTRODUCTION TO NUCLEAR REACTOR THERMAL-HYDRAULICS",
+   "equivalent": []
+  },
+  "NUGN535": {
+   "title": "INTRODUCTION TO HEALTH PHYSICS",
+   "equivalent": []
+  },
+  "NUGN560": {
+   "title": "NUCLEAR THREATS & GLOBAL ARMS CONTROL",
+   "equivalent": []
+  },
+  "NUGN570": {
+   "title": "MATHEMATICAL METHODS IN NUCLEAR SCIENCE AND ENGINEERING",
+   "equivalent": []
+  },
+  "NUGN580": {
+   "title": "NUCLEAR REACTOR LABORATORY",
+   "equivalent": []
+  },
+  "NUGN585": {
+   "title": "NUCLEAR REACTOR DESIGN I",
+   "equivalent": []
+  },
+  "NUGN586": {
+   "title": "NUCLEAR REACTOR DESIGN II",
+   "equivalent": []
+  },
+  "NUGN590": {
+   "title": "COMPUTATIONAL REACTOR PHYSICS",
+   "equivalent": []
+  },
+  "NUGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "NUGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "NUGN698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "NUGN699": {
+   "title": "INDEPENDENT STUDY IN NUCLEAR ENGINEERING",
+   "equivalent": []
+  },
+  "NUGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "ORWE481": {
+   "title": "OPTIMIZATION MODELS IN MANUFACTURING",
+   "equivalent": []
+  },
+  "ORWE498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "ORWE506": {
+   "title": "ALGORITHMS FOR OPERATIONS RESEARCH",
+   "equivalent": []
+  },
+  "ORWE559": {
+   "title": "SUPPLY CHAIN MANAGEMENT",
+   "equivalent": []
+  },
+  "ORWE585": {
+   "title": "NETWORK MODELS",
+   "equivalent": []
+  },
+  "ORWE586": {
+   "title": "LINEAR OPTIMIZATION",
+   "equivalent": []
+  },
+  "ORWE587": {
+   "title": "NONLINEAR OPTIMIZATION",
+   "equivalent": []
+  },
+  "ORWE588": {
+   "title": "INTEGER OPTIMIZATION",
+   "equivalent": []
+  },
+  "ORWE598": {
+   "title": "SIMULATION FOR OPERATIONS RESEARCH",
+   "equivalent": []
+  },
+  "ORWE599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "ORWE686": {
+   "title": "ADVANCED LINEAR OPTIMIZATION",
+   "equivalent": []
+  },
+  "ORWE688": {
+   "title": "ADVANCED INTEGER OPTIMIZATION",
+   "equivalent": []
+  },
+  "PAGN101": {
+   "title": "PHYSICAL EDUCATION",
+   "equivalent": []
+  },
+  "PAGN151": {
+   "title": "VARSITY BASEBALL",
+   "equivalent": []
+  },
+  "PAGN153": {
+   "title": "VARSITY MEN'S BASKETBALL",
+   "equivalent": []
+  },
+  "PAGN154": {
+   "title": "VARSITY WOMEN'S BASKETBALL",
+   "equivalent": []
+  },
+  "PAGN157": {
+   "title": "VARSITY CROSS COUNTRY",
+   "equivalent": []
+  },
+  "PAGN159": {
+   "title": "VARSITY FOOTBALL",
+   "equivalent": []
+  },
+  "PAGN161": {
+   "title": "VARSITY GOLF",
+   "equivalent": []
+  },
+  "PAGN167": {
+   "title": "VARSITY MEN'S SOCCER",
+   "equivalent": []
+  },
+  "PAGN168": {
+   "title": "VARSITY WOMEN'S SOCCER",
+   "equivalent": []
+  },
+  "PAGN169": {
+   "title": "VARSITY SWIMMING",
+   "equivalent": []
+  },
+  "PAGN173": {
+   "title": "VARSITY TRACK AND FIELD",
+   "equivalent": []
+  },
+  "PAGN175": {
+   "title": "VARSITY WRESTLING",
+   "equivalent": []
+  },
+  "PAGN177": {
+   "title": "VARSITY VOLLEYBALL",
+   "equivalent": []
+  },
+  "PAGN179": {
+   "title": "VARSITY SOFTBALL",
+   "equivalent": []
+  },
+  "PAGN183": {
+   "title": "CHEER AND DANCE TEAMS",
+   "equivalent": []
+  },
+  "PAGN198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PAGN201": {
+   "title": "PERSONAL WELLNESS",
+   "equivalent": []
+  },
+  "PAGN202": {
+   "title": "SOCCER",
+   "equivalent": []
+  },
+  "PAGN203": {
+   "title": "TECHNIQUES OF RELAXATION",
+   "equivalent": []
+  },
+  "PAGN205": {
+   "title": "BEGINNING KARATE",
+   "equivalent": []
+  },
+  "PAGN206": {
+   "title": "INTERMEDIATE KARATE",
+   "equivalent": []
+  },
+  "PAGN207": {
+   "title": "TRAIL RUNNING",
+   "equivalent": []
+  },
+  "PAGN209": {
+   "title": "AIKIDO ",
+   "equivalent": []
+  },
+  "PAGN210": {
+   "title": "HIKING ",
+   "equivalent": []
+  },
+  "PAGN211": {
+   "title": "BEGINNING SWIMMING",
+   "equivalent": []
+  },
+  "PAGN212": {
+   "title": "INTERMEDIATE SWIMMING",
+   "equivalent": []
+  },
+  "PAGN221": {
+   "title": "BEGINNING WEIGHT TRAINING",
+   "equivalent": []
+  },
+  "PAGN222": {
+   "title": "ADVANCED WEIGHT TRAINING",
+   "equivalent": []
+  },
+  "PAGN223": {
+   "title": "DISTANCE RUNNING",
+   "equivalent": []
+  },
+  "PAGN232": {
+   "title": "YOGA ",
+   "equivalent": []
+  },
+  "PAGN233": {
+   "title": "OUTDOOR LEADERSHIP ADVANCED",
+   "equivalent": []
+  },
+  "PAGN241": {
+   "title": "WOMEN'S WEIGHT TRAINING",
+   "equivalent": []
+  },
+  "PAGN242": {
+   "title": "WOMEN'S RAQUETBALL",
+   "equivalent": []
+  },
+  "PAGN245": {
+   "title": "SLACKLINE",
+   "equivalent": []
+  },
+  "PAGN251": {
+   "title": "GOLF ",
+   "equivalent": []
+  },
+  "PAGN257": {
+   "title": "INTRODUCTION TO ROCK CLIMBING",
+   "equivalent": []
+  },
+  "PAGN258": {
+   "title": "WOMEN'S ROCK CLIMBING",
+   "equivalent": []
+  },
+  "PAGN273": {
+   "title": "BEGINNING BASKETBALL",
+   "equivalent": []
+  },
+  "PAGN274": {
+   "title": "ADVANCED BASKETBALL",
+   "equivalent": []
+  },
+  "PAGN275": {
+   "title": "VOLLEYBALL",
+   "equivalent": []
+  },
+  "PAGN277": {
+   "title": "BEGINNING RACQUETBALL",
+   "equivalent": []
+  },
+  "PAGN279": {
+   "title": "HANDBALL",
+   "equivalent": []
+  },
+  "PAGN280": {
+   "title": "CLUB SPORTS",
+   "equivalent": []
+  },
+  "PAGN281": {
+   "title": "ADVANCED HANDBALL",
+   "equivalent": []
+  },
+  "PAGN282": {
+   "title": "INTRAMURAL SPORTS",
+   "equivalent": []
+  },
+  "PAGN285": {
+   "title": "PHYSICAL ACTIVITY",
+   "equivalent": []
+  },
+  "PAGN286": {
+   "title": "SRC - GROUP FITNESS",
+   "equivalent": []
+  },
+  "PAGN287": {
+   "title": "SRC - WORKOUTS",
+   "equivalent": []
+  },
+  "PAGN288": {
+   "title": "ADVANCE RACQUETBALL",
+   "equivalent": []
+  },
+  "PAGN298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PAGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PAGN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PAGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PEGN198": {
+   "title": "SPECIAL TOPICS IN PETROLEUM ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PEGN201": {
+   "title": "PETROLEUM ENGINEERING FUNDAMENTALS",
+   "equivalent": []
+  },
+  "PEGN251": {
+   "title": "FLUID MECHANICS",
+   "equivalent": []
+  },
+  "PEGN282": {
+   "title": "PROFESSIONAL SKILLS 1",
+   "equivalent": []
+  },
+  "PEGN298": {
+   "title": "SPECIAL TOPICS IN PETROLEUM ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PEGN305": {
+   "title": "COMPUTATIONAL METHODS IN PETROLEUM ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN308": {
+   "title": "RESERVOIR ROCK PROPERTIES",
+   "equivalent": []
+  },
+  "PEGN311": {
+   "title": "DRILLING ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN312": {
+   "title": "PROPERTIES OF PETROLEUM ENGINEERING FLUIDS",
+   "equivalent": []
+  },
+  "PEGN315": {
+   "title": "SUMMER FIELD SESSION I",
+   "equivalent": []
+  },
+  "PEGN316": {
+   "title": "SUMMER FIELD SESSION II",
+   "equivalent": []
+  },
+  "PEGN340": {
+   "title": "COOPERATIVE EDUCATION",
+   "equivalent": []
+  },
+  "PEGN350": {
+   "title": "GEOTHERMAL ENERGY",
+   "equivalent": []
+  },
+  "PEGN361": {
+   "title": "COMPLETION ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN382": {
+   "title": "PROFESSIONAL SKILLS 2",
+   "equivalent": []
+  },
+  "PEGN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PEGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PEGN411": {
+   "title": "MECHANICS OF PETROLEUM PRODUCTION",
+   "equivalent": []
+  },
+  "PEGN414": {
+   "title": "WELL TESTING AND ANALYSIS",
+   "equivalent": []
+  },
+  "PEGN419": {
+   "title": "INTRODUCTION TO FORMATION EVALUATION AND WELL LOGGING",
+   "equivalent": [
+    "GPGN419"
+   ]
+  },
+  "PEGN422": {
+   "title": "ECONOMICS AND EVALUATION OF OIL AND GAS PROJECTS",
+   "equivalent": []
+  },
+  "PEGN423": {
+   "title": "PETROLEUM RESERVOIR ENGINEERING I",
+   "equivalent": []
+  },
+  "PEGN424": {
+   "title": "PETROLEUM RESERVOIR ENGINEERING II",
+   "equivalent": []
+  },
+  "PEGN426": {
+   "title": "FORMATION DAMAGE AND STIMULATION",
+   "equivalent": []
+  },
+  "PEGN428": {
+   "title": "ADVANCED DRILLING ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN430": {
+   "title": "ENVIRONMENTAL LAW AND SUSTAINABILITY",
+   "equivalent": []
+  },
+  "PEGN438": {
+   "title": "PETROLEUM DATA ANALYTICS",
+   "equivalent": []
+  },
+  "PEGN439": {
+   "title": "MULTIDISCIPLINARY PETROLEUM DESIGN",
+   "equivalent": [
+    "GEGN439",
+    "GPGN439"
+   ]
+  },
+  "PEGN440": {
+   "title": "INTRODUCTION TO THE DIGITAL OILFIELD",
+   "equivalent": []
+  },
+  "PEGN450": {
+   "title": "ENERGY ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN460": {
+   "title": "FLOW IN PIPE NETWORKS",
+   "equivalent": []
+  },
+  "PEGN461": {
+   "title": "SURFACE FACILITIES DESIGN AND OPERATION",
+   "equivalent": []
+  },
+  "PEGN462": {
+   "title": "FLOW ASSURANCE",
+   "equivalent": []
+  },
+  "PEGN463": {
+   "title": "PETROLEUM MIDSTREAM DESIGN",
+   "equivalent": []
+  },
+  "PEGN481": {
+   "title": "PETROLEUM SEMINAR",
+   "equivalent": []
+  },
+  "PEGN482": {
+   "title": "PROFESSIONAL SKILLS 3",
+   "equivalent": []
+  },
+  "PEGN490": {
+   "title": "RESERVOIR GEOMECHANICS",
+   "equivalent": []
+  },
+  "PEGN497": {
+   "title": "SPECIAL SUMMER COURSE",
+   "equivalent": []
+  },
+  "PEGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PEGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PEGN501": {
+   "title": "APPLICATIONS OF NUMERICAL METHODS TO PETROLEUM ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN502": {
+   "title": "ADVANCED DRILLING FLUIDS",
+   "equivalent": []
+  },
+  "PEGN503": {
+   "title": "INTEGRATED EXPLORATION AND DEVELOPMENT",
+   "equivalent": []
+  },
+  "PEGN504": {
+   "title": "INTEGRATED EXPLORATION AND DEVELOPMENT",
+   "equivalent": []
+  },
+  "PEGN505": {
+   "title": "HORIZONTAL WELLS: RESERVOIR AND PRODUCTION ASPECTS",
+   "equivalent": []
+  },
+  "PEGN506": {
+   "title": "ENHANCED OIL RECOVERY METHODS",
+   "equivalent": []
+  },
+  "PEGN508": {
+   "title": "ADVANCED ROCK PROPERTIES",
+   "equivalent": []
+  },
+  "PEGN510": {
+   "title": "ADVANCED WELL TESTING ANALYSIS",
+   "equivalent": []
+  },
+  "PEGN511": {
+   "title": "ADVANCED THERMODYNAMICS AND PETROLEUM FLUIDS PHASE BEHAVIOR",
+   "equivalent": []
+  },
+  "PEGN512": {
+   "title": "ADVANCED GAS ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN513": {
+   "title": "RESERVOIR SIMULATION I",
+   "equivalent": []
+  },
+  "PEGN515": {
+   "title": "ADVANCED RESERVOIR ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN517": {
+   "title": "ADVANCED DRILLING ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN518": {
+   "title": "ADVANCED PRODUCTION ENGINEERING",
+   "equivalent": []
+  },
+  "PEGN519": {
+   "title": "ADVANCED FORMATION EVALUATION",
+   "equivalent": []
+  },
+  "PEGN522": {
+   "title": "ADVANCED WELL STIMULATION",
+   "equivalent": []
+  },
+  "PEGN524": {
+   "title": "PETROLEUM ECONOMICS AND MANAGEMENT",
+   "equivalent": []
+  },
+  "PEGN530": {
+   "title": "ENVIRONMENTAL LAW AND SUSTAINABILITY",
+   "equivalent": [
+    "CEEN492",
+    "CEEN592"
+   ]
+  },
+  "PEGN540": {
+   "title": "PETROLEUM DATA ANALYSIS",
+   "equivalent": []
+  },
+  "PEGN547": {
+   "title": "PHYSICS, MECHANICS AND PETROPHYSICS OF ROCKS",
+   "equivalent": []
+  },
+  "PEGN551": {
+   "title": "PETROLEUM DATA ANALYTICS - FUNDAMENTALS",
+   "equivalent": []
+  },
+  "PEGN552": {
+   "title": "PETROLEUM DATA ANALYTICS - APPLICATIONS",
+   "equivalent": []
+  },
+  "PEGN577": {
+   "title": "WORKOVER DESIGN AND PRACTICE",
+   "equivalent": []
+  },
+  "PEGN590": {
+   "title": "RESERVOIR GEOMECHANICS",
+   "equivalent": []
+  },
+  "PEGN591": {
+   "title": "SHALE RESERVOIR ENGINEERING",
+   "equivalent": [
+    "PEGN615"
+   ]
+  },
+  "PEGN592": {
+   "title": "GEOMECHANICS FOR UNCONVENTIONAL RESOURCES",
+   "equivalent": []
+  },
+  "PEGN593": {
+   "title": "ADVANCED WELL INTEGRITY",
+   "equivalent": []
+  },
+  "PEGN594": {
+   "title": "ADVANCED DIRECTIONAL DRILLING",
+   "equivalent": []
+  },
+  "PEGN596": {
+   "title": "ADVANCED WELL CONTROL",
+   "equivalent": []
+  },
+  "PEGN597": {
+   "title": "TUBULAR DESIGN",
+   "equivalent": []
+  },
+  "PEGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PEGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PEGN601": {
+   "title": "APPLIED MATHEMATICS OF FLUID FLOW IN POROUS MEDIA",
+   "equivalent": []
+  },
+  "PEGN604": {
+   "title": "INTEGRATED FLOW MODELING",
+   "equivalent": []
+  },
+  "PEGN605": {
+   "title": "ADVANCED WELL TESTING ANALYSIS",
+   "equivalent": []
+  },
+  "PEGN608": {
+   "title": "MULTIPHASE FLUID FLOW IN POROUS MEDIA",
+   "equivalent": []
+  },
+  "PEGN614": {
+   "title": "RESERVOIR SIMULATION II",
+   "equivalent": []
+  },
+  "PEGN620": {
+   "title": "NATURALLY FRACTURED RESERVOIRS -- ENGINEERING AND RESERVOIR SIMULATION",
+   "equivalent": []
+  },
+  "PEGN624": {
+   "title": "COMPOSITIONAL MODELING - APPLICATION TO ENHANCED OIL RECOVERY",
+   "equivalent": []
+  },
+  "PEGN660": {
+   "title": "CARBONATE RESERVOIRS - EXPLORATION TO PRODUCTION",
+   "equivalent": [
+    "GEOL660"
+   ]
+  },
+  "PEGN681": {
+   "title": "PETROLEUM ENGINEERING SEMINAR",
+   "equivalent": []
+  },
+  "PEGN698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PEGN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PEGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "PHGN100": {
+   "title": "PHYSICS I - MECHANICS",
+   "equivalent": []
+  },
+  "PHGN198": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PHGN199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PHGN200": {
+   "title": "PHYSICS II-ELECTROMAGNETISM AND OPTICS",
+   "equivalent": []
+  },
+  "PHGN215": {
+   "title": "ANALOG ELECTRONICS",
+   "equivalent": []
+  },
+  "PHGN298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PHGN299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PHGN300": {
+   "title": "PHYSICS III-MODERN PHYSICS I",
+   "equivalent": [
+    "PHGN310"
+   ]
+  },
+  "PHGN310": {
+   "title": "HONORS PHYSICS III-MODERN PHYSICS",
+   "equivalent": [
+    "PHGN300"
+   ]
+  },
+  "PHGN311": {
+   "title": "INTRODUCTION TO MATHEMATICAL PHYSICS",
+   "equivalent": []
+  },
+  "PHGN315": {
+   "title": "ADVANCED PHYSICS LAB I",
+   "equivalent": []
+  },
+  "PHGN317": {
+   "title": "SEMICONDUCTOR CIRCUITS- DIGITAL",
+   "equivalent": []
+  },
+  "PHGN320": {
+   "title": "MODERN PHYSICS II: BASICS OF QUANTUM MECHANICS",
+   "equivalent": []
+  },
+  "PHGN324": {
+   "title": "INTRODUCTION TO ASTRONOMY AND ASTROPHYSICS",
+   "equivalent": []
+  },
+  "PHGN326": {
+   "title": "ADVANCED PHYSICS LAB II",
+   "equivalent": []
+  },
+  "PHGN340": {
+   "title": "COOPERATIVE EDUCATION",
+   "equivalent": []
+  },
+  "PHGN341": {
+   "title": "THERMAL PHYSICS",
+   "equivalent": []
+  },
+  "PHGN350": {
+   "title": "INTERMEDIATE MECHANICS",
+   "equivalent": []
+  },
+  "PHGN361": {
+   "title": "INTERMEDIATE ELECTROMAGNETISM",
+   "equivalent": []
+  },
+  "PHGN384": {
+   "title": "FIELD SESSION TECHNIQUES IN PHYSICS",
+   "equivalent": []
+  },
+  "PHGN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PHGN399": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PHGN401": {
+   "title": "PHYSICS SEMINAR",
+   "equivalent": []
+  },
+  "PHGN417": {
+   "title": "FUNDAMENTALS OF QUANTUM INFORMATION",
+   "equivalent": []
+  },
+  "PHGN418": {
+   "title": "GENERAL RELATIVITY",
+   "equivalent": []
+  },
+  "PHGN419": {
+   "title": "PRINCIPLES OF SOLAR ENERGY SYSTEMS",
+   "equivalent": []
+  },
+  "PHGN422": {
+   "title": "NUCLEAR PHYSICS",
+   "equivalent": []
+  },
+  "PHGN423": {
+   "title": "PARTICLE PHYSICS",
+   "equivalent": []
+  },
+  "PHGN424": {
+   "title": "ASTROPHYSICS",
+   "equivalent": []
+  },
+  "PHGN433": {
+   "title": "BIOPHYSICS",
+   "equivalent": [
+    "PHGN333"
+   ]
+  },
+  "PHGN435": {
+   "title": "INTERDISCIPLINARY MICROELECTRONICS PROCESSING LABORATORY",
+   "equivalent": [
+    "CBEN435",
+    "CBEN535",
+    "CHEN435",
+    "CHEN535",
+    "MLGN535",
+    "PHGN535"
+   ]
+  },
+  "PHGN440": {
+   "title": "SOLID STATE PHYSICS",
+   "equivalent": []
+  },
+  "PHGN441": {
+   "title": "SOLID STATE PHYSICS APPLICATIONS AND PHENOMENA",
+   "equivalent": []
+  },
+  "PHGN450": {
+   "title": "COMPUTATIONAL PHYSICS",
+   "equivalent": []
+  },
+  "PHGN461": {
+   "title": "ELEMENTS OF MODERN OPTICS",
+   "equivalent": []
+  },
+  "PHGN462": {
+   "title": "ELECTROMAGNETIC WAVES AND OPTICAL PHYSICS",
+   "equivalent": []
+  },
+  "PHGN466": {
+   "title": "MODERN OPTICAL ENGINEERING",
+   "equivalent": []
+  },
+  "PHGN471": {
+   "title": "SENIOR DESIGN PRINCIPLES I",
+   "equivalent": []
+  },
+  "PHGN472": {
+   "title": "SENIOR DESIGN PRINCIPLES II",
+   "equivalent": []
+  },
+  "PHGN480": {
+   "title": "LASER PHYSICS",
+   "equivalent": []
+  },
+  "PHGN481": {
+   "title": "SENIOR DESIGN PRACTICE",
+   "equivalent": []
+  },
+  "PHGN482": {
+   "title": "SENIOR DESIGN PRACTICE",
+   "equivalent": []
+  },
+  "PHGN491": {
+   "title": "HONORS SENIOR DESIGN PRACTICE",
+   "equivalent": []
+  },
+  "PHGN492": {
+   "title": "HONORS SENIOR DESIGN PRACTICE",
+   "equivalent": []
+  },
+  "PHGN497": {
+   "title": "SUMMER PROGRAMS",
+   "equivalent": []
+  },
+  "PHGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PHGN499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PHGN501": {
+   "title": "GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "PHGN502": {
+   "title": "GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "PHGN503": {
+   "title": "RESPONSIBLE CONDUCT OF RESEARCH",
+   "equivalent": []
+  },
+  "PHGN504": {
+   "title": "RADIATION DETECTION AND MEASUREMENT",
+   "equivalent": []
+  },
+  "PHGN505": {
+   "title": "CLASSICAL MECHANICS I",
+   "equivalent": []
+  },
+  "PHGN507": {
+   "title": "ELECTROMAGNETIC THEORY I",
+   "equivalent": []
+  },
+  "PHGN511": {
+   "title": "MATHEMATICAL PHYSICS",
+   "equivalent": []
+  },
+  "PHGN515": {
+   "title": "GRADUATE LABORATORY",
+   "equivalent": []
+  },
+  "PHGN519": {
+   "title": "FUNDAMENTALS OF QUANTUM INFORMATION",
+   "equivalent": []
+  },
+  "PHGN520": {
+   "title": "QUANTUM MECHANICS I",
+   "equivalent": []
+  },
+  "PHGN521": {
+   "title": "QUANTUM MECHANICS II",
+   "equivalent": []
+  },
+  "PHGN522": {
+   "title": "INTRODUCTION TO NUCLEAR PHYSICS",
+   "equivalent": []
+  },
+  "PHGN526": {
+   "title": "QUANTUM ENGINEERING SEMINAR (FALL)",
+   "equivalent": []
+  },
+  "PHGN527": {
+   "title": "QUANTUM ENGINEERING SEMINAR (SPRING)",
+   "equivalent": []
+  },
+  "PHGN530": {
+   "title": "STATISTICAL MECHANICS",
+   "equivalent": []
+  },
+  "PHGN532": {
+   "title": "LOW TEMPERATURE MICROWAVE MEASUREMENTS FOR QUANTUM ENGINEERING",
+   "equivalent": []
+  },
+  "PHGN535": {
+   "title": "INTERDISCIPLINARY SILICON PROCESSING LABORATORY",
+   "equivalent": [
+    "CBEN435",
+    "CBEN535",
+    "CHEN435",
+    "CHEN535",
+    "MLGN535",
+    "PHGN435"
+   ]
+  },
+  "PHGN542": {
+   "title": "SOLID STATE DEVICES AND PHOTOVOLTAIC APPLICATIONS",
+   "equivalent": []
+  },
+  "PHGN545": {
+   "title": "QUANTUM MANY-BODY PHYSICS",
+   "equivalent": []
+  },
+  "PHGN550": {
+   "title": "NANOSCALE PHYSICS AND TECHNOLOGY",
+   "equivalent": []
+  },
+  "PHGN566": {
+   "title": "MODERN OPTICAL ENGINEERING",
+   "equivalent": []
+  },
+  "PHGN570": {
+   "title": "FOURIER AND PHYSICAL OPTICS",
+   "equivalent": []
+  },
+  "PHGN581": {
+   "title": "LASER PHYSICS",
+   "equivalent": []
+  },
+  "PHGN585": {
+   "title": "NONLINEAR OPTICS",
+   "equivalent": []
+  },
+  "PHGN590": {
+   "title": "NUCLEAR REACTOR PHYSICS",
+   "equivalent": []
+  },
+  "PHGN597": {
+   "title": "SUMMER PROGRAMS",
+   "equivalent": []
+  },
+  "PHGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PHGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PHGN601": {
+   "title": "ADVANCED GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "PHGN602": {
+   "title": "ADVANCED GRADUATE SEMINAR",
+   "equivalent": []
+  },
+  "PHGN608": {
+   "title": "ELECTROMAGNETIC THEORY II",
+   "equivalent": []
+  },
+  "PHGN612": {
+   "title": "MATHEMATICAL PHYSICS II",
+   "equivalent": []
+  },
+  "PHGN623": {
+   "title": "NUCLEAR STRUCTURE AND REACTIONS",
+   "equivalent": []
+  },
+  "PHGN624": {
+   "title": "NUCLEAR ASTROPHYSICS",
+   "equivalent": []
+  },
+  "PHGN641": {
+   "title": "ADVANCED CONDENSED MATTER PHYSICS",
+   "equivalent": []
+  },
+  "PHGN698": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "PHGN699": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "PHGN707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "ROBO298": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "ROBO509": {
+   "title": "SPACE ROBOTICS",
+   "equivalent": []
+  },
+  "ROBO513": {
+   "title": "ROBOT PROGRAMMING AND PERCEPTION",
+   "equivalent": []
+  },
+  "ROBO517": {
+   "title": "INTRODUCTION TO COMPUTER VISION",
+   "equivalent": []
+  },
+  "ROBO529": {
+   "title": "ESTIMATION THEORY AND KALMAN FILTERING",
+   "equivalent": []
+  },
+  "ROBO533": {
+   "title": "PLANNING FOR SENSING, PERCEPTION, AND COVERAGE",
+   "equivalent": []
+  },
+  "ROBO534": {
+   "title": "ROBOT PLANNING AND MANIPULATION",
+   "equivalent": []
+  },
+  "ROBO535": {
+   "title": "ADVANCED MACHINE LEARNING",
+   "equivalent": []
+  },
+  "ROBO537": {
+   "title": "ROBOTIC MAPPING AND LOCALIZATION",
+   "equivalent": []
+  },
+  "ROBO550": {
+   "title": "MECHATRONICS",
+   "equivalent": []
+  },
+  "ROBO554": {
+   "title": "ROBOT MECHANICS: KINEMATICS, DYNAMICS, AND CONTROL",
+   "equivalent": []
+  },
+  "ROBO565": {
+   "title": "ADVANCED ROBOT CONTROL",
+   "equivalent": []
+  },
+  "ROBO566": {
+   "title": "MODERN CONTROL DESIGN",
+   "equivalent": []
+  },
+  "ROBO567": {
+   "title": "THEORY AND DESIGN OF ADVANCED CONTROL SYSTEMS",
+   "equivalent": []
+  },
+  "ROBO572": {
+   "title": "ROBOT ETHICS",
+   "equivalent": []
+  },
+  "ROBO576": {
+   "title": "HUMAN-ROBOT INTERACTION",
+   "equivalent": []
+  },
+  "ROBO598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "ROBO599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "ROBO707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "SCED199": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "SCED262": {
+   "title": "K-12 FIELD EXPERIENCE: LEADERSHIP IN THE CLASSROOM, BUILDING STUDENT AND TEAM RELATIONSHIPS",
+   "equivalent": []
+  },
+  "SCED299": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "SCED333": {
+   "title": "EDUCATIONAL PSYCHOLOGY AND ASSESSMENT FOR EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "SCED363": {
+   "title": "DYNAMIC TEACHING: LEADING CLASSROOMS AND TEAMS THROUGH MOTIVATION, MANAGEMENT, AND DIFFERENTIATION",
+   "equivalent": []
+  },
+  "SCED398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "SCED415": {
+   "title": "SCIENTIFIC PRACTICES AND ENGINEERING DESIGN AND THE NATURE OF SCIENCE: LEADERSHIP AND INNOVATION",
+   "equivalent": []
+  },
+  "SCED445": {
+   "title": "PHYSICS AND CHEMISTRY TEACHING TECHNIQUES: LEADING AND TEACHING TEAMS",
+   "equivalent": []
+  },
+  "SCED464": {
+   "title": "STUDENT TEACHING PRACTICUM: DEVELOPING STEM EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "SCED465": {
+   "title": "STUDENT TEACHING RESIDENCY: LEADING AND INNOVATING STEM EDUCATION",
+   "equivalent": []
+  },
+  "SCED498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "SCED499": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "SCED515": {
+   "title": "SCIENTIFIC PRACTICES AND ENGINEERING DESIGN: LEADERSHIP AND INNOVATION",
+   "equivalent": []
+  },
+  "SCED533": {
+   "title": "EDUCATIONAL PSYCHOLOGY AND ASSESSMENT FOR EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "SCED545": {
+   "title": "PHYSICS AND CHEMISTRY TEACHING TECHNIQUES: LEADING AND TEACHING TEAMS",
+   "equivalent": []
+  },
+  "SCED562": {
+   "title": "K-12 FIELD EXPERIENCE: LEADERSHIP IN THE CLASSROOM, BUILDING STUDENT AND TEAM RELATIONSHIPS",
+   "equivalent": []
+  },
+  "SCED563": {
+   "title": "DYNAMIC TEACHING: LEADING CLASSROOMS AND TEAMS THROUGH MOTIVATION, MANAGEMENT, AND DIFFERENTIATION",
+   "equivalent": []
+  },
+  "SCED564": {
+   "title": "STUDENT TEACHING PRACTICUM: DEVELOPING STEM EDUCATIONAL LEADERSHIP",
+   "equivalent": []
+  },
+  "SCED565": {
+   "title": "STUDENT TEACHING RESIDENCY: LEADING AND INNOVATING STEM EDUCATION",
+   "equivalent": []
+  },
+  "SCED598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "SCED599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "SPRS498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "SPRS501": {
+   "title": "SPACE RESOURCES FUNDAMENTALS",
+   "equivalent": []
+  },
+  "SPRS502": {
+   "title": "SPACE SYSTEMS ENGINEERING",
+   "equivalent": []
+  },
+  "SPRS503": {
+   "title": "SPACE RESOURCES SEMINAR",
+   "equivalent": []
+  },
+  "SPRS504": {
+   "title": "ECONOMICS OF SPACE RESOURCES",
+   "equivalent": []
+  },
+  "SPRS505": {
+   "title": "SPACE OPERATIONS",
+   "equivalent": []
+  },
+  "SPRS506": {
+   "title": "INTERNATIONAL SPACE LAW & POLICY",
+   "equivalent": []
+  },
+  "SPRS507": {
+   "title": "ADVANCED PLANETARY GEOLOGY",
+   "equivalent": []
+  },
+  "SPRS508": {
+   "title": "REGOLITH PROPERTIES AND MECHANICS",
+   "equivalent": []
+  },
+  "SPRS509": {
+   "title": "SPACE ROBOTICS",
+   "equivalent": []
+  },
+  "SPRS510": {
+   "title": "OFF EARTH ADDITIVE MANUFACTURING",
+   "equivalent": []
+  },
+  "SPRS591": {
+   "title": "SPACE RESOURCES PROJECT I",
+   "equivalent": []
+  },
+  "SPRS592": {
+   "title": "SPACE RESOURCES PROJECT II",
+   "equivalent": []
+  },
+  "SPRS598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "SPRS599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "SPRS707": {
+   "title": "GRADUATE THESIS / DISSERTATION RESEARCH CREDIT",
+   "equivalent": []
+  },
+  "SYGN398": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "SYGN489A": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "SYGN498": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "SYGN501": {
+   "title": "RESEARCH SKILLS FOR GRADUATE STUDENTS",
+   "equivalent": []
+  },
+  "SYGN502": {
+   "title": "INTRODUCTION TO RESEARCH ETHICS",
+   "equivalent": []
+  },
+  "SYGN503": {
+   "title": "TOOLS FOR SUCCESS: INTEGRATING INTO THE MINES COMMUNITY",
+   "equivalent": []
+  },
+  "SYGN505": {
+   "title": "WELLNESS PRACTICES FOR GRADUATE STUDENTS",
+   "equivalent": []
+  },
+  "SYGN550": {
+   "title": "INTELLIGENT GEOSYSTEMS",
+   "equivalent": []
+  },
+  "SYGN555": {
+   "title": "SMARTGEO SEMINAR",
+   "equivalent": []
+  },
+  "SYGN588": {
+   "title": "GIS-BASED REAL WORLD LEARNING PROJECT I - FUNDAMENTALS",
+   "equivalent": []
+  },
+  "SYGN589": {
+   "title": "GIS-BASED LEARNING PROJECT",
+   "equivalent": []
+  },
+  "SYGN590": {
+   "title": "GIS-BASED REAL WORLD LEARNING PROJECT II - ADVANCED APPLICATIONS",
+   "equivalent": []
+  },
+  "SYGN598": {
+   "title": "SPECIAL TOPICS",
+   "equivalent": []
+  },
+  "SYGN599": {
+   "title": "INDEPENDENT STUDY",
+   "equivalent": []
+  },
+  "SYGN600": {
+   "title": "COLLEGE TEACHING",
+   "equivalent": []
+  },
+  "SYGN683": {
+   "title": "ORAL COMMUNICATION SKILLS",
+   "equivalent": []
+  },
+  "SYGN684": {
+   "title": "WRITING SKILLS",
+   "equivalent": []
+  }
+ }
+}

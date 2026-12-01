@@ -50,7 +50,7 @@ MINES_MAJORS = {
     "Petroleum Engineering",
     "Engineering Physics",
     "Quantum Systems Engineering",
-    "Quantitative Bioscience and Engineering",
+    "Quantitative Biosciences and Engineering",
 }
 
 

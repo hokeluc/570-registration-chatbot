@@ -1,0 +1,200 @@
+{
+  "_about": "Computer Science flowcharts transcribed from the official PDFs (copies in docs/flowcharts). Official charts take priority over Minesflow data. Semester entries are 'CODE|credits|title'. Focus Area Course N is row N of that track's table; rows are 3 credits unless stated.",
+  "_corrections": ["The 2025-2026 chart prints HASS215 as 1.0 credit; it is 3 credits."],
+  "major": "Computer Science",
+  "accessed": "2026-11-29",
+  "layouts": [
+    {
+      "catalog_years": {
+        "2023-2024": "https://cs.mines.edu/wp-content/uploads/sites/100/2023/11/CS-Curriculum-Flow-Chart-2023-24.pdf",
+        "2024-2025": "https://cs.mines.edu/wp-content/uploads/sites/100/2024/10/CS-Curriculum-Flow-Chart-2024-25.pdf"
+      },
+      "semesters": [
+        ["Freshman", "Fall", ["CHGN121|4|Principles of Chemistry I", "HASS100|3|Nature and Human Values", "MATH111|4|Calculus I", "CSM101|1|Freshman Success", "CSCI128|3|CS for STEM"]],
+        ["Freshman", "Spring", ["SW|1|S&W Elective", "PHGN100|4|Physics I", "MATH112|4|Calculus II", "EDNS151|3|Intro to Design", "CSCI200|3|Foundational Programming Concepts"]],
+        ["Sophomore", "Fall", ["CSM202|1|Student Wellness", "PHGN200|4|Physics II", "MATH213|4|Calculus III", "CSCI358|3|Discrete Math", "CSCI210|3|Systems Programming"]],
+        ["Sophomore", "Spring", ["FREE|3|Free Elective", "HASS200|3|Global Studies", "FOCUS1", "MATH225|3|Differential Equations", "CSCI220|3|Data Structures and Algorithms"]],
+        ["Junior", "Fall", ["FOCUS2", "FOCUS3", "MATH334|3|Intro to Probability", "MATH332|3|Linear Algebra", "CSCI306|3|Software Engineering"]],
+        ["Junior", "Spring", ["EBGN321|3|Engineering Economics", "CAS_MID|3|CAS Mid-Level Elective", "FREE|3|Free Elective", "CSCI406|3|Algorithms", "FOCUS4", "CSCI341|3|Computer Organization"]],
+        ["Junior", "Summer", ["CSCI370|5|Advanced Software Engineering"]],
+        ["Senior", "Fall", ["CAS_MID|3|CAS Mid-Level Elective", "FOCUS5", "FOCUS6", "FOCUS7", "CSCI400|3|Programming Languages"]],
+        ["Senior", "Spring", ["CAS_400|3|CAS 400-Level Elective", "FOCUS8", "FOCUS9", "FOCUS10", "CSCI442|3|Operating Systems"]]
+      ],
+      "tracks": {
+        "General": {"rows": [
+          {"free": true},
+          {"area": "Databases", "courses": ["CSCI403"]},
+          {"free": true},
+          {"cs_elective": true},
+          {"cs_elective": true},
+          {"cs_elective": true},
+          {"free": true},
+          {"cs_elective": true},
+          {"cs_elective": true},
+          {"free": true}
+        ]},
+        "Business": {
+          "notes": ["Four unique business electives are required.", "EENG, PHGN and other substitutions need approval."],
+          "rows": [
+            {"area": "Data Science", "courses": ["CSCI303"]},
+            {"area": "Databases", "courses": ["CSCI403"]},
+            {"area": "Business Elective", "courses": ["EBGN230", "EBGN320", "EBGN321", "EBGN345", "EBGN346", "EBGN360", "EBGN425", "EBGN460", "EBGN485"]},
+            {"area": "Business Elective", "courses": ["EBGN230", "EBGN320", "EBGN321", "EBGN345", "EBGN346", "EBGN360", "EBGN425", "EBGN460", "EBGN485"]},
+            {"area": "Business Elective", "courses": ["EBGN230", "EBGN320", "EBGN321", "EBGN345", "EBGN346", "EBGN360", "EBGN425", "EBGN460", "EBGN485"]},
+            {"area": "Information Security", "courses": ["CSCI475"]},
+            {"cs_elective": true},
+            {"area": "Business Elective", "courses": ["EBGN230", "EBGN320", "EBGN321", "EBGN345", "EBGN346", "EBGN360", "EBGN425", "EBGN460", "EBGN485"]},
+            {"area": "Front End Application", "courses": ["CSCI445", "CSCI446", "CSCI448"]},
+            {"free": true}
+          ]
+        },
+        "Computer Engineering": {
+          "notes": ["EENG282 may be substituted for EENG281. PHGN215 plus PHGN317 can substitute only with pre-approval."],
+          "rows": [
+            {"area": "Circuits", "courses": ["EENG281", "EENG282"]},
+            {"area": "Digital Logic", "courses": ["EENG284"], "credits": 4},
+            {"area": "Embedded Systems", "courses": ["EENG383"], "credits": 4},
+            {"cs_elective": true},
+            {"area": "Information Security", "courses": ["CSCI475"]},
+            {"area": "Computer Networks", "courses": ["CSCI471"]},
+            {"area": "Software Systems", "courses": ["CSCI403", "CSCI440", "CSCI474"]},
+            {"cs_elective": true, "also_prefix": "EENG4", "area": "CS Elective or EENG 400-level"},
+            {"free": true},
+            {"free": true, "credits": 1}
+          ]
+        },
+        "Data Science": {"rows": [
+          {"area": "Data Science", "courses": ["CSCI303"]},
+          {"area": "Databases", "courses": ["CSCI403"]},
+          {"area": "Statistics", "courses": ["MATH201"]},
+          {"area": "Mathematical Statistics", "courses": ["MATH335"]},
+          {"area": "Statistical Modeling", "courses": ["MATH324"]},
+          {"area": "Machine Learning", "courses": ["CSCI470"]},
+          {"area": "Advanced Statistics", "courses": ["MATH432", "MATH436", "MATH437", "MATH438", "MATH439"]},
+          {"area": "Advanced Data Science", "courses": ["CSCI404", "CSCI423", "CSCI440", "CSCI474", "CSCI475"]},
+          {"cs_elective": true},
+          {"free": true}
+        ]},
+        "Robotics & Intelligent Systems": {
+          "notes": ["EENG282 may be substituted for EENG281. PHGN215 can substitute only with pre-approval."],
+          "rows": [
+            {"area": "Circuits", "courses": ["EENG281", "EENG282"]},
+            {"free": true},
+            {"area": "Feedback Control", "courses": ["EENG307"]},
+            {"area": "Artificial Intelligence", "courses": ["CSCI404"]},
+            {"area": "Intro to Robotics", "courses": ["MEGN441"]},
+            {"area": "Perception", "courses": ["CSCI437", "CSCI473"]},
+            {"area": "Cognition", "courses": ["CSCI470", "CSCI534"]},
+            {"area": "Interaction", "courses": ["CSCI432", "CSCI436"]},
+            {"area": "Additional Robotics Course", "courses": ["CSCI432", "CSCI436", "CSCI437", "CSCI470", "CSCI473", "CSCI534"]},
+            {"cs_elective": true}
+          ]
+        },
+        "Space": {
+          "notes": ["EENG282 may be substituted for EENG281. PHGN215 plus PHGN317 can substitute only with pre-approval."],
+          "rows": [
+            {"area": "Circuits", "courses": ["EENG281", "EENG282"]},
+            {"area": "Computing Course", "courses": ["CSCI303", "CSCI404", "CSCI475"]},
+            {"free": true},
+            {"area": "Space Course (MEGN455)", "courses": ["MEGN455"]},
+            {"area": "Digital Logic", "courses": ["EENG284"]},
+            {"area": "Space Course (MEGN458)", "courses": ["MEGN458"]},
+            {"area": "Systems Course", "courses": ["CSCI423", "CSCI440", "CSCI471"]},
+            {"area": "Embedded Systems", "courses": ["EENG383"]},
+            {"area": "Space Course (MEGN456)", "courses": ["MEGN456"]},
+            {"cs_elective": true}
+          ]
+        }
+      }
+    },
+    {
+      "catalog_years": {
+        "2025-2026": "https://cs.mines.edu/wp-content/uploads/sites/100/2025/10/CS-Curriculum-Flow-Chart-2025-26-v1.1.pdf",
+        "2026-2027": "https://cs.mines.edu/wp-content/uploads/sites/100/2026/05/CS-Curriculum-Flow-Chart-2026-27-v1.0.pdf"
+      },
+      "semesters": [
+        ["Freshman", "Fall", ["CHGN121|4|Principles of Chemistry I", "HASS100|3|Nature and Human Values", "MATH111|4|Calculus I", "CSM101|1|Freshman Success", "CSCI128|3|CS for STEM"]],
+        ["Freshman", "Spring", ["SW|1|S&W Elective", "PHGN100|4|Physics I", "MATH112|4|Calculus II", "EDNS151|3|Intro to Design", "CSCI200|3|Programming Concepts"]],
+        ["Sophomore", "Fall", ["CSM202|1|Student Wellness", "PHGN200|4|Physics II", "MATH213|4|Calculus III", "CSCI358|3|Discrete Math", "CSCI210|3|Systems Programming"]],
+        ["Sophomore", "Spring", ["FREE|3|Free Elective", "HASS215|3|FUTURES", "FOCUS1", "MATH225|3|Differential Equations", "CSCI220|3|Data Structures and Algorithms"]],
+        ["Junior", "Fall", ["FOCUS2", "FOCUS3", "MATH334|3|Intro to Probability", "MATH332|3|Linear Algebra", "CSCI306|3|Software Engineering"]],
+        ["Junior", "Spring", ["EBGN321|3|Engineering Economics", "CAS_MID|3|CAS Mid-Level Elective", "FREE|3|Free Elective", "CSCI406|3|Algorithms", "FOCUS4", "CSCI341|3|Computer Organization"]],
+        ["Junior", "Summer", ["CSCI370|5|Advanced Software Engineering"]],
+        ["Senior", "Fall", ["CAS_MID|3|CAS Mid-Level Elective", "CS_ELECTIVE|3|CS Elective", "FOCUS5", "FOCUS6", "CSCI400|3|Programming Languages"]],
+        ["Senior", "Spring", ["CAS_400|3|CAS 400-Level Elective", "FREE|3|Free Elective", "FOCUS7", "FOCUS8", "CSCI442|3|Operating Systems"]]
+      ],
+      "tracks": {
+        "General": {"rows": [
+          {"cs_elective": true},
+          {"cs_elective": true},
+          {"cs_elective": true},
+          {"cs_elective": true},
+          {"cs_elective": true},
+          {"free": true},
+          {"free": true},
+          {"free": true}
+        ]},
+        "Business": {"rows": [
+          {"area": "Databases", "courses": ["CSCI403"]},
+          {"area": "Advanced Data Science", "courses": ["CSCI413"]},
+          {"area": "Information Security", "courses": ["CSCI475", "CSCI585"]},
+          {"area": "Front End Application", "courses": ["CSCI422", "CSCI445", "CSCI446", "CSCI448"]},
+          {"area": "Business Core", "courses": ["EBGN201", "EBGN280", "EBGN305", "EBGN308", "EBGN309"]},
+          {"area": "Business Application", "courses": ["EBGN315", "EBGN320", "EBGN360"]},
+          {"area": "Additional Business", "courses": ["EBGN201", "EBGN280", "EBGN305", "EBGN308", "EBGN309", "EBGN315", "EBGN320", "EBGN360", "EBGN301", "EBGN302", "EBGN345", "EBGN346", "EBGN381", "EBGN382", "EBGN453", "EBGN459", "EBGN461"]},
+          {"area": "Additional Business", "courses": ["EBGN201", "EBGN280", "EBGN305", "EBGN308", "EBGN309", "EBGN315", "EBGN320", "EBGN360", "EBGN301", "EBGN302", "EBGN345", "EBGN346", "EBGN381", "EBGN382", "EBGN453", "EBGN459", "EBGN461"]}
+        ]},
+        "Computer Engineering": {"rows": [
+          {"area": "Circuits", "courses": ["EENG281"]},
+          {"area": "Logic", "courses": ["EENG284"]},
+          {"area": "Embedded Systems", "courses": ["EENG383"]},
+          {"area": "Information Processing & Security", "courses": ["CSCI471", "CSCI474", "CSCI475", "CSCI560", "CSCI574", "CSCI585", "EENG411", "EENG427"]},
+          {"area": "Software for Systems", "courses": ["CSCI403", "CSCI423", "CSCI425", "CSCI440", "CSCI581"]},
+          {"area": "Hardware for Systems", "courses": ["CSCI410", "CSCI564", "CSCI565", "CSCI580", "CSCI582", "EENG350", "EENG423", "PHGN435"]},
+          {"area": "Additional Information, Software or Hardware Systems", "courses": ["CSCI471", "CSCI474", "CSCI475", "CSCI560", "CSCI574", "CSCI585", "EENG411", "EENG427", "CSCI403", "CSCI423", "CSCI425", "CSCI440", "CSCI581", "CSCI410", "CSCI564", "CSCI565", "CSCI580", "CSCI582", "EENG350", "EENG423", "PHGN435", "CSCI437", "CSCI507", "CSCI572", "EENG484", "MEGN441"]},
+          {"free": true}
+        ]},
+        "Data Science": {"rows": [
+          {"area": "Databases", "courses": ["CSCI403"]},
+          {"area": "Advanced Data Science", "courses": ["CSCI413"]},
+          {"area": "Machine Learning", "courses": ["CSCI470"]},
+          {"area": "Statistics", "courses": ["MATH201"]},
+          {"area": "Statistical Modeling", "courses": ["MATH324"]},
+          {"area": "Mathematical Statistics", "courses": ["MATH335"]},
+          {"area": "Advanced Statistics", "courses": ["MATH432", "MATH433", "MATH436", "MATH437", "MATH438", "MATH560"]},
+          {"area": "Advanced Data Science Elective", "courses": ["CSCI404", "CSCI423", "CSCI474", "CSCI478", "CSCI574", "CSCI575"]}
+        ]},
+        "Entrepreneurship & Innovation": {"rows": [
+          {"area": "Economics & Technology", "courses": ["EBGN320"]},
+          {"area": "Entrepreneurship", "courses": ["EBGN360"]},
+          {"area": "Design", "courses": ["CSCI460"]},
+          {"area": "Business", "courses": ["EBGN201", "EBGN280", "EBGN305", "EBGN308", "EBGN453", "EBGN460"]},
+          {"area": "Social & Ethical Impact", "courses": ["EDNS301", "EDNS315", "EDNS401", "EDNS430", "EDNS450", "EDNS478", "EDNS515"]},
+          {"area": "Front End Application", "courses": ["CSCI422", "CSCI445", "CSCI446", "CSCI448"]},
+          {"area": "Prototyping", "courses": ["CSCI421", "EDNS301", "EDNS401", "EDNS445"]},
+          {"cs_elective": true}
+        ]},
+        "Robotics & Intelligent Systems": {"rows": [
+          {"area": "Artificial Intelligence", "courses": ["CSCI404"]},
+          {"area": "Feedback Control", "courses": ["EENG307"]},
+          {"area": "Intro to Robotics", "courses": ["MEGN441"]},
+          {"area": "Circuits", "courses": ["EENG281"]},
+          {"area": "Perception", "courses": ["CSCI437", "CSCI507", "EENG519"]},
+          {"area": "Cognition", "courses": ["CSCI470", "CSCI534"]},
+          {"area": "Interaction & Society", "courses": ["CSCI421", "CSCI432", "CSCI436"]},
+          {"area": "Additional Perception, Cognition, Interaction & Society", "courses": ["CSCI437", "CSCI507", "EENG519", "CSCI470", "CSCI534", "CSCI421", "CSCI432", "CSCI436", "MEGN544"]}
+        ]},
+        "Space": {"rows": [
+          {"area": "Circuits", "courses": ["EENG281"]},
+          {"area": "Intro to Space", "courses": ["MEGN452"]},
+          {"area": "Aerospace Systems", "courses": ["MEGN455"]},
+          {"area": "Space Operations", "courses": ["MEGN456"]},
+          {"area": "Logic", "courses": ["CSCI410", "EENG284"]},
+          {"area": "Control", "courses": ["EENG307", "EENG383"]},
+          {"area": "Data", "courses": ["CSCI404", "CSCI413", "CSCI475", "CSCI585"]},
+          {"area": "Simulation", "courses": ["CSCI423", "CSCI440", "CSCI471"]}
+        ]}
+      }
+    }
+  ]
+}

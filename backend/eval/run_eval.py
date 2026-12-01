@@ -63,7 +63,7 @@ def main():
                          "n_citations": len(resp.citations), "reply": resp.reply})
             print(f"{case['id']:>4} {system:<8} score={rows[-1]['score']}")
 
-    with open(args.out, "w", newline="") as f:
+    with open(args.out, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=rows[0].keys())
         w.writeheader()
         w.writerows(rows)
