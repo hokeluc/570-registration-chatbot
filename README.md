@@ -75,12 +75,13 @@ You only need this to run Flask on its own. Normally `npm run dev` in `frontend/
 
 **Evaluation:** `python eval/run_eval.py` runs `eval/cases.jsonl` against the agent and the baseline and writes `eval/results.csv` (git-ignored). The metric is keyword recall, with spaces ignored. Try `--limit 3` first. To add a test case, add one line to `cases.jsonl`.
 
-| Run (Nov 29, 9 cases, average of 2 runs) | Mean keyword recall |
-|---|---|
-| Agent (tools + retrieval + guardrails) | 0.92 |
-| Baseline (same model, no tools) | 0.19 |
+| Run (Nov 30, 23 cases, average of 3 runs) | Mean keyword recall | Hallucination rate |
+|---|---|---|
+| Agent (tools + retrieval + guardrails) | 0.89 | 0.01 |
+| Baseline (same model, no tools) | 0.12 | 0.21 |
 
-Measured cost: about $0.0003 per question (gpt-6-luna at $0.10 / $0.50 per 1M input/output tokens).
+Hallucination: each test case was manually checked for hallucinations. This is the average number of hallucinations over number of replies.
+  about $0.0003 per question (gpt-6-luna at $0.10 / $0.50 per 1M input/output tokens).
 
 > **Note:** running the backend makes Milvus rewrite files in `backend/vector_store/store.db/`. Don't commit those changes. Stage files by name instead of using `git add .`.
 
