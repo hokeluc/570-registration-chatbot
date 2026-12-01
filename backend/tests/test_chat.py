@@ -260,6 +260,16 @@ def test_sources_used_none_and_inline_ids_removed(fake, http, monkeypatch):
     assert body["citations"] == [] and body["reply"] == "It needs 128 credits."
 
 
+def test_inline_sources_used_is_removed(fake, http, monkeypatch):
+    monkeypatch.setattr(tools, "milvus_client", lambda: TwoPageMilvus())
+    fake([model_reply(calls=[tool_call("search_documents", {"query": "x"})]),
+          model_reply("I can't tell. Ask your instructor. **SOURCES_USED: none**")])
+    body = post(http, "q").get_json()
+    assert body["citations"] == []
+    assert "SOURCES_USED" not in body["reply"] and "**" not in body["reply"]
+    assert body["reply"] == "I can't tell. Ask your instructor."
+
+
 def test_missing_sources_line_falls_back_to_all(fake, http, monkeypatch):
     monkeypatch.setattr(tools, "milvus_client", lambda: TwoPageMilvus())
     fake([model_reply(calls=[tool_call("search_documents", {"query": "x"})]),

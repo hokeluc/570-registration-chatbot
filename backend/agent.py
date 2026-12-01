@@ -137,7 +137,9 @@ def _run_tool(ctx: ToolContext, call: ToolCallInfo) -> dict:
     except Exception as e:  # a failing tool should not crash the request
         return {"error": f"{call.name} failed: {type(e).__name__}"}
 
-USED_RE = re.compile(r"^[ \t*_]*SOURCES[_ ]USED\s*:\s*(.*)$", re.I | re.M)
+# Matches the marker anywhere (own line or inline after a sentence), with optional markdown
+# emphasis around it, through the end of that line.
+USED_RE = re.compile(r"[ \t]*[*_`]*SOURCES[_ ]USED\s*:[^\n]*", re.I)
 INLINE_ID_RE = re.compile(r"\s*[\[(](?:S\d+(?:,\s*)?)+[\])]")
 
 
@@ -146,7 +148,7 @@ def _apply_used_sources(ctx: ToolContext, reply: str) -> str:
     the line. If the line is missing, fall back to citing every search result."""
     matches = list(USED_RE.finditer(reply))
     if matches:
-        used = re.findall(r"S\d+", matches[-1].group(1), re.I)
+        used = re.findall(r"S\d+", matches[-1].group(0).split(":", 1)[1], re.I)
         for sid in used:
             if sid.upper() in ctx.candidates:
                 ctx.cite(ctx.candidates[sid.upper()])
